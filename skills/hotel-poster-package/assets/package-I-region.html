@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Package Layout I — 区域通兑 4组套餐详情</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,sans-serif}
+.poster{width:790px;background:#fafaf8;overflow:hidden}
+
+.section-title{text-align:center;margin-bottom:16px}
+.section-title h2{font:400 50px/1 "houzunsongti","Songti SC","STSongti-SC-Regular",serif;color:#2c2c2c}
+
+.pkg-section{padding:0 40px}
+
+/* ── Header capsules (h=62, rx=12, gap=8) ── */
+.pkg-head{
+  display:flex;gap:8px;margin-bottom:12px;justify-content:center;
+}
+.pkg-head__cell{
+  height:62px;background:rgba(108,52,31,0.1);border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font:500 30px/1 "PingFang SC",sans-serif;color:#1D0D07;flex-shrink:0;
+}
+.pkg-head__cell--region{width:154px}
+.pkg-head__cell--store{width:334px}
+.pkg-head__cell--room{width:205px}
+
+/* ── Body frame ── */
+.pkg-body{
+  width:710px;background:#F6EEE6;
+  border:1px solid #715E57;border-radius:12px;
+  overflow:hidden;display:flex;flex-direction:column;
+}
+
+/* ── Region row ── */
+.pkg-region-row{display:flex}
+.pkg-region-row+.pkg-region-row{border-top:1px solid rgba(101,101,101,0.2)}
+
+/* Region label: 154+4=158px */
+.pkg-region{
+  width:158px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font:600 26px/1 "PingFang SC",sans-serif;color:#333;
+  border-right:1px solid rgba(101,101,101,0.2);
+}
+
+.pkg-region-content{
+  flex:1;display:flex;flex-direction:column;
+}
+
+/* ── Store group: store(左) + rooms(右) flex row ── */
+.pkg-store-group{display:flex;align-items:stretch}
+.pkg-store-group+.pkg-store-group{border-top:1px solid rgba(101,101,101,0.2)}
+
+/* Store name: 334+8=342px, 居中, padding 12px/16px, 高度随 taller 侧撑开 */
+.pkg-store{
+  width:342px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font:400 26px/1.4 "PingFang SC",sans-serif;color:#333;
+  text-align:center;
+  padding:12px 16px;
+  border-right:1px solid rgba(101,101,101,0.2);
+}
+
+/* Rooms column: 每个 room 12px padding, flex:1 均分高度 */
+.pkg-rooms{
+  flex:1;display:flex;flex-direction:column;
+}
+.pkg-room{
+  flex:1;
+  display:flex;align-items:center;justify-content:center;
+  font:400 26px/1.4 "PingFang SC",sans-serif;color:#333;
+  text-align:center;
+  padding:12px 8px;
+}
+.pkg-room+.pkg-room{
+  border-top:1px solid rgba(101,101,101,0.2);
+}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <!-- ═══════════ Group 1: 598元2晚 6店通用 ═══════════ -->
+  <header class="section-title" style="margin-top:100px">
+    <h2>598元2晚 6店通用</h2>
+  </header>
+  <section class="pkg-section" data-package-role="price-room">
+    <div class="pkg-head">
+      <div class="pkg-head__cell pkg-head__cell--region">区域</div>
+      <div class="pkg-head__cell pkg-head__cell--store">门店</div>
+      <div class="pkg-head__cell pkg-head__cell--room">房型</div>
+    </div>
+
+    <div class="pkg-body">
+      <!-- 大理: 4店7房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">大理</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">既见海景伴山VILLA</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">观山大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">既见·欢喜花园美宿(大理喜洲店)</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">月季小景大床</div>
+              <div class="pkg-room">荷塘小景双床</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">大理古城八月客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">八月素雅大床房</div>
+              <div class="pkg-room">八月舒适双床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">大理董里轻奢度假美宿</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">隐繁·轻奢大床房</div>
+              <div class="pkg-room">隐庐·轻奢双床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 丽江: 2店2房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">丽江</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">又一居·岛与咖啡园林度假民宿</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">梦境小院大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">丽江Adonis香草田园度假民宿</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">夜息香270度全景浪漫大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Group 2: 998元2晚 7店通用 ═══════════ -->
+  <header class="section-title" style="margin-top:72px">
+    <h2>998元2晚 7店通用</h2>
+  </header>
+  <section class="pkg-section">
+    <div class="pkg-head">
+      <div class="pkg-head__cell pkg-head__cell--region">区域</div>
+      <div class="pkg-head__cell pkg-head__cell--store">门店</div>
+      <div class="pkg-head__cell pkg-head__cell--room">房型</div>
+    </div>
+
+    <div class="pkg-body">
+      <!-- 香格里拉: 1店2房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">香格里拉</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">香格里拉萨洛颐野奢酒店</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">仰山庭院雪山大床房</div>
+              <div class="pkg-room">仰山庭院雪山双床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 大理: 2店6房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">大理</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">大理闲在·解春秋酒店</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">白石观景大床房</div>
+              <div class="pkg-room">绿玉豪华观景大床房</div>
+              <div class="pkg-room">葶蓂豪华观景双床房</div>
+              <div class="pkg-room">茫诵豪华院落双床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">非梵海景酒店<br>(大理洱海店)</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">听海阳台大床</div>
+              <div class="pkg-room">听海阳台双床</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 丽江: 3店6房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">丽江</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">指云公馆<br>(丽江木府观景店)</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">云中阁观景房</div>
+              <div class="pkg-room">云上城观景房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">指云公馆·丽江古城在地文化体验美宿</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">云岭loft观星房</div>
+              <div class="pkg-room">云玺设计师大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">玉龙耕读草庐民宿</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">草庐中庭双床房</div>
+              <div class="pkg-room">文笔山景大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 腾冲: 1店4房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">腾冲</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">腾冲景色绿境花园客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">静客观景大床房</div>
+              <div class="pkg-room">水芸观景大床房</div>
+              <div class="pkg-room">朱嬴观景双床间</div>
+              <div class="pkg-room">白禅观景双床间</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Group 3: 999元1晚 7店通用 ═══════════ -->
+  <header class="section-title" style="margin-top:72px">
+    <h2>999元1晚 7店通用</h2>
+  </header>
+  <section class="pkg-section">
+    <div class="pkg-head">
+      <div class="pkg-head__cell pkg-head__cell--region">区域</div>
+      <div class="pkg-head__cell pkg-head__cell--store">门店</div>
+      <div class="pkg-head__cell pkg-head__cell--room">房型</div>
+    </div>
+
+    <div class="pkg-body">
+      <!-- 泸沽湖: 2店7房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">泸沽湖</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">泸沽湖安下山与</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">枫与·院落湖景大床房</div>
+              <div class="pkg-room">问与·湖景大床房</div>
+              <div class="pkg-room">兮与·院落湖景大床房</div>
+              <div class="pkg-room">千与·湖景星空露台大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">泸沽湖安下度假酒店</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">汐·湖景露台大床房</div>
+              <div class="pkg-room">汀·湖景露台大床房</div>
+              <div class="pkg-room">泽·湖景露台大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 抚仙湖: 1店2房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">抚仙湖</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">抚仙湖归心</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">正湖景亲子房</div>
+              <div class="pkg-room">童趣亲子房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 腾冲: 2店9房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">腾冲</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">腾冲半山·澜庭叙全景温泉精品客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">醉月·露台温泉双床房</div>
+              <div class="pkg-room">栖花·花园温泉大床房</div>
+              <div class="pkg-room">伴月·花园温泉大床房</div>
+              <div class="pkg-room">澜庭·奢华温泉大床房</div>
+              <div class="pkg-room">涟漪·蜜月温泉大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">腾冲缅侨温泉私汤度假客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">腊戌·花园温泉大床房</div>
+              <div class="pkg-room">眉苗·花园温泉大床房</div>
+              <div class="pkg-room">东枝·温泉亲子房</div>
+              <div class="pkg-room">内比都·花园温泉大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 大理: 1店1房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">大理</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">大理双廊璞素海景客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">精致海景房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 香格里拉: 1店3房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">香格里拉</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">香格里拉云极野奢民宿</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">巴山云隐·雪山观景大床房</div>
+              <div class="pkg-room">松云·雪山双床房</div>
+              <div class="pkg-room">遇见·雪山观景大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Group 4: 1299元1晚 7店通用 ═══════════ -->
+  <header class="section-title" style="margin-top:72px">
+    <h2>1299元1晚 7店通用</h2>
+  </header>
+  <section class="pkg-section">
+    <div class="pkg-head">
+      <div class="pkg-head__cell pkg-head__cell--region">区域</div>
+      <div class="pkg-head__cell pkg-head__cell--store">门店</div>
+      <div class="pkg-head__cell pkg-head__cell--room">房型</div>
+    </div>
+
+    <div class="pkg-body">
+      <!-- 大理: 4店4房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">大理</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">留白Villa·村墅海景度假客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">海景阳台大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">留白Villa·菡萏驿海景客栈</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">眠雨海景露台大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">大理双廊行者上居海景酒店</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">180度海景大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">大理喜洲行者上居</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">隐奢独栋别院</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 腾冲: 1店1房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">腾冲</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">安之若宿·山全景温泉设计师民宿<br>(腾冲和顺店)</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">山无·温泉全景大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 泸沽湖: 2店5房 -->
+      <div class="pkg-region-row">
+        <div class="pkg-region">泸沽湖</div>
+        <div class="pkg-region-content">
+          <div class="pkg-store-group">
+            <div class="pkg-store">泸沽湖·千山继酒店</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">宽海湖景大床房</div>
+              <div class="pkg-room">三千湖景大床房</div>
+              <div class="pkg-room">长汀湖景大床房</div>
+              <div class="pkg-room">露台朝岚湖景大床房</div>
+            </div>
+          </div>
+          <div class="pkg-store-group">
+            <div class="pkg-store">泸沽湖且曼·入影松半山酒店</div>
+            <div class="pkg-rooms">
+              <div class="pkg-room">松雪·留白湖景大床房</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

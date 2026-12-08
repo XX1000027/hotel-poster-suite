@@ -1,0 +1,6 @@
+/* Actual boundary gaps; internal backdrop heading offsets are not module whitespace. */
+.package-section{padding-top:80px;padding-bottom:80px}
+[data-style-variant="modern"] .modern-scene--zone1 .modern-content,[data-style-variant="modern"] .modern-scene--zone2 .modern-content{padding-bottom:80px}
+[data-style-variant="modern"] .modern-scene--rooms .modern-content{padding-bottom:0}
+[data-style-variant="modern"] .modern-scene--rooms .rooms{padding-bottom:0}
+.notice-section{padding-top:80px;margin-top:0}

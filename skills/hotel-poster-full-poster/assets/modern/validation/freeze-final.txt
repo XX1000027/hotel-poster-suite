@@ -1,0 +1,5 @@
+[needs-review] Zone1 PHOTO-REVIEW: s1: record every actual image path reviewed in its group
+[needs-review] Zone1 MAPPING-REASON: s1: missing photo subject or text-to-photo reasoning
+[needs-review] Zone1 SOURCE-WHOLE: single: preserve the independent whole source passage and location
+[needs-review] Zone1 SEMANTIC-UNITS: single: review whole-text semantic units before assigning sections
+[ok] asset plan frozen: /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/asset-plan.json

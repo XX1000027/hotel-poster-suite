@@ -1,0 +1,34 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "G",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790651392861114000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-G-conglaiman.html",
+  "sha256": "482b845a0c47cd8c82e98238782057b94200fca7bafcb5cdf6868e9a5068afef",
+  "request": "下一个",
+  "content": "Exact original G sample copy; not verified sales content",
+  "preserve": [
+    "710px integrated card;36px44px padding",
+    "room-price rows with18px spacing and24px column gap",
+    "benefits andrules inside same card;dividers32px margin",
+    "benefit category gap20 anditem gap6"
+  ],
+  "overrides": {
+    "visual": "shared wild title/background;cream card;green price;natural26px green corner brackets/darkJun;rulekey27/35 regularbody25/35",
+    "category": "Replace round brackets with approved wild corner brackets; remove old accent4px margins",
+    "category_size": "User requested larger benefit categories: brackets and category text 28px/36px",
+    "benefit_alignment": "User requested benefit content aligned with copy above/below; category above content, both at original card content left edge; preserve 12px category gap, 6px item gap, 20px group gap."
+  },
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "category_alignment": {
+      "request": "权益类别没有对齐，我说的是「对齐",
+      "selector": ".benefit__tag",
+      "margin-left": "-.61em",
+      "reason": "Offset opening bracket font sidebearing so visible bracket edge aligns with benefit body, room names and rules."
+    }
+  },
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-G-wild-luxury.html",
+  "confirmation": "现在可以进行登入了，下一个layout？"
+}

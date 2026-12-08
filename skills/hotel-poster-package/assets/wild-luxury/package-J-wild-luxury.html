@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout J · 短价格卡（样式预览）</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+.poster{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18);padding:48px 0}
+
+
+
+
+.pkg-section{padding:0 40px}
+.compact-card{
+  width:710px;
+  border:1px solid var(--pkg-stroke,rgba(168,146,121,.5));
+  border-radius:12px;
+  overflow:hidden;
+  background:#fff;
+}
+.compact-card+.compact-card{margin-top:24px}
+.compact-card__head{
+  height:86px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 36px;
+  background:var(--pkg-head-bg,#3a3a3a);
+  color:var(--pkg-head-text,#fff);
+  text-align:center;
+}
+.compact-card__title{
+  max-width:100%;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+  font:700 32px/1.2 "Songti SC","STSong",serif;
+}
+.compact-card__prices{
+  min-height:100px;
+  display:flex;
+  align-items:center;
+  background:#fff;
+  column-gap:20px;
+  padding:16px 24px;
+}
+.compact-price{
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:6px;
+  color:var(--pkg-heading,#3a3a3a);
+  height:44px;
+  padding:0;
+  white-space:nowrap;
+}
+.compact-price__lab,.compact-price__unit{
+  display:block;
+  font:400 30px/1 "PingFang SC",sans-serif;
+}
+.compact-price__num{
+  display:block;
+  font:700 44px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+  color:var(--pkg-accent,#c8965a);
+  transform:translateY(1px);
+}
+
+
+.shared-benefit-block{
+  width:710px;
+  margin-top:24px;
+  padding:32px 40px 34px;
+  background:linear-gradient(180deg,#fff 35.99%,rgba(255,255,255,.1) 101.72%);
+  color:var(--pkg-heading,#3a3a3a);
+}
+.shared-benefits{display:flex;flex-direction:column;gap:28px;font:400 24px/1.5 "PingFang SC",sans-serif}
+.shared-benefit{display:flex;align-items:flex-start;gap:12px}
+.shared-benefit__tag{flex-shrink:0;font-weight:600;white-space:nowrap}
+.shared-benefit__content{flex:1;min-width:0}
+.shared-benefit__content>div+div{margin-top:12px}
+.benefit__paren{color:inherit;font-weight:500}
+.shared-rules{margin-top:32px;padding-top:32px;border-top:1px solid var(--pkg-stroke,rgba(168,146,121,.5));display:flex;flex-direction:column;gap:12px;font:400 24px/1.5 "PingFang SC",sans-serif}
+.shared-rule{display:flex;align-items:flex-start;gap:8px}
+.shared-rule__key{flex:0 0 auto;font-weight:600;white-space:nowrap}
+.shared-rule__value{flex:1;min-width:0}
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-J-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury">
+
+<section class="pkg-section" data-layout="J" data-package-family="J-wild-luxury" data-package-group="sample-J" data-package-style="wild-luxury">
+<!-- p2 型：一个房型/房型组，对应多个价格 -->
+<div class="compact-card" data-package-role="price-room">
+<div class="compact-card__head">
+<div class="compact-card__title">漪然大床房 / 观源双床房</div>
+</div>
+<div class="compact-card__prices">
+<div class="compact-price">
+<span class="compact-price__lab">1晚</span>
+<span class="compact-price__num">399</span>
+<span class="compact-price__unit">元起</span>
+</div>
+<div class="compact-price">
+<span class="compact-price__lab">2晚</span>
+<span class="compact-price__num">699</span>
+<span class="compact-price__unit">元起</span>
+</div>
+</div>
+</div>
+<!-- p8 型：单房型单价格，同一结构只保留一个 compact-price -->
+<div class="compact-card" data-package-role="price-room">
+<div class="compact-card__head">
+<div class="compact-card__title">山海·故人来·观湖大床房</div>
+</div>
+<div class="compact-card__prices">
+<div class="compact-price">
+<span class="compact-price__lab">2晚</span>
+<span class="compact-price__num">2480</span>
+<span class="compact-price__unit">元起</span>
+</div>
+</div>
+</div>
+<!-- ASSET-SOURCE: package-J-compact-price.html | reused: shared-benefit-block,shared-benefits,shared-benefit,shared-benefit__tag,shared-benefit__content,shared-rules,shared-rule | adapted: J 自带完整权益模块放在卡外，包含权益内容+使用规则 -->
+<section class="shared-benefit-block">
+<div class="shared-benefits" data-package-role="benefits">
+<div class="shared-benefit">
+<span class="shared-benefit__tag">「<span class="accent">食</span>」</span>
+<div class="shared-benefit__content">
+<div>每日双人早餐1份</div>
+<div>入住当季精选欢迎果盘1份</div>
+</div>
+</div>
+<div class="shared-benefit">
+<span class="shared-benefit__tag">「<span class="accent">享</span>」</span>
+<div class="shared-benefit__content">
+<div>免费停车</div>
+<div>入住期间享公区体验1次<span class="benefit__paren">（须提前预约）</span></div>
+</div>
+</div>
+</div>
+<div class="shared-rules" data-package-role="rules">
+<div class="shared-rule"><span class="shared-rule__key">可使用日期：</span><span class="shared-rule__value">即日起-2026/12/31</span></div>
+<div class="shared-rule"><span class="shared-rule__key">加价规则：</span><span class="shared-rule__value">周末不加价；指定节假日按线框规则在线补差</span></div>
+</div>
+</section>
+</section>
+</div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "kind": "style-registration-demo",
+  "module": "rooms",
+  "style": "wild-luxury",
+  "source_figma": {
+    "fileKey": "WZK9K1obCTXOFz8b5nHnVJ",
+    "node": "3:112",
+    "header": "3:118"
+  },
+  "base_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/assets/standard/rooms-standard.html",
+  "layouts": [
+    "single",
+    "pair",
+    "main-plus-pair"
+  ],
+  "geometry": "canonical: main710x400,pair349x223,gap12,header-photo20,cards60",
+  "theme_overrides": {
+    "header": "710x76,margin0 40,padding0 20,gradient#2b4248 to65%,white",
+    "name_font": "local FZJunHJW_Zhun substitute for source FZJunHeiS-M-GB;32px default",
+    "meta": "canonical22px retained instead of Figma26px"
+  },
+  "sample_content": "Canonical demo names/metas, Figma photos reused to demonstrate routing; not three real room inventories.",
+  "status": "frozen-before-html"
+}

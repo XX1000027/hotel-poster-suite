@@ -1,0 +1,1373 @@
+{
+  "id": "1:140",
+  "type": "FRAME",
+  "x": 40,
+  "y": 0,
+  "w": 710,
+  "h": 1371,
+  "fills": [],
+  "strokes": [],
+  "strokeWeight": 1,
+  "itemSpacing": 48,
+  "paddingTop": 80,
+  "paddingBottom": 100,
+  "paddingLeft": 0,
+  "paddingRight": 0,
+  "children": [
+    {
+      "id": "1:141",
+      "type": "FRAME",
+      "x": 0,
+      "y": 80,
+      "w": 710,
+      "h": 91,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:142",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 710,
+          "h": 64,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:143",
+              "type": "TEXT",
+              "x": 280,
+              "y": 0,
+              "w": 150,
+              "h": 64,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "text": "套餐详情",
+              "font": {
+                "family": "ChillDINGothic",
+                "style": "Bold",
+                "variationSettings": {
+                  "wdth": 850,
+                  "wght": 700
+                }
+              },
+              "size": 44
+            }
+          ]
+        },
+        {
+          "id": "1:144",
+          "type": "FRAME",
+          "x": 0,
+          "y": 64,
+          "w": 710,
+          "h": 27,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:145",
+              "type": "TEXT",
+              "x": 260.5,
+              "y": 0,
+              "w": 189,
+              "h": 27,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.49224382638931274,
+                    "g": 0.49224382638931274,
+                    "b": 0.49224382638931274
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "text": "PACKAGE DETAILS",
+              "font": {
+                "family": "Helvetica Neue",
+                "style": "Light"
+              },
+              "size": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1:146",
+      "type": "FRAME",
+      "x": 0,
+      "y": 219,
+      "w": 710,
+      "h": 1052,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "itemSpacing": 32,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:147",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 710,
+          "h": 184,
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokeWeight": 1,
+          "itemSpacing": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:148",
+              "type": "FRAME",
+              "x": 1,
+              "y": 1,
+              "w": 708,
+              "h": 82,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "itemSpacing": 10,
+              "paddingTop": 16,
+              "paddingBottom": 16,
+              "paddingLeft": 132,
+              "paddingRight": 132,
+              "children": [
+                {
+                  "id": "1:149",
+                  "type": "FRAME",
+                  "x": 132,
+                  "y": 16,
+                  "w": 444,
+                  "h": 50,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "itemSpacing": 99,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "children": [
+                    {
+                      "id": "1:150",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 173.59765625,
+                      "h": 50,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:151",
+                          "type": "TEXT",
+                          "x": 115.59765625,
+                          "y": 10.39593505859375,
+                          "w": 58,
+                          "h": 35,
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.9725490212440491,
+                                "g": 0.9764705896377563,
+                                "b": 0.9647058844566345
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "text": "元起",
+                          "font": {
+                            "family": "Inter",
+                            "style": "Regular",
+                            "variationSettings": {
+                              "wght": 400,
+                              "slnt": 0
+                            }
+                          },
+                          "size": 28.791946411132812
+                        },
+                        {
+                          "id": "1:152",
+                          "type": "TEXT",
+                          "x": 47.796875,
+                          "y": 0,
+                          "w": 63,
+                          "h": 50,
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "text": "888",
+                          "font": {
+                            "family": "DIN Alternate",
+                            "style": "Bold"
+                          },
+                          "size": 43.18791961669922
+                        },
+                        {
+                          "id": "1:153",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 10.39593505859375,
+                          "w": 43,
+                          "h": 35,
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.9725490212440491,
+                                "g": 0.9764705896377563,
+                                "b": 0.9647058844566345
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "text": "1晚",
+                          "font": {
+                            "family": "Inter",
+                            "style": "Regular",
+                            "variationSettings": {
+                              "wght": 400,
+                              "slnt": 0
+                            }
+                          },
+                          "size": 28.791946411132812
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1:154",
+                      "type": "FRAME",
+                      "x": 272.59765625,
+                      "y": 0,
+                      "w": 173.59765625,
+                      "h": 50,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:155",
+                          "type": "TEXT",
+                          "x": 115.59765625,
+                          "y": 10.39593505859375,
+                          "w": 58,
+                          "h": 35,
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.9725490212440491,
+                                "g": 0.9764705896377563,
+                                "b": 0.9647058844566345
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "text": "元起",
+                          "font": {
+                            "family": "Inter",
+                            "style": "Regular",
+                            "variationSettings": {
+                              "wght": 400,
+                              "slnt": 0
+                            }
+                          },
+                          "size": 28.791946411132812
+                        },
+                        {
+                          "id": "1:156",
+                          "type": "TEXT",
+                          "x": 47.796875,
+                          "y": 0,
+                          "w": 63,
+                          "h": 50,
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "text": "888",
+                          "font": {
+                            "family": "DIN Alternate",
+                            "style": "Bold"
+                          },
+                          "size": 43.18791961669922
+                        },
+                        {
+                          "id": "1:157",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 10.39593505859375,
+                          "w": 43,
+                          "h": 35,
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.9725490212440491,
+                                "g": 0.9764705896377563,
+                                "b": 0.9647058844566345
+                              },
+                              "boundVariables": {}
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "text": "1晚",
+                          "font": {
+                            "family": "Inter",
+                            "style": "Regular",
+                            "variationSettings": {
+                              "wght": 400,
+                              "slnt": 0
+                            }
+                          },
+                          "size": 28.791946411132812
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1:158",
+              "type": "FRAME",
+              "x": 1,
+              "y": 83,
+              "w": 708,
+              "h": 100,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.9725490212440491,
+                    "g": 0.9764705896377563,
+                    "b": 0.9647058844566345
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "itemSpacing": 0,
+              "paddingTop": 32,
+              "paddingBottom": 32,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "children": [
+                {
+                  "id": "1:159",
+                  "type": "TEXT",
+                  "x": 70.5,
+                  "y": 32,
+                  "w": 180,
+                  "h": 36,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "text": "庭院露台房型｜",
+                  "font": {
+                    "family": "Alibaba PuHuiTi 3.0",
+                    "style": "55 Regular"
+                  },
+                  "size": 26
+                },
+                {
+                  "id": "1:160",
+                  "type": "TEXT",
+                  "x": 250.5,
+                  "y": 32,
+                  "w": 213,
+                  "h": 36,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "text": "沐雪/映雪(大床房)",
+                  "font": {
+                    "family": "Alibaba PuHuiTi 3.0",
+                    "style": "75 SemiBold"
+                  },
+                  "size": 26
+                },
+                {
+                  "id": "1:161",
+                  "type": "TEXT",
+                  "x": 463.5,
+                  "y": 32,
+                  "w": 174,
+                  "h": 36,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "text": "、雾眠(双床房)",
+                  "font": {
+                    "family": "Alibaba PuHuiTi 3.0",
+                    "style": "75 SemiBold"
+                  },
+                  "size": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:162",
+          "type": "FRAME",
+          "x": 0,
+          "y": 216,
+          "w": 710,
+          "h": 836,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9725490212440491,
+                "g": 0.9764705896377563,
+                "b": 0.9647058844566345
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokeWeight": 1,
+          "itemSpacing": 14,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:163",
+              "type": "FRAME",
+              "x": 1,
+              "y": 1,
+              "w": 708,
+              "h": 834,
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 2,
+              "itemSpacing": 32,
+              "paddingTop": 32,
+              "paddingBottom": 44,
+              "paddingLeft": 32,
+              "paddingRight": 32,
+              "children": [
+                {
+                  "id": "1:164",
+                  "type": "FRAME",
+                  "x": 32,
+                  "y": 32,
+                  "w": 644,
+                  "h": 516,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "itemSpacing": 28,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "children": [
+                    {
+                      "id": "1:165",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 296.5970153808594,
+                      "h": 76,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:166",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 28.8358211517334,
+                          "h": 34,
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "itemSpacing": 10,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "children": [
+                            {
+                              "id": "1:167",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 28.8358211517334,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "食",
+                              "font": {
+                                "family": "Inter",
+                                "style": "Semi Bold",
+                                "variationSettings": {
+                                  "wght": 600,
+                                  "slnt": 0
+                                }
+                              },
+                              "size": 28
+                            }
+                          ]
+                        },
+                        {
+                          "id": "1:168",
+                          "type": "GROUP",
+                          "x": 0,
+                          "y": 42,
+                          "w": 296.5970153808594,
+                          "h": 34,
+                          "children": [
+                            {
+                              "id": "1:169",
+                              "type": "TEXT",
+                              "x": 0.000010931675205938518,
+                              "y": 42,
+                              "w": 296.5970153808594,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "次日双人特色山野定食早餐",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1:170",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 104,
+                      "w": 644,
+                      "h": 412,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "itemSpacing": 8,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:171",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 28.8358211517334,
+                          "h": 34,
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "itemSpacing": 10,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "children": [
+                            {
+                              "id": "1:172",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 28.8358211517334,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "享",
+                              "font": {
+                                "family": "Inter",
+                                "style": "Semi Bold",
+                                "variationSettings": {
+                                  "wght": 600,
+                                  "slnt": 0
+                                }
+                              },
+                              "size": 28
+                            }
+                          ]
+                        },
+                        {
+                          "id": "1:173",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 42,
+                          "w": 644,
+                          "h": 370,
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "itemSpacing": 8,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "children": [
+                            {
+                              "id": "1:174",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "未迟下午茶咖啡券2张(美式、拿铁二选一)",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:175",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 42,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "首轮客房迷你吧畅饮",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:176",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 84,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "首轮客房欢迎水果",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:177",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 126,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "每日安神助眠甜汤",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:178",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 168,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "享受未迟私人管家一对一贴心服务",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:179",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 210,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "酒店公区戏水池免费使用",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:180",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 252,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "未迟联名款文创9折优惠",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:181",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 294,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "免费停车位、WI-FI免费使用",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:182",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 336,
+                              "w": 644,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "宠物友好，免清洁费，可携带一只40kg宠物,赠送宠物礼遇",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1:183",
+                  "type": "LINE",
+                  "x": 32,
+                  "y": 580,
+                  "w": 644,
+                  "h": 0,
+                  "fills": [],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "strokeWeight": 1
+                },
+                {
+                  "id": "1:184",
+                  "type": "FRAME",
+                  "x": 32,
+                  "y": 612,
+                  "w": 644,
+                  "h": 178,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "itemSpacing": 10,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "children": [
+                    {
+                      "id": "1:185",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "w": 644,
+                      "h": 34,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.16078431904315948,
+                            "g": 0.1764705926179886,
+                            "b": 0.16470588743686676
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "text": "可使用日期：即日起-2026/6/30",
+                      "size": 24
+                    },
+                    {
+                      "id": "1:186",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 42,
+                      "w": 644,
+                      "h": 136,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "itemSpacing": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:187",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 644,
+                          "h": 34,
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "children": [
+                            {
+                              "id": "1:188",
+                              "type": "TEXT",
+                              "x": 0,
+                              "y": 0,
+                              "w": 667,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "加价政策：周末不加价",
+                              "size": 24
+                            }
+                          ]
+                        },
+                        {
+                          "id": "1:189",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 34,
+                          "w": 644,
+                          "h": 102,
+                          "fills": [],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "itemSpacing": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "paddingLeft": 120,
+                          "paddingRight": 0,
+                          "children": [
+                            {
+                              "id": "1:190",
+                              "type": "TEXT",
+                              "x": 120,
+                              "y": 0,
+                              "w": 524,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "春节2026/2/14-2/22、五一2026/4/30-5/5、",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:191",
+                              "type": "TEXT",
+                              "x": 120,
+                              "y": 34,
+                              "w": 524,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "清明2026/4/3-4/5、端午2026/6/15-6/20",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            },
+                            {
+                              "id": "1:192",
+                              "type": "TEXT",
+                              "x": 120,
+                              "y": 68,
+                              "w": 524,
+                              "h": 34,
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "visible": true,
+                                  "opacity": 1,
+                                  "blendMode": "NORMAL",
+                                  "color": {
+                                    "r": 0.16078431904315948,
+                                    "g": 0.1764705926179886,
+                                    "b": 0.16470588743686676
+                                  },
+                                  "boundVariables": {}
+                                }
+                              ],
+                              "strokes": [],
+                              "strokeWeight": 1,
+                              "text": "在线补差500元/间夜",
+                              "font": {
+                                "family": "Alibaba PuHuiTi 3.0",
+                                "style": "55 Regular"
+                              },
+                              "size": 24
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

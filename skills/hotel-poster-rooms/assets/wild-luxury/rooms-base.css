@@ -1,0 +1,17 @@
+
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  [data-bg]{background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+  .rooms{display:flex;flex-direction:column;gap:60px;width:790px;padding:0;color:#3a3a3a;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+  .room{display:flex;flex-direction:column;gap:20px}
+  .room__header{display:flex;align-items:center;justify-content:space-between;padding:0 40px;color:#3a3a3a}
+  .room__name{font-family:"ChillDINGothic","寒蝉德黑体","Helvetica Neue",Arial,sans-serif;font-size:32px;line-height:1.2;font-weight:500;font-variation-settings:"wght" 500,"wdth" 850;letter-spacing:.02em;white-space:nowrap}
+  .room__meta{font:400 22px/1.2 "PingFang SC",sans-serif;white-space:nowrap}
+  /* ROOMS-NAME-FIT-015: start at32px; after fonts load select largest fitting 32/30/28/26px for each name, keeping meta22px and text gap>=12px. Record per-card font-size overrides; never shrink fitting names. */
+  .room__photos{display:flex;flex-direction:column;gap:12px;width:790px;padding:0 40px}
+  .room__main{width:710px;height:400px}
+  .room__pair{display:flex;gap:12px;width:710px}
+  .room__pair[data-photo-orientation="landscape"]{height:223px}
+  .room__pair>div{flex:1 1 0;min-width:0}
+  .room__stack{display:flex;flex-direction:column;gap:12px;width:710px}
+  .room__stack>div{width:710px;height:400px;flex:none}
+  

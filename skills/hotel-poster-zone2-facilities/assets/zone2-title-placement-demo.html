@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>zone2 title placement demo</title>
+  <link rel="stylesheet" href="./zone2-layouts.css">
+  <style>
+    .demo-stack{display:flex;flex-direction:column;gap:56px}
+    .demo-note{
+      width:710px;
+      margin:0 auto 20px;
+      font-size:18px;
+      line-height:1.6;
+      color:#6d6258;
+      text-align:center;
+    }
+    .demo-caption{
+      width:710px;
+      margin:0 auto 14px;
+      font-family:"Songti SC","STSong","SimSun",serif;
+      font-size:24px;
+      font-weight:700;
+      color:#3a2818;
+    }
+  </style>
+</head>
+<body class="zone2-demo-page">
+  <main class="zone2-demo-shell">
+    <h1 class="zone2-demo-title">zone2 标题放置示例</h1>
+    <p class="demo-note">只验证标题放置逻辑，不验证具体风格。单图进图内底部，多图放 section 外，多图可选下居中或上居左。</p>
+
+    <section class="demo-stack">
+      <article class="facility">
+        <div class="demo-caption">1. 单图类别：标题置于图片底部内部</div>
+        <div class="zone2-frame frame-photo tone-forest-a" style="height:320px;">
+          <span class="placeholder-tag">1 photo</span>
+          <span class="facility-overlay-label">茶室</span>
+        </div>
+      </article>
+
+      <article class="facility">
+        <div class="demo-caption">2. 多图类别：标题置于 section 底部居中</div>
+        <div class="f3b zone2-frame">
+          <div class="big tone-warm-a"><span class="placeholder-tag">big</span></div>
+          <div class="stack">
+            <div class="cell tone-warm-b"><span class="placeholder-tag">small</span></div>
+            <div class="cell tone-neutral-a"><span class="placeholder-tag">small</span></div>
+          </div>
+        </div>
+        <div class="facility__label facility__label--bottom">咖啡厅</div>
+      </article>
+
+      <article class="facility">
+        <div class="demo-caption">3. 多图类别：标题置于 section 顶部居左</div>
+        <div class="facility__label facility__label--top zone2-frame">餐厅</div>
+        <div class="f3c zone2-frame">
+          <div class="top tone-blue-a"><span class="placeholder-tag">top</span></div>
+          <div class="bottom">
+            <div class="cell tone-warm-c"><span class="placeholder-tag">left</span></div>
+            <div class="cell tone-warm-b"><span class="placeholder-tag">right</span></div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

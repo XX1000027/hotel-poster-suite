@@ -1,0 +1,50 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "N",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "可以登入了",
+  "base_asset": "../package-N-dense-exchange-split.html",
+  "scope": "Complete N single-store villa branch: external price summary, left store/room, right benefits, integrated rules. Multi-store branch not adapted. Sample copy only.",
+  "title_owner": "full-poster",
+  "module_title_count": 0,
+  "local_title_css_count": 0,
+  "card_header_preserved": true,
+  "package_role_subtrees_unchanged": true,
+  "resource_paths_checked": true,
+  "preview_render": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 730,
+    "left": 30,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "unloaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "unloaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "ChillDINGothic",
+        "status": "loaded"
+      }
+    ]
+  },
+  "validation_limit": "Preview and asset omit module title. Unused WildFliggy/WildScript fonts are unloaded by design. Used fonts/resources, render and DOM checked; not source-PDF sales validation.",
+  "asset_sha256": "aa3a476f041716bdbd833791361f9bb287227df9fdcc2b8997a09c45f0bfe607",
+  "css_sha256": "68628b4d8cc49e737892878d5e851b73fa5d645a70c3a268407a3898c7118cfb"
+}

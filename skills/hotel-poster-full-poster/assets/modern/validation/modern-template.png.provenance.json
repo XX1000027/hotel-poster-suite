@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "status": "captured",
+  "selector": ".poster",
+  "html": {
+    "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html",
+    "sha256": "e952eaa2737e76ca014f43c18f53b19490acf70814b7a252a903a51adafa741a"
+  },
+  "plan": {
+    "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/asset-plan.json",
+    "sha256": "a42df94e01508a9ed09e674529b617750c5f727354a183b2f90d821c879d7ef7"
+  },
+  "png": {
+    "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/modern-template.png",
+    "sha256": "41d4393c739b07c6b9a6a1c2694c34fa64cc8ddf2fbf3ad619eb2a6e80c9e824"
+  },
+  "resources": [
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html",
+      "sha256": "e952eaa2737e76ca014f43c18f53b19490acf70814b7a252a903a51adafa741a"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/asset-plan.json",
+      "sha256": "a42df94e01508a9ed09e674529b617750c5f727354a183b2f90d821c879d7ef7"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/theme.css",
+      "sha256": "f15fe49459075b6665d7e52690ea9c19602cc66954ac04e1f129dec903a92eaa"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-194.png",
+      "sha256": "97d32a49c6076c3f5d44cb8ace72aab792835e7b4d58cbf3809acd03089f722d"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-199.png",
+      "sha256": "a48123bb92e00dfd071c95339622c9497aae58c7939126c10bcc34d1579eb595"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-201.png",
+      "sha256": "6a706ad3832d567850661ced615b4fe3f4e8619258a8fc92dd36582ff6f94666"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-202.png",
+      "sha256": "5d91e3ff15493054138ae2b19aee46a6e39f631321e538fa5d57c9f3f0283caf"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-209.png",
+      "sha256": "cdff5e4cfbbae623a7cc28bd8ae99a627d024a7e0cac1cf766f88ffe145eff44"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-218.png",
+      "sha256": "77945a43681f452015ff97364d3456b357be4aad42833bdcc56ec765072f7365"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-220.png",
+      "sha256": "736f04b03e4d61a541c46f2f85485c2b95df0c6401daebf40bbbcb65598b35ee"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-221.png",
+      "sha256": "85a4be7e7d9aab161b2bc2724bfb7b337c42d621b70ec0d8e57f62c1353c2e61"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-225.png",
+      "sha256": "ab41dce60526c524ef624b2110d0844d560e1fb19d80a68702ea3200fb64c68f"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-238.png",
+      "sha256": "2cc2957c499ffdfbd8d19a741e9abbf4817fe05827854e13c4c26443084a9e27"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-240.png",
+      "sha256": "cdb88bdf929246db4eca1f95aad0c9490b6c4e906de20a8b0635d38b33180d20"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/photos/1-241.png",
+      "sha256": "4d98a730bb46a2185d8b59d6fb138d91e709d9aa3b6011c82b4694bb4ce5f94f"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/fonts/ChillDINGothicVF.ttf",
+      "sha256": "305d32d1f2cf5097a1cc9572478d006b3c2b4c3773175a5ef391de8a5f3c5758"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/fonts/AlibabaPuHuiTi-2-55-Regular.ttf",
+      "sha256": "a22ad467d9d6b4c9a0b2e033927ed41592743c987546a7397215ce96b850743b"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf",
+      "sha256": "26ba18472bdf8115ea7990f6798b12ef02ac6462993811c0974565de1c4bcc26"
+    }
+  ]
+}

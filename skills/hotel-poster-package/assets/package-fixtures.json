@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2026-06-25",
+  "validators": {
+    "packageScript": "python3 /__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/scripts/validate_package_html.py",
+    "moduleHook": "python3 /__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py package"
+  },
+  "positiveFixtures": [
+    {
+      "id": "puyuyeshe_l",
+      "layout": "L",
+      "path": "/__HOTEL_POSTER_SUITE__/home/Desktop/poster/package-demos/puyuyeshe-package-demo.html",
+      "checks": [
+        "single shared price",
+        "white baseplate",
+        "slab visible above white background",
+        "no price-room header"
+      ]
+    },
+    {
+      "id": "conglaiman_g",
+      "layout": "G",
+      "path": "/__HOTEL_POSTER_SUITE__/home/Desktop/poster/package-demos/conglaiman-package-demo.html",
+      "checks": [
+        "integrated card",
+        "price-to-benefits divider",
+        "benefits-to-rules divider"
+      ]
+    },
+    {
+      "id": "mingxunbieyuan_h_variant",
+      "layout": "H",
+      "path": "/__HOTEL_POSTER_SUITE__/home/Desktop/poster/package-demos/mingxunbieyuan-package-demo.html",
+      "checks": [
+        "store name in header",
+        "room-price two-column row",
+        "no added wireframe text"
+      ]
+    },
+    {
+      "id": "yuyuanxiangye_j",
+      "layout": "J",
+      "path": "/__HOTEL_POSTER_SUITE__/home/Desktop/poster/package-demos/yuyuanxiangye-package-demo.html",
+      "checks": [
+        "compact prices",
+        "no divider line between prices",
+        "prices vertically centered"
+      ]
+    },
+    {
+      "id": "asset_h_standard",
+      "layout": "H",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-H-heikuang.html",
+      "checks": [
+        "multi-store rows",
+        "297px store column",
+        "89px row height"
+      ]
+    },
+    {
+      "id": "asset_j_standard",
+      "layout": "J",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-J-compact-price.html",
+      "checks": [
+        "padding-block 16px",
+        "no internal borders"
+      ]
+    },
+    {
+      "id": "asset_g_standard",
+      "layout": "G",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-G-conglaiman.html",
+      "checks": [
+        "two divider structure",
+        "room row alignment"
+      ]
+    },
+    {
+      "id": "asset_l_standard",
+      "layout": "L",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-L-p10-single-price-roomlist.html",
+      "checks": [
+        "710x155 geometry",
+        "202+22+486 split",
+        "no header",
+        "white baseplate",
+        "34px combined-block bottom breathing",
+        "stacked long rule"
+      ]
+    }
+  ],
+  "negativeFixtures": [
+    {
+      "id": "layout_l_fake_header",
+      "layout": "L",
+      "path": "/private/tmp/package-L-negative.html",
+      "expectedFailureContains": "Layout L 主体不应补 `价格/房型` 表头。"
+    }
+  ],
+  "priorityNext": [
+    "A room-text left-aligned contract",
+    "I 158/342/209 column contract",
+    "I-destination .pkg-body zebra wrapper",
+    "E/F benefits direction audit",
+    "H single-store semantic detection"
+  ]
+}

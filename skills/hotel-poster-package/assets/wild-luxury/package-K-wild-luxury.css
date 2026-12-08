@@ -1,0 +1,10 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+@font-face{font-family:ChillDINGothic;src:url('authoring-reference/fonts/ChillDINGothicVF.ttf')}
+html,body{background:#dce5d8}.poster{box-shadow:none;--pkg-heading:#344c43;--pkg-stroke:#344c43;--pkg-head-bg:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65) 100%);--pkg-head-text:#fff;--pkg-store-bg:#fffbf2}
+.store-benefit-card{background:#fffbf2}.store-list,.store-block+.store-block{border-color:rgba(52,76,67,.3)}
+.store-benefit-card__head>div{font:400 32px/1 ChillDINGothic,sans-serif}.store-benefit-card__head>div+div{border-left:0}
+.benefit__tag{font:400 26px/36px WildSemi,sans-serif;color:#8fcb45;white-space:nowrap}.benefit__tag .accent{font:400 26px/36px WildJun,sans-serif;color:#032c13}
+
+/* Match the established wild-luxury outer stroke without changing column geometry. */
+.store-benefit-card{outline:1.5px solid #344c43;outline-offset:-1.5px}

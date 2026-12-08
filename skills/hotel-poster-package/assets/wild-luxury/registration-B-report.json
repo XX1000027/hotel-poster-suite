@@ -1,0 +1,29 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "B",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "source": "../package-B-qiuye.html",
+  "confirmation": "现在把这个登记为对应layout的野奢变体",
+  "reference_html": "/__HOTEL_POSTER_SUITE__/home/Downloads/云渡-野奢-full-poster/index.html",
+  "asset_sha256": "3ca6cc72112e14e38bbc80702fa8585c384c4c7ea9f89b00599e2896c67869fd",
+  "checks": {
+    "complete_family_roles": true,
+    "rules_outside_benefits": true,
+    "current_project_render": "render-report.json"
+  },
+  "diagnostic_note": "Full-poster specification diagnostics retain failures; registration is not a claim that all harness checks pass.",
+  "spec": {
+    "header_height": 79,
+    "price_room": "continuous equal columns; no gaps; outer radius12; outline1.5px #344c43; internal divider rgba(52,76,67,.3); no header divider",
+    "benefits": "independent #fffbf2 card, same outline and radius",
+    "rules": "outside colored cards; transparent; no border; left inset12; margin top24; key WildPackageJun27/35; body PingFang SC400 25/35"
+  },
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

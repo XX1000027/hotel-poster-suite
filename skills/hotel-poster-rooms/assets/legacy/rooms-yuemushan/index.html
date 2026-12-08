@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>悦慕山 · 房型介绍 (Style A 简约式)</title>
+<style>
+  /* ============================================================
+     悦慕山 房型介绍 demo (Style A 简约式)
+     线框：海螺沟悦慕山.xlsx 行 53-82
+     图包：悦慕山图包
+
+     结构：
+     - Section title "房型介绍" 44px Songti Bold 居中
+     - 2 个 room card（gap-60 between）：
+       - header: 房型名 32px ChillDINGothic + 床型/面积 22px PingFang
+       - 主图 710×400
+       - 双图 each ~349×223 (gap-12)
+     - 全部用 div + background-image
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0 0;       /* 顶部呼吸（demo 模拟前面有内容衔接）*/
+  }
+
+  [data-bg]{
+    background-size:cover;
+    background-position:center bottom;
+    background-repeat:no-repeat;
+  }
+
+  /* ============ Section 标题 ============ */
+  .section-title{
+    text-align:center;
+    margin-bottom:32px;
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#3a3a3a;
+    letter-spacing:0.02em;
+  }
+
+  /* ============ Room cards 容器 ============ */
+  .rooms{
+    display:flex;
+    flex-direction:column;
+    gap:60px;             /* room → room */
+    padding-bottom:80px;  /* 底部呼吸 */
+  }
+
+  /* ============ Room card ============ */
+  .room{
+    display:flex;
+    flex-direction:column;
+    gap:20px;             /* header → photos */
+  }
+
+  .room__header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;       /* mixed 高度元素居中对齐（rule 1）*/
+    padding:0 40px;
+    color:#3a3a3a;
+  }
+  .room__name{
+    font-family:"ChillDINGothic","寒蝉德黑体","Helvetica Neue",Arial,sans-serif;
+    font-size:32px;
+    line-height:1.2;
+    font-weight:500;
+    font-variation-settings:"wght" 500,"wdth" 850;
+    letter-spacing:0.02em;
+    white-space:nowrap;
+  }
+  .room__meta{
+    font:400 22px/1.2 "PingFang SC",sans-serif;
+    white-space:nowrap;
+  }
+
+  .room__photos{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:0 40px;
+  }
+  .room__main{
+    width:710px;
+    height:400px;
+  }
+  .room__pair{
+    display:flex;
+    gap:12px;
+    height:223px;
+  }
+  .room__pair > div{
+    flex:1 1 0;
+    min-width:0;
+  }
+.oriental-room__header .room__name{font-family:"Sky Heart Clear Serif SC","Songti SC",serif;font-size:32px;line-height:1.2;font-weight:400}.oriental-room__header .room__meta{font:400 22px/1.2 "PingFang SC",sans-serif}
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- Section title -->
+  <header class="section-title">
+    <h2>房型介绍</h2>
+  </header>
+
+  <!-- Rooms 容器 -->
+  <div class="rooms">
+
+    <!-- Room 1 -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">苔痕绿私汤双床房</h3>
+        <p class="room__meta">2张1.5米双人床｜40m²</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/room1-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/room1-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/room1-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Room 2 -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">水天色·Nila｜私汤大床房</h3>
+        <p class="room__meta">1张1.8米大床｜40m²</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/room2-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/room2-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/room2-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=790,initial-scale=1">
+  <title>东方套餐 · Layout L Asset</title>
+  <style>
+    @font-face{font-family:"Sky Heart Clear Serif SC";src:url("../SkyHeartClearSerifSC-Regular.ttf") format("truetype");font-weight:400 500;font-display:swap}
+    :root{--oriental-ink:#25150a;--oriental-heading:#5d453e;--oriental-body:#88716a;--oriental-accent:#f65d06;--oriental-line:#946d59;--oriental-paper:#f5f1ed;--oriental-content-font:"Sky Heart Clear Serif SC","Songti SC",serif;--pkg-rule-key-color:var(--oriental-heading)}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html,body{min-height:100%;background:#e7e4df}body{display:flex;justify-content:center;padding:32px 0;font-family:"PingFang SC",sans-serif}.demo-shell{width:790px;padding:40px;background:#faf8f5;overflow:hidden}
+    .oriental-package{width:710px;color:var(--oriental-ink);font-family:var(--oriental-content-font);overflow:visible}
+    .single-price-roomlist{width:710px;height:155px;margin:0 auto;display:grid;grid-template-columns:202px 486px;column-gap:22px;align-items:stretch;background:#fff;border:2px solid var(--oriental-ink);border-radius:0;overflow:visible}
+    .single-price-roomlist__price{position:relative;z-index:1;height:155px;min-height:155px;background:var(--oriental-ink);border:0;border-radius:0;overflow:hidden}
+    .single-price-roomlist__nights{position:absolute;top:32px;left:0;right:0;text-align:center;color:#fff;font:500 29px/1 "PingFang SC",sans-serif;white-space:nowrap}
+    .single-price-roomlist__amount{position:absolute;top:78px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:flex-end;justify-content:center;gap:3px;white-space:nowrap}
+    .single-price-roomlist__num{display:block;color:var(--oriental-accent);font:400 46px/.86 var(--oriental-content-font)}
+    .single-price-roomlist__unit{display:block;color:#fff;font:500 29px/1 "PingFang SC",sans-serif}
+    .single-price-roomlist__rooms{height:155px;min-height:155px;display:flex;align-items:center}
+    .single-price-roomlist__rooms p{width:464px;max-width:464px;color:var(--oriental-ink);font:500 28px/42px var(--oriental-content-font);text-align:left}
+    .combined-block{width:710px;margin:24px 0 0;padding:34px 40px 34px;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(247,240,230,.10));border:0;border-radius:0}
+    .benefits{display:flex;flex-direction:column;gap:0}.benefit{position:relative;display:grid;grid-template-columns:84px 1fr;gap:12px;padding:0 0 28px;color:var(--oriental-body);font:300 24px/1.55 "PingFang SC",sans-serif}.benefit+.benefit{padding-top:28px}.benefit+.benefit::before{content:"";position:absolute;top:0;left:0;width:630px;height:1px;background:rgba(148,109,89,.42)}
+    .benefit__tag,.oriental-benefit__tag{display:flex;align-items:center;gap:10px;color:var(--oriental-ink)}.oriental-benefit__label{font:400 30px/1 var(--oriental-content-font)}.oriental-benefit__icon{width:25px;height:25px;object-fit:contain}.oriental-benefit__icon--food{transform:rotate(-45deg)}
+    .benefit__content,.oriental-benefit__content{min-width:0;color:var(--oriental-body);font:300 24px/1.55 "PingFang SC",sans-serif}.benefit__content>div+div{margin-top:10px}
+    .oriental-rules-divider{width:710px;height:11px;margin:0 -40px 28px;display:grid;grid-template-columns:5px 1fr 5px;align-items:center;gap:11px}.oriental-rules-divider::before,.oriental-rules-divider::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--oriental-line)}.oriental-rules-divider span{height:1px;background:var(--oriental-line);opacity:.78}
+    .rules,.oriental-rules{display:flex;flex-direction:column;gap:12px;margin-top:0;padding-top:0;border-top:0;color:var(--oriental-body);font:300 23px/1.55 "PingFang SC",sans-serif}.rule,.shared-rule{display:flex;align-items:baseline;gap:8px}.rule__key,.shared-rule__key{flex-shrink:0;color:var(--pkg-rule-key-color);font:400 24px/1.5 var(--oriental-content-font)}.rule__value,.shared-rule__value{flex:1;min-width:0;color:var(--oriental-body);font:300 23px/1.55 "PingFang SC",sans-serif}
+  .single-price-roomlist__rooms [data-room-name]{display:inline-block;white-space:nowrap}
+</style>
+</head>
+<body>
+  <main class="demo-shell">
+    <!-- ASSET-SOURCE: ../package-L-p10-single-price-roomlist.html + approved Oriental Layout L variant | reused: complete Layout L price-room, benefits and rules family | adapted: user-approved strict rectangular geometry, solid Oriental header ink price slab, Sky Heart room copy, Oriental accent price and canonical benefits/rules typography -->
+    <section class="oriental-package" data-layout="L" data-package-style="oriental" data-package-family="L-oriental" data-package-group="asset-demo" data-asset-state="approved">
+      <section class="single-price-roomlist" data-package-role="price-room"><div class="single-price-roomlist__price"><div class="single-price-roomlist__nights">2晚</div><div class="single-price-roomlist__amount"><span class="single-price-roomlist__num">1688</span><span class="single-price-roomlist__unit">元起</span></div></div><div class="single-price-roomlist__rooms" data-room-fit-mode="edge-balanced" data-room-text-width="464" data-room-side-gap="22"><p data-oriental-role="price-room-copy"><span data-room-name>示例山景大床房、</span><span data-room-name>示例庭院双床房、</span><span data-room-name>示例竹林套房</span></p></div></section>
+      <section class="combined-block">
+        <div class="benefits" data-package-role="benefits"><div class="benefit"><div class="benefit__tag oriental-benefit__tag oriental-benefit__label" data-benefit-source-tag="食" data-oriental-role="benefit-tag">食<img class="oriental-benefit__icon oriental-benefit__icon--food" data-benefit-icon="food" src="components/oriental-benefit-food.svg" alt=""></div><div class="benefit__content oriental-benefit__content" data-oriental-role="benefit-body"><div>精选双人早餐</div><div>欢迎茶点1份</div></div></div><div class="benefit"><div class="benefit__tag oriental-benefit__tag oriental-benefit__label" data-benefit-source-tag="享" data-oriental-role="benefit-tag">享<img class="oriental-benefit__icon" data-benefit-icon="gift" src="components/oriental-benefit-gift.svg" alt=""></div><div class="benefit__content oriental-benefit__content" data-oriental-role="benefit-body"><div>特色体验1次</div><div>免费停车位</div><div>免费无线网络</div></div></div></div>
+        <div class="oriental-rules-divider" aria-hidden="true"><span></span></div>
+        <div class="rules oriental-rules" data-package-role="rules"><div class="rule shared-rule"><span class="rule__key shared-rule__key" data-oriental-role="rule-key">可使用日期：</span><span class="rule__value shared-rule__value" data-oriental-role="rule-body">即日起-2026/12/31</span></div><div class="rule shared-rule"><span class="rule__key shared-rule__key" data-oriental-role="rule-key">加价规则：</span><span class="rule__value shared-rule__value" data-oriental-role="rule-body">周末及节假日按门店规则补差</span></div></div>
+      </section>
+    </section>
+  </main>
+<script data-package-l-room-fit src="../package-l-room-fit.js"></script></body>
+</html>

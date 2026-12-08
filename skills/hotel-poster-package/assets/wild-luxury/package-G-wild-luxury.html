@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout G · 一体套餐卡（样式预览）</title>
+<style>
+  
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+
+
+  
+  .card{
+    margin:0 40px;
+    width:710px;
+    background:#fdf6e8;
+    border-radius:8px;
+    padding:36px 44px;
+  }
+
+  
+  .room-row{
+    display:flex;
+    align-items:center;
+    min-height:48px;
+    color:#19090a;
+    font:400 30px/1 "Inter","PingFang SC",sans-serif;
+  }
+  .room-row + .room-row{
+    margin-top:18px;
+  }
+  .room-row__line{
+    width:100%;
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:24px;
+  }
+  .room-row__name{
+    display:block;
+    min-width:0;
+    line-height:1;
+    white-space:nowrap;
+    transform:translateY(-1px);
+  }
+  .room-row__price{
+    display:inline-flex;
+    align-items:flex-end;
+    gap:5px;
+    color:#2f241c;
+    font:400 30px/1 "Inter","PingFang SC",sans-serif;
+    white-space:nowrap;
+  }
+  .room-row__price > span{
+    display:block;
+    line-height:1;
+  }
+  .room-row__price .num{
+    display:block;
+    font:700 44px/.86 "Inter","DIN Alternate","Helvetica Neue",sans-serif;
+    color:#ff4800;
+    transform:translateY(1px);
+  }
+
+  
+  .divider{
+    margin:32px 0;
+    border-top:1px solid rgba(25,9,10,0.15);
+  }
+
+  
+  .benefits{
+    color:#19090a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .benefit{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+  }
+  .benefit + .benefit{
+    margin-top:20px;
+  }
+  .benefit__tag{
+    flex-shrink:0;
+    font:400 30px/1 "Inter","PingFang SC",sans-serif;
+    color:#19090a;
+    white-space:nowrap;
+  }
+  .benefit__tag .accent{
+    font-size:28px;
+    color:#ff4800;
+    margin:0 4px;
+  }
+  .benefit__items{
+    flex:1;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+  
+  .benefit__paren{
+    display:inline-block;
+    white-space:nowrap;
+  }
+
+  
+  .rules{
+    color:#19090a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .rule{
+    display:flex;
+    align-items:baseline;
+  }
+  .rule + .rule{
+    margin-top:8px;
+  }
+  .rule__key{
+    flex-shrink:0;
+    color:#736961;
+  }
+  .rule__value{
+    flex:1;
+    min-width:0;
+    color:#19090a;
+  }
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-G-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury"><section class="package-section" data-benefits-state="present" data-layout="G" data-package-gamily="G-wild-luxury" data-package-group="sample-G" data-package-style="wild-luxury" data-rules-state="present">
+
+<div class="card" data-package-role="price-room">
+<!-- 1:1 价房映射 -->
+<div class="room-row">
+<div class="room-row__line">
+<span class="room-row__name">听雨大床房/崧慢大床房</span>
+<span class="room-row__price"><span class="lab">1晚</span><span class="num">799</span><span class="unit">元起</span></span>
+</div>
+</div>
+<div class="room-row">
+<div class="room-row__line">
+<span class="room-row__name">拾雪大床房</span>
+<span class="room-row__price"><span class="lab">1晚</span><span class="num">1099</span><span class="unit">元起</span></span>
+</div>
+</div>
+<div class="divider"></div>
+<!-- 权益 -->
+<div class="benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="accent">食</span>」</span>
+<div class="benefit__items">
+<div>当地特色双人早餐</div>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="accent">享</span>」</span>
+<div class="benefit__items">
+<div>双人下午茶</div>
+<div>双人晚安甜品</div>
+<div>入住享欢迎水果</div>
+<div>入住享伴手礼一份，离店伴手礼</div>
+<div>旅拍服务</div>
+<div>免费停车位、WI-FI免费使用</div>
+<div>宠物友好，免清洁费，可携带一只10kg以内宠物</div>
+</div>
+</div>
+</div>
+<div class="divider"></div>
+<!-- 规则 -->
+<div class="rules" data-package-role="rules">
+<div class="rule">
+<span class="rule__key">可使用日期：</span>
+<span class="rule__value">即日起-2026/5/31</span>
+</div>
+<div class="rule">
+<span class="rule__key">加价政策：</span>
+<span class="rule__value">周末/清明不加价；五一2026/5/1-5/5在线补差600元/间夜</span>
+</div>
+</div>
+</div>
+</section></div>
+</body>
+</html>

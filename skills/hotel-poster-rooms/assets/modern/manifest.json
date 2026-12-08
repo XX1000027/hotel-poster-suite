@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "style": "modern",
+  "source": {
+    "fileKey": "i62NbHF2d8yW8LfHbr9kth",
+    "frame": "1:139",
+    "node": "1:224"
+  },
+  "asset": "rooms-modern.html",
+  "status": "registered-render-verified",
+  "scope": "Frame108 reference combination; other layouts use existing content routing and require adaptation",
+  "shared_theme": "../../../hotel-poster-full-poster/assets/modern/theme.css",
+  "module_title_owner": "hotel-poster-full-poster",
+  "validation_report": "../../../hotel-poster-full-poster/assets/modern/registration-browser-report.json",
+  "render_verified_combinations": [
+    "main-plus-pair"
+  ],
+  "v2": {
+    "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/assets/modern/rooms-modern-v2.html",
+    "theme": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/theme-v2.css",
+    "status": "updated-user-approved-style",
+    "source_node": "46:1345"
+  }
+}

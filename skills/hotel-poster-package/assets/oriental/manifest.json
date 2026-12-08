@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "hotel-package-oriental-family-v1",
+  "style": "oriental",
+  "verified_variants": {
+    "A": "package-A-oriental.html",
+    "B": "package-B-oriental.html",
+    "E": "package-E-oriental.html",
+    "L": "package-L-oriental.html",
+    "N": "package-N-oriental.html"
+  },
+  "components": {
+    "header": "components/oriental-package-header-component.css",
+    "food_icon": "components/oriental-benefit-food.svg",
+    "gift_icon": "components/oriental-benefit-gift.svg",
+    "drink_icon": "components/oriental-benefit-drink.svg",
+    "play_icon": "components/oriental-benefit-play.svg"
+  },
+  "reference": "../../references/oriental-package-style.md",
+  "selection_policy": "Select the A-N information layout first, then require the verified full Oriental asset with the same layout id. If no matching verified variant exists, stop generation; create a new full Oriental asset using the shared components as authoring inputs, validate it, and register it before use. Base-layout-plus-components is not a deliverable fallback."
+}

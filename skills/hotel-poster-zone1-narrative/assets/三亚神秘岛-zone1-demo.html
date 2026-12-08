@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>三亚神秘岛隐世酒店·zone1 demo</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+.poster{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18);overflow:hidden}
+.gongqu{padding:0 40px}
+
+/* zone1 section */
+.z1-sec{margin-bottom:64px}
+.z1-sec:last-child{margin-bottom:0}
+
+/* 居中式文段 */
+.sec-center{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.sec-center .title{font:500 32px/1 "Songti SC","STSongti-SC-Black",serif;color:#3a2818;white-space:nowrap}
+.sec-center .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;width:540px}
+
+/* 单张全宽 */
+.single-photo{width:710px;height:380px;overflow:hidden}
+.single-photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Group: 竖图左大(325) + 右列(body+横图小369×230) */
+.grp{display:grid;grid-template-columns:325px 369px;column-gap:16px}
+.grp .left{overflow:hidden;position:relative}
+.grp .left img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.grp .right{display:flex;flex-direction:column}
+.grp .right .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;padding-top:6px}
+.grp .right .photo{margin-top:24px;width:369px;height:230px;overflow:hidden}
+.grp .right .photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Group 镜像: 左列(横图+body) + 右大竖图 */
+.grp-mirror{display:grid;grid-template-columns:369px 325px;column-gap:16px}
+.grp-mirror .left{display:flex;flex-direction:column}
+.grp-mirror .left .photo{width:369px;height:230px;overflow:hidden}
+.grp-mirror .left .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.grp-mirror .left .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;padding-top:24px}
+.grp-mirror .right{overflow:hidden;position:relative}
+.grp-mirror .right img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <section class="gongqu">
+
+    <!-- Section 1: 有标题 — 1张横图 → 单张全宽 + 居中式文段 -->
+    <div class="z1-sec">
+      <div class="single-photo"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone1/三亚海棠湾神秘岛酒店-56.jpg" alt=""></div>
+      <div class="sec-center">
+        <div class="title">别墅院落·私密庭院</div>
+        <div class="body">酒店位于海棠湾国家海岸土福湾，酒店被天然椰林环绕，背靠海岸风，打开窗帘就是延绵的热带风情。既靠近国际免税城核心购物圈，又远离人流密集带，保留了度假的松弛与安静。</div>
+      </div>
+    </div>
+
+    <!-- Section 2: 无标题 — 1竖+1横 → Group(竖图左+右列body+横图) -->
+    <div class="z1-sec">
+      <div class="grp">
+        <div class="left"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone2/三亚海棠湾神秘岛酒店-20.jpg" alt=""></div>
+        <div class="right">
+          <div class="body">步行6分钟即可抵达沙滩。我们的设计以"质朴、内敛、自然"为哲学，在光、艺术与绿意之间，找到生活最本眞的节奏</div>
+          <div class="photo"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone2/三亚海棠湾神秘岛酒店-54.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: 无标题 — 1竖+1横 → Group镜像(左列横图+body + 竖图右) -->
+    <div class="z1-sec">
+      <div class="grp-mirror">
+        <div class="left">
+          <div class="photo"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone3/三亚海棠湾神秘岛酒店-8.jpg" alt=""></div>
+          <div class="body">酒店的设计从睡眠开始。从金可儿护脊床品，到ZaraHome卧室纯棉系列，柔软枕芯、静音隔声系统，这是一种能够怀抱着的松弛，打造一夜熟睡的理想场域。</div>
+        </div>
+        <div class="right"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone3/三亚海棠湾神秘岛酒店-62.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <!-- Section 4: 无标题 — 1竖+1横 → Group(竖图左+右列body+横图) -->
+    <div class="z1-sec">
+      <div class="grp">
+        <div class="left"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone4/三亚海棠湾神秘岛酒店-37.jpg" alt=""></div>
+        <div class="right">
+          <div class="body">柚木柜的温润、藤编椅的松弛、铜灯的光晕，都是可触摸的叙事。这里没有冰冷的工业复制，只有材料与时光交织的居住艺术。</div>
+          <div class="photo"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/三亚海棠湾神秘岛酒店-1/zone4/三亚海棠湾神秘岛酒店-58.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+</body>
+</html>

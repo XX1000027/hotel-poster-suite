@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-05",
+  "status": "documentation-routing-checked",
+  "layouts": 7,
+  "entries": [
+    {
+      "layout": "html-hero-01",
+      "variant": "base",
+      "asset": "assets/layout-01/hero-layout-01.html",
+      "reference": "references/layout-01.md"
+    },
+    {
+      "layout": "html-hero-02",
+      "variant": "base",
+      "asset": "assets/layout-02/hero-layout-02.html",
+      "reference": "references/layout-02.md"
+    },
+    {
+      "layout": "html-hero-02",
+      "variant": "two-character",
+      "asset": "assets/layout-02/hero-layout-02.html",
+      "reference": "references/layout-02.md"
+    },
+    {
+      "layout": "html-hero-02",
+      "variant": "three-character",
+      "asset": "assets/layout-02/hero-layout-02-three.html",
+      "reference": "references/layout-02.md"
+    },
+    {
+      "layout": "html-hero-03",
+      "variant": "base",
+      "asset": "assets/layout-03/hero-layout-03.html",
+      "reference": "references/layout-03.md"
+    },
+    {
+      "layout": "html-hero-03",
+      "variant": "four-character",
+      "asset": "assets/layout-03/hero-layout-03.html",
+      "reference": "references/layout-03.md"
+    },
+    {
+      "layout": "html-hero-03",
+      "variant": "five-character",
+      "asset": "assets/layout-03/hero-layout-03-five.html",
+      "reference": "references/layout-03.md"
+    },
+    {
+      "layout": "html-hero-03",
+      "variant": "single_store_preview",
+      "asset": "assets/layout-03/hero-layout-03-single.html",
+      "reference": "references/layout-03.md"
+    },
+    {
+      "layout": "html-hero-04",
+      "variant": "base",
+      "asset": "assets/layout-04/hero-layout-04.html",
+      "reference": "references/layout-04.md"
+    },
+    {
+      "layout": "html-hero-05",
+      "variant": "base",
+      "asset": "assets/layout-05/hero-layout-05.html",
+      "reference": "references/layout-05.md"
+    },
+    {
+      "layout": "html-hero-05",
+      "variant": "tongdui-two-line",
+      "asset": "assets/layout-05/hero-layout-05-tongdui.html",
+      "reference": "references/layout-05-two-line.md"
+    },
+    {
+      "layout": "html-hero-05",
+      "variant": "long-name-two-line",
+      "asset": "assets/layout-05/hero-layout-05-long-name.html",
+      "reference": "references/title-and-contrast.md"
+    },
+    {
+      "layout": "html-hero-06",
+      "variant": "base",
+      "asset": "assets/layout-06/hero-layout-06.html",
+      "reference": "references/layout-06.md"
+    },
+    {
+      "layout": "html-hero-07",
+      "variant": "base",
+      "asset": "assets/layout-07/hero-layout-07.html",
+      "reference": "references/layout-07.md"
+    },
+    {
+      "layout": "html-hero-07",
+      "variant": "single_preview",
+      "asset": "assets/layout-07/hero-layout-07-single.html",
+      "reference": "references/layout-07.md"
+    }
+  ],
+  "checks": [
+    "all active and variant references linked",
+    "visual reference paths exist",
+    "layout-specific avoidance guidance present",
+    "Layout03 overlap ambiguity narrowed",
+    "Layout05 937px exchange canvas corrected"
+  ],
+  "not_performed": [
+    "new-photo visual validation for every layout",
+    "automatic building overlap detection",
+    "runtime or asset geometry changes"
+  ]
+}

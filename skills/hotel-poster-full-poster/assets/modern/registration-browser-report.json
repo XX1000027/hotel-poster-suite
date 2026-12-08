@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "errors": [],
+  "checks": [
+    "Three clipped Figma background exports use one crop only",
+    "Foreground offsets 463/483/503px",
+    "Room header/photo edges and text clearance",
+    "Bundled fonts loaded",
+    "4x narrative copy grows flow without stretching backdrop"
+  ],
+  "measured": {
+    "zone1": {
+      "scene": {
+        "x": 0,
+        "y": 1372,
+        "w": 790,
+        "h": 1408.25
+      },
+      "foreground": {
+        "x": 40,
+        "y": 1835,
+        "w": 710,
+        "h": 945.25
+      },
+      "background": {
+        "x": 0,
+        "y": 1372,
+        "w": 790,
+        "h": 644
+      },
+      "natural": [
+        790,
+        644
+      ]
+    },
+    "zone2": {
+      "scene": {
+        "x": 0,
+        "y": 2780.25,
+        "w": 790,
+        "h": 1340.03125
+      },
+      "foreground": {
+        "x": 40,
+        "y": 3263.25,
+        "w": 710,
+        "h": 857.03125
+      },
+      "background": {
+        "x": 0,
+        "y": 2780.25,
+        "w": 790,
+        "h": 697
+      },
+      "natural": [
+        790,
+        697
+      ]
+    },
+    "rooms": {
+      "scene": {
+        "x": 0,
+        "y": 4120.28125,
+        "w": 790,
+        "h": 2085
+      },
+      "foreground": {
+        "x": 0,
+        "y": 4623.28125,
+        "w": 790,
+        "h": 1582
+      },
+      "background": {
+        "x": 0,
+        "y": 4120.28125,
+        "w": 790,
+        "h": 646
+      },
+      "natural": [
+        790,
+        646
+      ]
+    }
+  },
+  "fontSubstitution": {
+    "source": "Alibaba PuHuiTi 3.0",
+    "rendered": "Alibaba PuHuiTi 3.0",
+    "status": "matched-regular"
+  }
+}

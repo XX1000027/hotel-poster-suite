@@ -1,0 +1,53 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "F",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "F没什么问题，可以登入了",
+  "base_asset": "../package-F-wangshanxue.html",
+  "scope": "Complete F family: price tiers with category-room rows, shared horizontal label/content benefits and outside rules. Sample copy only.",
+  "price_number_transform": "translateY(1px)",
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 78,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "WildChill",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "5a768d2f640aa56c79dd9c653e79d372d2424a6fc9e1c4293aed01f1840067b9",
+  "css_sha256": "020b1e7b06b131d51933bb64f18205c269e6e14d68e76c623c7b3cfb2856a47c",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

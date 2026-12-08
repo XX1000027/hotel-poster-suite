@@ -1,0 +1,37 @@
+
+@font-face{font-family:ModernFliggy;src:url("fonts/FliggySans102-Bd.ttf");font-weight:700;font-display:block}
+@font-face{font-family:ModernPuHui3;src:url("fonts/AlibabaPuHuiTi-3-55-Regular.ttf");font-weight:400;font-display:block}
+@font-face{font-family:ModernPuHui3;src:url("fonts/AlibabaPuHuiTi-3-75-SemiBold.ttf");font-weight:600;font-display:block}
+[data-style-variant="modern"]{--modern-body:ModernPuHui3,"PingFang SC",sans-serif;--modern-price:#E99A50;--modern-room-ground:#ebebe9;--modern-room-card:linear-gradient(180deg,#fbfdf9 0%,#ebebe9 109.78%)}
+[data-style-variant="modern"] .modern-copy,[data-style-variant="modern"] .sec-center .body{font:400 24px/34px var(--modern-body);color:var(--modern-ink)}
+[data-style-variant="modern"] .modern-copy{margin-top:28px}
+[data-style-variant="modern"] .sec-center{margin-top:28px}
+[data-style-variant="modern"] .sec-center .modern-copy{margin-top:0}
+[data-style-variant="modern"] .price-row .num,[data-style-variant="modern"] .tier__price .num{font-family:ModernFliggy,sans-serif;font-size:40px;font-weight:700;line-height:1;color:var(--modern-price)}
+[data-style-variant="modern"] .price-row .lab,[data-style-variant="modern"] .tier__price .lab{font:400 24px/1.6 "PingFang SC",sans-serif;color:#151515}
+[data-style-variant="modern"] .modern-scene--rooms,[data-style-variant="modern"] .notice-section{background:var(--modern-room-ground)}
+[data-style-variant="modern"] .modern-scene--rooms .modern-backdrop__fade{background:linear-gradient(180deg,rgba(235,235,233,0) 7.655210%,#ebebe9 13.309969%)}
+.modern-section-footer{width:710px;margin:80px auto 0;opacity:.3;color:#292d2a;font:500 14px/1.2 "PingFang SC",sans-serif}
+.modern-section-footer__labels{display:flex;justify-content:space-between}
+.modern-section-footer__labels span{width:101px}.modern-section-footer__labels span:nth-child(2){text-align:center}.modern-section-footer__labels span:last-child{text-align:right}
+.modern-section-footer__line{height:1px;background:rgba(0,0,0,.6);margin-top:6px}
+
+[data-style-variant="modern"] :is(.modern-scene--zone1,.modern-scene--zone2) :is(.sec-center .body,.pa-style5__body,.zone2-copy,[data-copy-slot="body"]){font-family:ModernPuHui3,"PingFang SC",sans-serif;font-size:24px;line-height:34px;font-weight:400;font-synthesis:none}
+
+/* Package title alignment: full-poster-owned, same axis as 710px package content. */
+[data-style-variant="modern"] [data-module-title="package"]{width:710px;margin-left:auto;margin-right:auto;padding:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+[data-style-variant="modern"] [data-module-title="package"]>h2,[data-style-variant="modern"] [data-module-title="package"]>.section-title__en{width:100%;margin-left:0;margin-right:0;text-align:center;text-indent:0}
+
+/* Modern CN/EN module titles: user-confirmed zero extra gap, 2026-10-30. */
+[data-style-variant="modern"] .section-title{row-gap:0}
+[data-style-variant="modern"] .section-title .section-title__en{margin-top:0;padding-top:0}
+[data-style-variant="modern"] :is(.package-module,.notice-section)>.section-title .section-title__en{margin-top:0}
+
+/* Modern flat module titles own the 48px content gap. */
+[data-style-variant="modern"] :is(.package-module,.package-section,.notice-section)>.section-title{margin-bottom:48px}
+
+/* Include family borders and padding in declared package dimensions. */
+[data-package-style="modern"],[data-package-style="modern"] *,[data-package-style="modern"] *::before,[data-package-style="modern"] *::after{box-sizing:border-box}
+
+/* F family uses a dark header; keep stay/unit readable without changing light-ground C. */
+[data-style-variant="modern"] .tier__header .tier__price .lab{color:#f8f9f6}

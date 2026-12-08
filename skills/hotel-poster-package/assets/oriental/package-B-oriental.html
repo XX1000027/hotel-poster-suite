@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>东方套餐 · Layout B Asset</title>
+  <link rel="stylesheet" href="components/oriental-package-header-component.css">
+  <style>
+    :root{
+      --oriental-ink:#25150a;
+      --oriental-heading:#5d453e;
+      --oriental-body:#88716a;
+      --oriental-accent:#f65d06;
+      --oriental-line:#946d59;
+      --oriental-paper:#f5f1ed;
+      --oriental-paper-alt:#e9e1dc;
+      --oriental-header-font:"PingFang SC",sans-serif;
+      --oriental-content-font:"Sky Heart Clear Serif SC","Songti SC",serif;
+    }
+
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+    html,body{min-height:100%;background:#e7e4df}
+
+    body{
+      display:flex;
+      justify-content:center;
+      padding:32px 0;
+      font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    }
+
+    .demo-shell{
+      width:790px;
+      padding:40px;
+      background:#faf8f5;
+      box-shadow:0 16px 56px rgba(37,21,10,.16);
+      overflow:hidden;
+    }
+
+    /* FIGMA-SOURCE: FVeGQSPiEWcSaenaawgsuq / Page 2 (91:2) / 东方 套餐 (352:76)
+       STRUCTURE: three 1:1 room-price rows + shared 食/享 benefits + shared rules
+       DEMO-FIRST: do not register as a production skill asset before user approval. */
+    .oriental-package{
+      /* PACKAGE-B-ASSET-FILL-029: local fills survive root-token extraction and poster theme inheritance. */
+      --oriental-paper:#f5f1ed;
+      --oriental-paper-alt:#e9e1dc;
+      width:710px;
+      min-height:1081px;
+      color:var(--oriental-ink);
+      font-family:var(--oriental-content-font);
+      overflow:visible;
+    }
+
+    .oriental-price-table{
+      width:710px;
+      height:349px;
+      border:0;
+    }
+
+    .oriental-table-row{
+      display:grid;
+      grid-template-columns:333px 1fr;
+      width:100%;
+    }
+
+    .oriental-table-row--head{
+      position:relative;
+      height:74px;
+      color:#fff;
+      background:transparent;
+      overflow:visible;
+    }
+
+    .oriental-table-row--head > .oriental-cell{
+      position:relative;
+      z-index:1;
+    }
+
+    .oriental-table-row--data{
+      height:91px;
+      border-right:2px solid var(--oriental-ink);
+      border-left:2px solid var(--oriental-ink);
+    }
+    .oriental-table-row--data:last-child{border-bottom:2px solid var(--oriental-ink)}
+    .oriental-table-row--data:nth-child(2),
+    .oriental-table-row--data:nth-child(4){background:var(--oriental-paper)}
+    .oriental-table-row--data:nth-child(3){background:var(--oriental-paper-alt)}
+    .oriental-table-row--data + .oriental-table-row--data{
+      border-top:1px solid rgba(148,109,89,.16);
+    }
+
+    .oriental-cell{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-width:0;
+      padding-left:20px;
+      padding-right:20px;
+    }
+
+    .oriental-cell + .oriental-cell{border-left:2px solid var(--oriental-ink)}
+    .oriental-table-row--head .oriental-cell + .oriental-cell{border-left:0}
+
+    .oriental-table-row--head .oriental-cell{
+      font:500 26px/1 var(--oriental-header-font);
+    }
+
+    .oriental-room{
+      font:400 32px/1 "Sky Heart Clear Serif SC","Songti SC",serif;
+      letter-spacing:.02em;
+      white-space:nowrap;
+    }
+    .oriental-room--fit-30{font-size:30px;letter-spacing:.01em}
+    .oriental-room--fit-28{font-size:28px;letter-spacing:0}
+
+    .oriental-price{
+      display:inline-flex;
+      align-items:flex-end;
+      gap:8px;
+      white-space:nowrap;
+    }
+
+    .oriental-price__number{
+      display:block;
+      font:400 40px/.9 "Sky Heart Clear Serif SC","Songti SC",serif;
+      color:var(--oriental-accent);
+      transform:translateY(1px);
+    }
+
+    .oriental-price__stay,
+    .oriental-price__unit{
+      display:block;
+      font:300 30px/1 "PingFang SC",sans-serif;
+    }
+
+    .oriental-price__unit{
+      /* Kept as a named selector so stay / number / unit remain three explicit semantic roles. */
+    }
+
+    .oriental-benefits{
+      width:710px;
+      height:399px;
+      margin-top:41px;
+      padding:38px 40px 30px;
+      background:linear-gradient(180deg,#f4efea 0%,rgba(244,239,234,0) 100%);
+    }
+
+    .oriental-benefit{
+      display:grid;
+      grid-template-columns:64px 1fr;
+      column-gap:18px;
+      align-items:start;
+    }
+
+    .oriental-benefit + .oriental-benefit{
+      position:relative;
+      margin-top:26px;
+      padding-top:34px;
+      border-top:0;
+    }
+    .oriental-benefit + .oriental-benefit::before{
+      content:"";
+      position:absolute;
+      top:0;
+      left:50%;
+      width:630px;
+      height:2px;
+      transform:translateX(-50%);
+      background:rgba(148,109,89,.16);
+    }
+
+    .oriental-benefit__tag{
+      display:flex;
+      align-items:center;
+      height:38px;
+      color:var(--oriental-ink);
+      white-space:nowrap;
+    }
+
+    .oriental-benefit__label{
+      font:400 30px/1 "Sky Heart Clear Serif SC","Songti SC",serif;
+    }
+
+    .oriental-benefit__icon{
+      width:28px;
+      height:28px;
+      margin-left:4px;
+      object-fit:contain;
+    }
+
+    .oriental-benefit__icon--food{transform:rotate(-45deg)}
+
+    .oriental-benefit__content{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      min-width:0;
+      color:var(--oriental-heading);
+      font:300 26px/1.385 "PingFang SC",sans-serif;
+    }
+
+    .oriental-rules-divider{
+      display:flex;
+      align-items:center;
+      width:710px;
+      height:5px;
+      margin-top:40px;
+    }
+
+    .oriental-rules-divider::before,
+    .oriental-rules-divider::after{
+      content:"";
+      flex:0 0 5px;
+      width:5px;
+      height:5px;
+      border-radius:50%;
+      background:var(--oriental-line);
+    }
+
+    .oriental-rules-divider span{
+      flex:1;
+      height:1px;
+      margin:0 11px;
+      background:var(--oriental-line);
+      opacity:.78;
+    }
+
+    .rules.oriental-rules{
+      display:flex;
+      flex-direction:column;
+      gap:11px;
+      width:710px;
+      margin:39px 0 0;
+      padding:0 6px 0 10px;
+      color:var(--oriental-heading);
+    }
+
+    .shared-rule{
+      display:flex;
+      align-items:flex-start;
+      gap:8px;
+    }
+
+    .shared-rule__key{
+      flex:0 0 auto;
+      color:var(--oriental-heading);
+      font:400 28px/1.28 "Sky Heart Clear Serif SC","Songti SC",serif;
+      letter-spacing:-.06em;
+      white-space:nowrap;
+    }
+
+    .shared-rule__value{
+      flex:1;
+      min-width:0;
+      color:var(--oriental-body);
+      font:300 26px/1.385 "PingFang SC",sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <main class="demo-shell">
+    <!-- ASSET-SOURCE: https://www.figma.com/design/FVeGQSPiEWcSaenaawgsuq/独立模版?node-id=352-76 | reused: oriental-price-table,oriental-table-row,oriental-benefits,oriental-benefit,oriental-rules-divider,oriental-rules,shared-rule | adapted: approved production asset; Layout B retains its common price-room/benefit/rule relationships; Oriental styling follows references/oriental-package-style.md; user-authorized removal of benefit-tag trailing lines; 710×1081 is minimum geometry so long rules cannot be clipped -->
+    <section class="oriental-package" data-layout="B" data-package-style="oriental" data-package-family="B-oriental" data-package-group="asset-demo" data-asset-state="approved" data-figma-node-id="352:76">
+      <section class="oriental-price-table" data-package-role="price-room" aria-label="房型与价格">
+        <div class="oriental-table-row oriental-table-row--head package-b-header--oriental" data-oriental-role="header">
+          <span class="package-b-header__shape" data-oriental-header-component="canonical-mask-v1" aria-hidden="true"></span>
+          <div class="oriental-cell" data-oriental-role="price-room-copy">房型</div>
+          <div class="oriental-cell" data-oriental-role="price-room-copy">价格</div>
+        </div>
+        <div class="oriental-table-row oriental-table-row--data">
+          <div class="oriental-cell"><p class="oriental-room" data-oriental-role="price-room-copy">福履双床房</p></div>
+          <div class="oriental-cell">
+            <p class="oriental-price"><span class="oriental-price__number">988</span><span class="oriental-price__unit">元起/晚</span></p>
+          </div>
+        </div>
+        <div class="oriental-table-row oriental-table-row--data">
+          <div class="oriental-cell"><p class="oriental-room" data-oriental-role="price-room-copy">陶陶景观大床房</p></div>
+          <div class="oriental-cell">
+            <p class="oriental-price"><span class="oriental-price__number">1188</span><span class="oriental-price__unit">元起/晚</span></p>
+          </div>
+        </div>
+        <div class="oriental-table-row oriental-table-row--data">
+          <div class="oriental-cell"><p class="oriental-room" data-oriental-role="price-room-copy">秩秩景观大床房</p></div>
+          <div class="oriental-cell">
+            <p class="oriental-price"><span class="oriental-price__number">1488</span><span class="oriental-price__unit">元起/晚</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="oriental-benefits" data-package-role="benefits" aria-label="共享权益">
+        <div class="oriental-benefit">
+          <div class="oriental-benefit__tag" data-oriental-role="benefit-tag">
+            <span class="oriental-benefit__label" data-benefit-source-tag="食">食</span>
+            <img class="oriental-benefit__icon oriental-benefit__icon--food" data-benefit-icon="food" src="components/oriental-benefit-food.svg" alt="">
+          </div>
+          <div class="oriental-benefit__content" data-oriental-role="benefit-body">
+            <div>双人早餐</div>
+            <div>欢迎水果1份</div>
+            <div>双人晚安甜汤</div>
+          </div>
+        </div>
+
+        <div class="oriental-benefit">
+          <div class="oriental-benefit__tag" data-oriental-role="benefit-tag">
+            <span class="oriental-benefit__label" data-benefit-source-tag="享">享</span>
+            <img class="oriental-benefit__icon" data-benefit-icon="gift" src="components/oriental-benefit-gift.svg" alt="">
+          </div>
+          <div class="oriental-benefit__content" data-oriental-role="benefit-body">
+            <div>免费素胚彩绘体验1份</div>
+            <div>客房mini吧免费饮料1份</div>
+            <div>专属管家卧龙潭停车场接送服务</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="oriental-rules-divider" aria-hidden="true"><span></span></div>
+
+      <section class="rules oriental-rules" data-package-role="rules" aria-label="套餐规则">
+        <div class="shared-rule">
+          <span class="shared-rule__key" data-oriental-role="rule-key">可使用日期：</span>
+          <span class="shared-rule__value" data-oriental-role="rule-body">即日起–2026/12/31</span>
+        </div>
+        <div class="shared-rule">
+          <span class="shared-rule__key" data-oriental-role="rule-key">加价政策：</span>
+          <span class="shared-rule__value" data-oriental-role="rule-body">清明2026/4/3–4/5、五一2026/4/30–5/4、端午2026/6/18–6/20、中秋2026/9/24–9/25、国庆2026/9/30–10/6在线补差500元/间夜，暑期2026/7/1–8/31在线补差300元/间夜</span>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

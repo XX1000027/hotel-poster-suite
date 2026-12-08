@@ -1,0 +1,30 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "M",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790654093466291000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-M-p11-side-benefits.html",
+  "sha256": "ee6843bc730fea880ebcf5475eee708cf1a47c3bbe6fe00276b2dba74dcb3056",
+  "request": "登记完之后继续",
+  "content": "Original M sample only; not sales verified",
+  "preserve": [
+    "712px card,92px header,278px price column,330px minimum pair height",
+    "price padding34px28px,stack gap34px",
+    "benefit padding34px8px34px32px,group gap28px,item gap8px,tag bottom12px",
+    "712px outside rules,24px inset,14px gap"
+  ],
+  "overrides": {
+    "theme": "shared wild title/background,cream body,dark horizontal gradient header,green numbers,30% separators",
+    "category": "28px green corner brackets and deep Jun; preserve vertical structure and align bracket ink to original content edge",
+    "rules": "27px key/25px body at35px line-height"
+  },
+  "registration": "registered-user-confirmed",
+  "module_title_policy": {
+    "owner": "full-poster",
+    "preview_only": true,
+    "registration_must_remove": "header.section-title and local title CSS; preserve card header"
+  },
+  "confirmation": "继续登记",
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-M-wild-luxury.html"
+}

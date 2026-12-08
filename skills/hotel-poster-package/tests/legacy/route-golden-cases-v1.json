@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "status": "superseded",
+  "cases": [
+    {"id":"single-title-single-price","binding":"title_price_only","facts":{"sku_count":1,"prices_per_sku":[1],"room_groups_per_sku":[1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["J"],"expected_selected":"J"},
+    {"id":"named-groups-two-prices","binding":"title_price_only","facts":{"sku_count":4,"prices_per_sku":[2,2,2,2],"room_groups_per_sku":[1,1,1,1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["A","D","J"],"expected_selected":"J"},
+    {"id":"same-group-multi-price-table","binding":"same_room_group_multi_prices","facts":{"sku_count":1,"prices_per_sku":[2],"room_groups_per_sku":[1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["A"],"expected_selected":"A"},
+    {"id":"independent-blocks","binding":"same_room_group_multi_prices_independent_blocks","facts":{"sku_count":2,"prices_per_sku":[2,2],"room_groups_per_sku":[1,1],"has_tier_or_category":false,"price_descriptions_present":true,"shared_benefits":false,"shared_rules":true},"expected_candidates":["D"],"expected_selected":"D"},
+    {"id":"single-price-per-group","binding":"same_room_group_single_price","facts":{"sku_count":3,"prices_per_sku":[1,1,1],"room_groups_per_sku":[1,1,1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["B","C"],"expected_selected":"B"},
+    {"id":"one-price-many-rooms","binding":"one_price_multi_room_groups","facts":{"sku_count":1,"prices_per_sku":[1],"room_groups_per_sku":[4],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["L"],"expected_selected":"L"},
+    {"id":"tier-category","binding":"tier_or_category_price_room","facts":{"sku_count":2,"prices_per_sku":[2,2],"room_groups_per_sku":[1,1],"has_tier_or_category":true,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["E","F"],"expected_selected":"E"},
+    {"id":"side-benefits","binding":"same_room_group_multi_prices_side_benefits","facts":{"sku_count":1,"prices_per_sku":[2],"room_groups_per_sku":[1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":false,"shared_rules":true},"expected_candidates":["M"],"expected_selected":"M"},
+    {"id":"integrated-card","binding":"mixed_integrated_card","facts":{"sku_count":1,"prices_per_sku":[1],"room_groups_per_sku":[1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":false,"shared_rules":false},"expected_candidates":["G"],"expected_selected":"G"},
+    {"id":"store-region-exchange","binding":"store_region_exchange","facts":{"sku_count":6,"prices_per_sku":[1,1,1,1,1,1],"room_groups_per_sku":[1,1,1,1,1,1],"has_tier_or_category":false,"price_descriptions_present":false,"shared_benefits":true,"shared_rules":true},"expected_candidates":["H","I","I-DESTINATION","K","N"],"expected_selected":"N"}
+  ]
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>安合ANAHATA · 房型介绍 (Style A + Zone B 竖版)</title>
+<style>
+  /* ============================================================
+     安合ANAHATA 房型介绍 demo (Style A 简约式 + Zone B 竖版并排)
+     线框：大同普通&精品线框模板.xlsx 行 無用合器
+     图包：安合ANAHATA图包
+
+     与悦慕山 demo 的区别：
+     - Zone B pair 高度从 223px（横版）→ 460px（竖版 portrait）
+     - 每房型统一 3 张：Zone A ×1 + Zone B ×1 pair
+     - Zone A 大图展示房间全景，Zone B 两张竖图展示不同区域
+       （避免大图和 Zone B 内容重复，如大图已展示床则 Zone B 选浴室/庭院等）
+
+     结构：
+     - Section title "房型介绍" 44px Songti Bold 居中 + EN subtitle
+     - N 个 room card（gap-60 between）：
+       - header: 房型名 32px ChillDINGothic + 床型/面积 22px PingFang
+       - Zone A: 主图 710×400
+       - Zone B: 双竖图 each 349×460 (gap-12)
+     - 全部用 div + background-image
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0 0;
+  }
+
+  [data-bg]{
+    background-size:cover;
+    background-position:center bottom;
+    background-repeat:no-repeat;
+  }
+
+  /* ============ Section 标题 ============ */
+  .section-title{
+    text-align:center;
+    margin-bottom:60px;
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#3a3a3a;
+    letter-spacing:0.02em;
+  }
+  .section-title__en{
+    margin-top:12px;
+    font:400 22px/1 "Helvetica Neue",Arial,sans-serif;
+    color:#DAD3D1;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    text-align:center;
+  }
+
+  /* ============ Room cards 容器 ============ */
+  .rooms{
+    display:flex;
+    flex-direction:column;
+    gap:60px;
+  }
+
+  /* ============ Room card ============ */
+  .room{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .room__header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    color:#3a3a3a;
+  }
+  .room__name{
+    font-family:"ChillDINGothic","寒蝉德黑体","Helvetica Neue",Arial,sans-serif;
+    font-size:32px;
+    line-height:1.2;
+    font-weight:500;
+    font-variation-settings:"wght" 500,"wdth" 850;
+    letter-spacing:0.02em;
+    white-space:nowrap;
+  }
+  .room__meta{
+    font:400 22px/1.2 "PingFang SC",sans-serif;
+    white-space:nowrap;
+  }
+
+  .room__photos{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:0 40px;
+  }
+  /* Zone A: 横版大图 */
+  .room__main{
+    width:710px;
+    height:400px;
+  }
+  /* Zone B: 竖版并排（portrait pair） */
+  .room__pair{
+    display:flex;
+    gap:12px;
+    height:460px;
+  }
+  .room__pair > div{
+    flex:1 1 0;
+    min-width:0;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- Section title -->
+  <header class="section-title">
+    <h2>房型介绍</h2>
+    <div class="section-title__en">ROOM SELECTION</div>
+  </header>
+
+  <!-- Rooms 容器 -->
+  <div class="rooms">
+
+    <!-- Room 1: 3 photos (1 Zone A + 1 Zone B pair) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">生Earthen·私谧庭院大床房</h3>
+        <p class="room__meta">1张1.8米大床｜36㎡</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r1-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r1-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r1-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Room 2: 3 photos (1 Zone A + 1 Zone B pair) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">脉Pulse·观景闲榻套房</h3>
+        <p class="room__meta">1张1.8米大床和1张1.5米榻榻米｜40㎡</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r2-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r2-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r2-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Room 3: 3 photos (1 Zone A + 1 Zone B pair) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">融Harmony·观景露台双床房</h3>
+        <p class="room__meta">2张1.35米双人床｜40㎡</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r3-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r3-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r3-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+</div>
+
+</body>
+</html>

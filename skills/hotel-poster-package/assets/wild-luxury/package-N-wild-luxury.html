@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>野奢 Layout N · 单店包栋双列（样式预览）</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--pkg-heading:#315845;--pkg-accent:#d29b42;--pkg-ink:#26352b;--pkg-body:#46554a;--pkg-fill:#f7f8f4;--pkg-line:rgba(49,88,69,.20);--title:"FliggyFont","Alibaba PuHuiTi","PingFang SC",sans-serif;--text:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+html,body{background:#e7e9e4}body{display:flex;justify-content:center;padding:24px 0;font-family:var(--text)}
+.poster{width:790px;background:#edf1e8;color:var(--pkg-ink);padding:72px 0}
+.pkg-dense-section{padding:0 30px}.pkg-dense-group{position:relative}.pkg-dense-group+.pkg-dense-group{margin-top:64px}
+.pkg-dense-price-title{margin-bottom:24px;text-align:center}.pkg-dense-price-text{display:flex;align-items:baseline;justify-content:center;gap:24px;color:var(--pkg-ink);font:800 36px/1.2 var(--title)}.pkg-dense-price-tiers{display:flex;align-items:baseline;gap:18px}.pkg-dense-price-text>span:not(.summary)+span:not(.summary){margin-left:-6px}.pkg-dense-price-text .summary{font-size:inherit;color:var(--pkg-heading)}
+.pkg-dense-card{width:730px;overflow:hidden;background:var(--pkg-fill)}
+.pkg-dense-head{height:68px;display:grid;grid-template-columns:370px 360px;background:var(--pkg-heading)}
+.pkg-dense-head>div{display:flex;align-items:center;justify-content:center}.pkg-dense-head>div+div{border-left:1px solid rgba(255,255,255,.45)}.pkg-dense-head h3{font:800 29px/1 var(--title);color:#fff}
+.pkg-dense-body{display:grid;grid-template-columns:370px 360px;align-items:stretch}
+.pkg-dense-left{display:flex;flex-direction:column}.pkg-dense-right{border-left:1px solid var(--pkg-line);padding:25px 22px 26px;display:flex;align-items:flex-start}
+.pkg-dense-store{flex:1 1 0;padding:22px 18px 22px 36px;display:flex;align-items:center}.pkg-dense-store+.pkg-dense-store{border-top:1px solid var(--pkg-line)}
+.pkg-dense-store-block{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:5px}
+.pkg-dense-store-name{display:block;padding:8px 10px;font:700 25px/1.2 var(--text);color:var(--pkg-ink);background:linear-gradient(90deg,rgba(49,88,69,.26),rgba(49,88,69,.09) 58%,rgba(49,88,69,0))}
+.pkg-dense-entry{padding:0 10px;font:400 23px/1.5 var(--text);color:var(--pkg-body)}
+.pkg-dense-benefits{width:100%;display:flex;flex-direction:column;gap:18px}.pkg-dense-benefit{display:flex;gap:9px;align-items:flex-start;color:var(--pkg-body);font:400 22px/1.5 var(--text)}.pkg-dense-benefit__tag{flex-shrink:0;font-weight:700;color:var(--pkg-heading)}.pkg-dense-benefit__items{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.benefit__paren{display:inline-block;white-space:nowrap;color:inherit;font-weight:500}
+.pkg-dense-rules{border-top:1px solid var(--pkg-line);padding:26px 28px 30px;background:linear-gradient(180deg,var(--pkg-fill) 0%,var(--pkg-fill) 55%,rgba(247,248,244,.18) 100%);display:flex;flex-direction:column;gap:12px}.pkg-dense-rule{display:flex;align-items:flex-start;color:var(--pkg-body);font:400 22px/1.5 var(--text)}.pkg-dense-rule__key{flex-shrink:0;font-weight:700;color:var(--pkg-ink);white-space:nowrap}.pkg-dense-rule__value{flex:1;min-width:0}
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-N-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<main class="poster" data-layout="N" data-package-family="N-wild-luxury" data-package-group="sample-N-single-store" data-package-style="wild-luxury" data-style-variant="wild-luxury">
+<!-- ASSET-SOURCE: hotel-poster-tongdui/assets/tongdui-danzhu-fangche.html | reused: external price summary, 370/360 two-column head/body, left store-room groups, right benefits column | adapted: canonical package Layout N classes and complete optional rules footer -->
+<section class="pkg-dense-section">
+
+<article class="pkg-dense-group" data-package-role="price-room">
+<header class="pkg-dense-price-title"><p class="pkg-dense-price-text"><span class="pkg-dense-price-tiers"><span>1晚<span class="wild-price-number">4988</span>元</span></span><span class="summary">淡竹元别墅包栋</span></p></header>
+<div class="pkg-dense-card">
+<div class="pkg-dense-head"><div><h3>门店&amp;房型</h3></div><div><h3>权益</h3></div></div>
+<div class="pkg-dense-body"><div class="pkg-dense-left"><section class="pkg-dense-store"><div class="pkg-dense-store-block"><h4 class="pkg-dense-store-name">淡竹元·竹海山居</h4><div class="pkg-dense-entry">竹隐·独栋别墅</div></div></section></div><div class="pkg-dense-right" data-package-role="benefits"><div class="pkg-dense-benefits"><div class="pkg-dense-benefit"><span class="pkg-dense-benefit__tag">「<span class="accent">食</span>」</span><div class="pkg-dense-benefit__items"><div>精选12人早餐</div><div>包栋套餐<span class="benefit__paren">（午餐或晚餐）</span>一份</div><div>欢迎水果</div><div>竹林溯溪下午茶</div></div></div><div class="pkg-dense-benefit"><span class="pkg-dense-benefit__tag">「<span class="accent">享</span>」</span><div class="pkg-dense-benefit__items"><div>汉服体验打卡</div><div>宋代点茶12人</div><div>溯溪纳凉</div><div>玩水摸鱼捉虾</div><div>户外露营</div><div>户外儿童无动力乐园</div><div>特色伴手礼</div><div>竹林手工体验</div><div>露营烧烤场地1次</div><div>无边网红泳池</div><div>免费停车</div></div></div></div></div></div>
+<div class="pkg-dense-rules" data-package-role="rules"><div class="pkg-dense-rule"><span class="pkg-dense-rule__key">可使用日期：</span><span class="pkg-dense-rule__value">即日起-2026/9/30</span></div><div class="pkg-dense-rule"><span class="pkg-dense-rule__key">预约规则：</span><span class="pkg-dense-rule__value">请至少提前1天预约，以门店实际房态为准。</span></div></div>
+</div>
+</article>
+</section>
+</main>
+</body>
+</html>

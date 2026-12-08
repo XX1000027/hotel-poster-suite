@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>三亚神秘岛·hero demo (Layout G — SVG 美术字标题 + 底部贴口号价格 + 暖棕图包 + 3 圆括号 tag)</title>
+<style>
+  /* ============================================================
+     Hero Layout G (三亚神秘岛式)
+     来源: 三亚神秘岛.xlsx 行 30, 海岛野奢图包 (椰林沙滩暖棕)
+
+     与 Layout A 悦慕山式同源 (全幅 bg 沉浸 + 3 横向 tags), 关键差异:
+     - 主标题: SVG 美术字 (含中文主标 + 英文副名 + 中文副 tagline 三层) 替代纯文本巨字
+     - 价格: 无 gradient bar, transparent 贴底部与口号最左侧同列 (替代 A 的居中暗 bar)
+     - 顶左 logo (品牌方 logo image), 顶右 location 仅地区 2 字 (无「」)
+     - 上下双 overlay (暖棕色 #3a2818 替代纯黑 per [[feedback-color-consistency]] 图包定色)
+
+     真实 token:
+     - 容器: 790×1086
+     - bg image: 全幅 cover + 上下双暖棕渐变 overlay (顶/底各 925 高, 30% → 0)
+     - 顶左 logo: 39px 高, top:31 left:56
+     - 顶右地点: PingFang Medium 28px 白, top:36 right:56 (仅地区, 无「」brackets)
+     - 主标题: SVG <img>, top:100 width:720 居中 (图内含中英文 + 副标排版, 不用 text)
+     - 价格 (底部贴口号变体):
+       · position: bottom:140 left:70 (与 leftmost tag 视觉对齐 — Songti 全角括号墨色偏右 ~16px → 算式位 +16 补偿)
+       · 无 fill, transparent + text-shadow:0 2px 6px rgba(0,0,0,0.5)
+       · lab: Songti SC Bold 32px 白 (与 tag .cn 同字体同字号, 视觉一脉) + transform:translateY(-3px) 补偿 Songti 下伸笔画
+       · num: DIN Alternate Bold 50px #fed671 gold
+       · align-items:baseline + gap:6
+     - 3 tags: bottom:60 (距底 60 比 A 的 ~34 更松, 给底部价格留呼吸), justify-content:space-evenly
+       · CN: Songti SC Bold 32px 白 包圆括号「（）」 (4+4+4=12 字 ≤14 → 32 ✓)
+       · EN: Helvetica Regular 14px 白 opacity 0.7
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1086px;
+    background:#1a1410;
+    overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:1086px;
+    background-image:url('img/sanya-bg.jpg');
+    background-size:cover;
+    background-position:center;
+  }
+  /* 上下双 overlay — 暖棕 #3a2818 替代纯黑 (图包定色 per [[feedback-color-consistency]]) */
+  .hero__overlay{
+    position:absolute;left:0;top:0;
+    width:790px;height:925px;
+    background:linear-gradient(180deg,rgba(58,40,24,0.30) 0%,rgba(58,40,24,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+  .hero__overlay-bottom{
+    position:absolute;left:0;bottom:0;
+    width:790px;height:925px;
+    background:linear-gradient(0deg,rgba(58,40,24,0.30) 0%,rgba(58,40,24,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+
+  /* 顶左 logo (品牌 logo image, 39px 高) */
+  .hero__logo{
+    position:absolute;top:31px;left:56px;
+    height:39px;width:auto;
+    z-index:2;
+  }
+
+  /* 顶右地点 — 仅地区 2 字, 无 「」brackets (per 用户偏好) */
+  .hero__loc{
+    position:absolute;top:36px;right:56px;
+    color:#fff;
+    font:500 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* 主标题 SVG 美术字 — 替代文本标题
+     SVG 内含: 中文主标 (e.g. 三亚神秘岛) + 英文副名手写 (yellow #ffe085 与价格 #fed671 同色家族提亮 1 档) + 中文副 tagline
+     位置: top:100 (距顶留呼吸, ≥70 per § 2.1 规则 5), width:720 横向接近满铺
+     SVG 内已含 drop-shadow filter, CSS 不再额外加 */
+  .hero__title{
+    position:absolute;
+    top:100px;
+    left:50%;
+    transform:translateX(-50%);
+    width:720px;
+    height:auto;
+    z-index:2;
+  }
+
+  /* 价格条 — 底部贴口号变体 (与 A 居中 gradient bar 互斥)
+     使用时机: 主标题为大 SVG 美术字时 (居中 bar 会与 SVG 抢空间, 故价格挪底部贴口号同列) */
+  .hero__price{
+    position:absolute;
+    bottom:140px;          /* tag bottom:60 + tag 高 ~52 = 112, gap ~28px */
+    left:70px;             /* space-evenly leftmost 算式位 ~54 + Songti 全角括号墨色偏移 +16 = 70 */
+    display:flex;
+    align-items:baseline;  /* baseline + lab translateY(-3) 让混合中文/数字视觉底齐 */
+    gap:6px;               /* 紧贴, 居中 bar 变体是 8-14px */
+    z-index:2;
+  }
+  .hero__price .lab{
+    /* Songti SC Bold 32px 与 tag .cn 同字体同字号 (视觉一脉, 与底部口号同口径) */
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold",serif;
+    color:#fff;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+    /* Songti 中文字底有微下伸笔画 ~3-4px, 纯 baseline align 时 "晚/起" 视觉底比 DIN 数字底低
+       → 上推 3px 让视觉底齐平 (此 trick 通用, 也适用其他 hero variant 中混排中文+数字) */
+    transform:translateY(-3px);
+  }
+  .hero__price .num{
+    font:700 50px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#fed671;
+    letter-spacing:0.02em;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+  }
+
+  /* 3 tags 底部 — bottom:60 距底比 A (~34) 更松, 给底部价格留呼吸
+     justify-content:space-evenly (3 tag 等距均分, 边距与中间距相同) */
+  .hero__tags{
+    position:absolute;
+    bottom:60px;
+    left:0;right:0;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+    color:#fff;
+    z-index:2;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+  }
+  .hero__tag{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    text-align:center;
+  }
+  .hero__tag .cn{
+    /* 32px Songti SC Bold (4+4+4=12 字 ≤14 字 → 32 ✓ per A 字数阶梯) */
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold",serif;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .hero__tag .en{
+    font:400 14px/1 "Helvetica Neue","Arial",sans-serif;
+    color:#fff;
+    opacity:0.7;
+    letter-spacing:0.05em;
+    white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout G 三亚神秘岛式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__overlay-bottom"></div>
+
+    <!-- 顶左 logo + 顶右 location -->
+    <img class="hero__logo" src="img/sanya-logo.png" alt="">
+    <div class="hero__loc">海南</div>
+
+    <!-- 主标题 SVG 美术字 (含 中文主 + 英文手写副 + 中文 tagline 三层排版) -->
+    <img class="hero__title" src="img/sanya-title.svg" alt="三亚神秘岛 · Sanya Mystery Island">
+
+    <!-- 价格 底部贴口号变体 (无 bar) -->
+    <div class="hero__price">
+      <span class="lab">2晚</span>
+      <span class="num">1898</span>
+      <span class="lab">元起</span>
+    </div>
+
+    <!-- 3 tags 底部 space-evenly -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="cn">（别墅院落）</div>
+        <div class="en">PRIVATE VILLA</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（椰林环抱）</div>
+        <div class="en">COCONUT GROVES</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（海棠湾畔）</div>
+        <div class="en">HAITANG BAY</div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

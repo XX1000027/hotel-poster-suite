@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": [
+    "winter colors",
+    "Hero snow-white fade",
+    "unchanged module geometry",
+    "no layout/font declarations",
+    "no matches without winter selector"
+  ],
+  "values": {
+    "body": "rgb(52, 78, 97)",
+    "price": "rgb(124, 169, 199)",
+    "card": "rgb(255, 255, 255)",
+    "highlights": "rgb(41, 71, 91)",
+    "ground": "linear-gradient(180deg,#f1f6fa 17.662221%,#e8f0f6 23.796344%,#f1f6fa 100%)",
+    "fade": "linear-gradient(rgba(241, 246, 250, 0) 68%, rgba(241, 246, 250, 0.7) 81%, rgb(241, 246, 250) 96%)"
+  }
+}

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<!--
+  TONGDUI-ONLY ASSET: multi-city + multiple stores per city + compact Zone1/Room.
+  Do not route this asset from generic Zone1, Rooms, or single-property full-poster tasks.
+  Final project HTML must statically render manifest city/store data; the clone script below is demo-only.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>通兑紧凑型 Zone1 + Room 生产 Demo</title>
+<style>
+@font-face{font-family:"FliggyFont";src:url("/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/FliggyFont-Bold.ttf") format("truetype");font-style:normal;font-weight:900;font-display:swap}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ground:#f4e6d8;--ink:#1d0d07;--muted:#333;--title:"FliggyFont","PingFang SC",sans-serif}
+html,body{background:#ddd6d0}
+body{min-height:100vh;display:flex;justify-content:center;padding:0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink)}
+.poster{width:790px;overflow:hidden;box-shadow:0 18px 60px rgba(52,37,27,.18)}
+.city-block{width:790px;overflow:hidden;padding-bottom:56px}
+.city-block--sand{background:#f4e6d8}
+.city-block--sage{background:#e5ebe3}
+.city-block+.city-block{border-top:1px solid rgba(29,13,7,.08)}
+.poster-head{padding:48px 16px 42px}
+.poster-head h1{font:700 52px/1.4 "Songti SC","STSong",serif;letter-spacing:0}
+
+/* DECISION: package = Layout A | signal: module-demo routing placeholder | cite: hotel-poster-package */
+/* ASSET-SOURCE: /__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-A-yuemushan.html | reused: card,card__head,card__row,combined-block | adapted: package intentionally excluded from visible component demo */
+.card{margin:0 40px;width:710px;background:#fff;border:1px solid rgba(168,146,121,.5);border-radius:0;overflow:hidden}
+.card__head{display:flex}.card__row{display:flex;border-top:1px solid rgba(168,146,121,.5);align-items:stretch}.combined-block{margin:24px 40px 0;padding:32px 40px 0}
+
+.exchange-section{position:relative;width:790px;padding-top:0}
+.exchange-section+.exchange-section{padding-top:72px}
+.exchange-heading{position:relative;padding:0 40px 32px;min-height:130px}
+.exchange-heading__name{position:relative;z-index:1;max-width:590px;font-family:"ChillDINGothic","寒蝉德黑体","PingFang SC",sans-serif;font-size:44px;line-height:64px;font-weight:500;font-variation-settings:"wght" 500,"wdth" 850;white-space:nowrap;letter-spacing:0}
+.exchange-heading__address{position:relative;z-index:1;font-family:"PingFang SC",sans-serif;font-size:24px;line-height:34px;font-weight:300;color:var(--muted);white-space:nowrap}
+.exchange-heading__number{position:absolute;right:40px;top:-11px;font:400 118px/1 "Eurostile Extended","Arial Narrow",sans-serif;letter-spacing:0;color:rgba(0,0,0,.05);user-select:none}
+
+/* DECISION: zone1 = compact-zone1-room | signal: 2 landscape images + user-approved compact sequence | cite: hotel-poster-zone1-narrative */
+/* ASSET-SOURCE: /__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-body-styles-demo.html | reused: landscape-frame,grp,left,right,body,photo | adapted: landscape internal photo replaces Style-5 portrait column; DOM reading order and embedded text/image relationship retained */
+.gongqu{padding:0 40px}
+.landscape-frame{width:710px;height:400px;overflow:hidden}
+.landscape-frame [data-bg]{width:100%;height:100%;background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+.grp{display:grid;grid-template-columns:325px 369px;column-gap:16px;margin-top:12px}
+.grp .left{overflow:hidden;position:relative}
+.grp .left img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.grp .right{height:430px;display:flex;flex-direction:column}
+.grp .right .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;padding-top:6px;flex:0 0 auto}
+.grp .right .photo{margin-top:18px;width:369px;flex:1;min-height:0;overflow:hidden}
+.grp .right .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.compact-interior{display:grid;grid-template-columns:468px 230px;gap:12px;margin-top:16px;align-items:stretch}
+.compact-interior .photo{min-height:264px;height:auto;align-self:stretch;overflow:hidden}
+.compact-interior .photo{background-size:cover;background-position:center;background-repeat:no-repeat}
+.compact-interior .body{display:flex;align-items:center;padding:13px 0;font-family:"PingFang SC",sans-serif;font-size:24px;line-height:34px;font-weight:300;color:#3a3a3a;text-align:left}
+
+/* ASSET-SOURCE: /__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/assets/standard/rooms-standard.html | reused: rooms,room,room__header,room__name,room__meta,room__photos,room__pair | adapted: user-approved 2-image compact room row; photos precede header to match Figma 02-04 */
+.rooms{display:flex;flex-direction:column;gap:60px;padding-bottom:0;margin-top:32px}
+.room{display:flex;flex-direction:column;gap:12px}
+.room__header{display:flex;justify-content:space-between;align-items:center;padding:0 40px;color:#3a3a3a}
+.room__name{font-family:"ChillDINGothic","寒蝉德黑体","PingFang SC",sans-serif;font-size:28px;line-height:41px;font-weight:500;font-variation-settings:"wght" 500,"wdth" 850;white-space:nowrap;letter-spacing:0}
+.room__meta{font-family:"PingFang SC",sans-serif;font-size:24px;line-height:34px;font-weight:300;white-space:nowrap}
+.room__photos{display:flex;flex-direction:column;gap:12px;padding:0 40px}
+.room__pair{display:flex;gap:16px;height:223px}
+.room__pair>div{flex:1 1 0;min-width:0;background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+.room__main{width:710px;height:400px;background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+</style>
+</head>
+<body>
+<main class="poster" data-layout-demo="compact-zone1-room-v1">
+ <section class="city-block city-block--sand" data-city="山南市">
+  <header class="poster-head">
+    <h1>「山南市」</h1>
+  </header>
+
+  <section class="exchange-section" data-exchange-group="store-01">
+    <header class="exchange-heading">
+      <h2 class="exchange-heading__name">悦慕山·ANANDA温泉疗愈民宿</h2>
+      <p class="exchange-heading__address">四川省甘孜泸定磨西镇柏秧坪村一组10号</p>
+      <span class="exchange-heading__number" aria-hidden="true">01</span>
+    </header>
+    <div class="gongqu">
+      <article data-zone1-section-id="compact-store-01" data-zone1-section-kind="narrative">
+        <div class="landscape-frame" data-zone1-layout="compact-exterior">
+          <div data-bg style="background-image:url('assets/figma-04.jpeg')" role="img" aria-label="悦慕山酒店外观"></div>
+        </div>
+        <div class="compact-interior" data-zone1-layout="compact-interior-copy">
+          <div class="photo" style="background-image:url('assets/figma-07.jpeg')" role="img" aria-label="悦慕山酒店内部"></div>
+          <p class="body">悦慕山2026年开篇之作，在酒店的房间和公区都能欣赏到蜀山之王贡嘎雪山无限风光，富含矿物质的天然温泉卸去你的一身疲惫。</p>
+        </div>
+      </article>
+    </div>
+    <div class="rooms">
+      <article class="room">
+        <div class="room__photos">
+          <div class="room__pair">
+            <div style="background-image:url('assets/figma-06.png')" role="img" aria-label="隐山涧知意大床房"></div>
+            <div style="background-image:url('assets/figma-05.png')" role="img" aria-label="隐山涧知意大床房山景"></div>
+          </div>
+        </div>
+        <div class="room__header">
+          <h3 class="room__name">隐山涧·知意大床房</h3>
+          <p class="room__meta">1张1.8米大床｜30m²</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="exchange-section" data-exchange-group="store-02">
+    <header class="exchange-heading">
+      <h2 class="exchange-heading__name">悦慕山·ANANDA</h2>
+      <p class="exchange-heading__address">四川省甘孜泸定磨西镇柏秧坪村一组10号</p>
+      <span class="exchange-heading__number" aria-hidden="true">02</span>
+    </header>
+    <div class="gongqu">
+      <article data-zone1-section-id="compact-store-02" data-zone1-section-kind="narrative">
+        <div class="landscape-frame" data-zone1-layout="compact-exterior">
+          <div data-bg style="background-image:url('assets/figma-04.jpeg')" role="img" aria-label="悦慕山酒店外观"></div>
+        </div>
+        <div class="compact-interior" data-zone1-layout="compact-interior-copy">
+          <div class="photo" style="background-image:url('assets/figma-07.jpeg')" role="img" aria-label="悦慕山酒店内部"></div>
+          <p class="body">悦慕山2026年开篇之作，在酒店的房间和公区都能欣赏到蜀山之王贡嘎雪山无限风光，富含矿物质的天然温泉卸去你的一身疲惫。</p>
+        </div>
+      </article>
+    </div>
+    <div class="rooms">
+      <article class="room">
+        <div class="room__photos">
+          <div class="room__pair">
+            <div style="background-image:url('assets/figma-06.png')" role="img" aria-label="隐山涧知意大床房"></div>
+            <div style="background-image:url('assets/figma-05.png')" role="img" aria-label="隐山涧知意大床房山景"></div>
+          </div>
+        </div>
+        <div class="room__header">
+          <h3 class="room__name">隐山涧·知意大床房</h3>
+          <p class="room__meta">1张1.8米大床｜30m²</p>
+        </div>
+      </article>
+    </div>
+  </section>
+ </section>
+</main>
+<script>
+const sourceCity=document.querySelector('.city-block');
+const secondCity=sourceCity.cloneNode(true);
+secondCity.classList.replace('city-block--sand','city-block--sage');
+secondCity.dataset.city='林芝市';
+secondCity.querySelector('.poster-head h1').textContent='「林芝市」';
+const linzhiNames=['悦慕山·ANANDA林境店','悦慕山·ANANDA云栖店'];
+secondCity.querySelectorAll('.exchange-section').forEach((store,index)=>{
+  const sequence=String(index+1).padStart(2,'0');
+  store.dataset.exchangeGroup=`linzhi-store-${sequence}`;
+  store.querySelector('.exchange-heading__name').textContent=linzhiNames[index];
+  store.querySelector('.exchange-heading__address').textContent='西藏自治区林芝市示例地址';
+  store.querySelector('.exchange-heading__number').textContent=sequence;
+  const zone=store.querySelector('[data-zone1-section-id]');
+  if(zone) zone.dataset.zone1SectionId=`linzhi-compact-store-${sequence}`;
+});
+document.querySelector('.poster').appendChild(secondCity);
+</script>
+</body>
+</html>

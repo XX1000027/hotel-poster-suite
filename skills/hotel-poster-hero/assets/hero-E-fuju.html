@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>弗居·hero demo (Layout E 单字分置式)</title>
+<style>
+  /* ============================================================
+     Hero Layout E (弗居式) — 单字分置 + 中央 location/price + 左侧 vertical tags
+     来源：figma 1R10JyyxblWkRoTnX95oN9 / node 227:4988
+     字体/字号严格 cite figma get_design_context
+
+     真实 token：
+     - 标题: SimSong Regular 150px 白 (单字分置 弗 ... 居)
+     - 中央 location: Inter Regular 22px 白
+     - 中央 location EN: PingFang Medium 12px 白 60% opacity
+     - 价格 lab/num: Inter Regular 24px 白 / Inter Regular 28px #f56513 橙
+     - 左侧 tag CN: Inter Regular 28px 白 (with 圆括号 包裹)
+     - 左侧 tag EN: Helvetica Regular 14px 白
+     - 左侧 tag 之间分隔: 旋转 2deg 短斜线
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:960px;
+    background:#000;overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:960px;
+    background-image:url('img/fuju-bg.png');
+    background-size:cover;
+    background-position:center;
+  }
+
+  /* 顶部装饰渐变（暗化顶部，让白字标题清晰）*/
+  .hero__bg::after{
+    content:"";
+    position:absolute;
+    left:0;top:0;width:100%;height:280px;
+    background:linear-gradient(180deg,rgba(0,0,0,0.45) 0%,rgba(0,0,0,0) 100%);
+  }
+
+  /* 标题块：弗 + (中央 location/price 框) + 居
+     ⭐ align-items:center 让中央块与大字视觉居中 */
+  .hero__title-bar{
+    position:absolute;
+    top:67px;left:0;right:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;       /* ⭐ 大字 + 中央块 垂直居中 */
+    gap:8px;
+    color:#fff;
+    z-index:2;
+  }
+  .hero__big-char{
+    font:400 150px/1 "Songti SC","STSongti-SC-Regular","SimSong","STSong",serif;
+    color:#fff;
+    text-shadow:0 4px 8px rgba(0,0,0,0.4);
+    width:150px;
+    text-align:center;
+    flex-shrink:0;
+    line-height:1;
+  }
+  .hero__center{
+    width:194px;
+    height:150px;                     /* ⭐ 与大字同高 */
+    display:flex;                     /* ⭐ 内部纵向 flex */
+    flex-direction:column;
+    justify-content:center;           /* ⭐ 内容垂直居中 */
+    align-items:center;
+    text-align:center;
+    color:#fff;
+  }
+  .hero__center .loc-cn{
+    font:400 22px/1.2 "PingFang SC",sans-serif;
+    margin-bottom:4px;
+  }
+  .hero__center .loc-en{
+    font:500 12px/1 "PingFang SC",sans-serif;
+    opacity:0.6;
+    letter-spacing:0.05em;
+    margin-bottom:14px;
+  }
+  .hero__center .divider{
+    width:180px;
+    height:1px;
+    background:#f56513;
+    margin:0 auto 14px;
+  }
+  .hero__center .price-row{
+    display:inline-flex;
+    align-items:flex-end;
+    gap:4px;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .hero__center .price-row .lab{
+    font:400 24px/1 "PingFang SC",sans-serif;
+    transform:translateY(-2px);
+  }
+  .hero__center .price-row .num{
+    font:400 28px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#f56513;                    /* 橙强调 */
+  }
+
+  /* 左侧 3 vertical tags */
+  .hero__tags{
+    position:absolute;
+    left:66px;top:443px;
+    display:flex;
+    flex-direction:column;
+    gap:69px;                         /* y 间隔 (443 / 568 / 693 ≈ 125 包含高度) */
+    color:#fff;
+    z-index:2;
+  }
+  .hero__tag{
+    position:relative;
+  }
+  .hero__tag .cn{
+    font:400 28px/1 "Songti SC","STSongti-SC-Regular",serif;
+    margin-bottom:10px;
+    white-space:nowrap;
+  }
+  .hero__tag .en{
+    margin-left:28px;                    /* ⭐ 左侧 tag → EN 左边对齐 CN 首字（跳过`（`全宽 28px）*/
+    font:400 14px/1 "Helvetica Neue",Arial,sans-serif;
+    letter-spacing:0.05em;
+    white-space:nowrap;
+    opacity:0.5;                          /* ⭐ EN 50% 可见度 */
+  }
+
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout E：弗居式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+
+    <!-- 标题：弗 + (中央 location/price) + 居 -->
+    <div class="hero__title-bar">
+      <span class="hero__big-char">弗</span>
+      <div class="hero__center">
+        <p class="loc-cn">江西·景德镇</p>
+        <p class="loc-en">JIANGXI JINGDEZHEN</p>
+        <div class="divider"></div>
+        <div class="price-row">
+          <span class="lab">1晚</span>
+          <span class="num">988</span>
+          <span class="lab">元起</span>
+        </div>
+      </div>
+      <span class="hero__big-char">居</span>
+    </div>
+
+    <!-- 左侧 3 tags -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="cn">（东方美学）</div>
+        <div class="en">ORIENTAL ESTHETICS</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（瑶里古镇）</div>
+        <div class="en">SCENIC AREA</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（周末不加价）</div>
+        <div class="en">NO MARKUP</div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

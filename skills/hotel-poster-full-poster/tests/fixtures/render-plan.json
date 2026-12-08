@@ -1,0 +1,10 @@
+{
+  "preflight": {
+    "module_titles": {
+      "package": "standard",
+      "zone1": "none",
+      "rooms": "standard",
+      "notice": "standard"
+    }
+  }
+}

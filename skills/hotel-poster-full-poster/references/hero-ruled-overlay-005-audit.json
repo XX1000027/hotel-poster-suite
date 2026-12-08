@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "skill": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero",
+  "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json",
+  "rules": [
+    "HERO-RULED-OVERLAY-005"
+  ],
+  "checks": [
+    {
+      "surface": "documentation",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/SKILL.md",
+      "status": "passed"
+    },
+    {
+      "surface": "validator",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+      "status": "passed",
+      "kind": "render-validator"
+    },
+    {
+      "surface": "regression",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}

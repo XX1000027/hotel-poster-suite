@@ -1,0 +1,35 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "K",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790664352683489000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-K-store-benefits-split.html",
+  "sha256": "e665276f62f88ae40323f87c7ebc557bcb4ce9f989f5b759b69a5970f0fb3aca",
+  "request": "做k",
+  "content": "Original K two-store sample, not sales verified",
+  "preserve": [
+    "730px card,330px left column,76px header,420px minimum body",
+    "store padding28px24px,address margin10px,room margin18px",
+    "benefit padding34px34px34px38px,28px category gap,12px tag gap,10px item gap"
+  ],
+  "overrides": {
+    "theme": "wild header gradient,cream body,opaque outer stroke,30% internal lines",
+    "header": "32px Chill regular,remove header divider per user rule",
+    "category": "26px natural green brackets and dark Jun",
+    "module_title": "remove; full-poster owns it"
+  },
+  "rules_state": "absent-in-source",
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "outer_stroke": {
+      "request": "这个描边没有这么细吧",
+      "outline": "1.5px solid #344c43",
+      "outline-offset": "-1.5px",
+      "internal_lines": "retain 1px at30% opacity",
+      "reason": "Increase visible outer stroke from original1px without shifting column layout"
+    }
+  },
+  "confirmation": "登入，",
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-K-wild-luxury.html"
+}

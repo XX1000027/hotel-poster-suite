@@ -1,0 +1,15 @@
+{
+  "status": "registered-user-authorized",
+  "visual_user_approval": "not-yet-reviewed",
+  "validation": {
+    "module_validator": "passed",
+    "render": "render-report.json",
+    "visual_review": "assistant inspected preview"
+  },
+  "overrides": {
+    "header": "710x76,margin0 40,padding0 20,gradient#2b4248 to65%,white",
+    "name_font": "local FZJunHJW_Zhun substitute for source FZJunHeiS-M-GB;32px default",
+    "meta": "canonical22px retained instead of Figma26px"
+  },
+  "content": "Canonical demo names and specs; repeated Figma source photos illustrate layouts, not production inventory."
+}

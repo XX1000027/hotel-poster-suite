@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>东方 Package Layout E</title>
+    <link
+      rel="stylesheet"
+      href="components/oriental-package-header-component.css"
+    />
+    <style>
+      @font-face {
+        font-family: "Sky Heart Clear Serif SC";
+        src: url("../SkyHeartClearSerifSC-Regular.ttf") format("truetype");
+        font-weight: 400;
+      }
+      :root {
+        --oriental-ink: #25150a;
+        --oriental-heading: #5d453e;
+        --oriental-body: #88716a;
+        --oriental-accent: #f65d06;
+        --oriental-line: #946d59;
+        --oriental-paper: #f5f1ed;
+        --tier-body-bg: #f4efea;
+        --oriental-header-font: "PingFang SC", sans-serif;
+        --oriental-content-font: "Sky Heart Clear Serif SC", "Songti SC", serif;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        padding: 32px 0;
+        background: #e7e4df;
+        font-family: "PingFang SC", sans-serif;
+      }
+      .demo-shell {
+        width: 790px;
+        padding: 40px;
+        background: #faf8f5;
+      }
+      .oriental-package {
+        width: 710px;
+        color: var(--oriental-heading);
+        font-family: var(--oriental-content-font);
+      }
+      .tiers {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .tier {
+        width: 710px;
+        overflow: visible;
+      }
+      .tier__header {
+        position: relative;
+        display: flex;
+        height: 74px;
+      }
+      .tier__price {
+        position: relative;
+        z-index: 1;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+      }
+      .tier__price-inner {
+        display: inline-flex;
+        align-items: flex-end;
+        gap: 8px;
+      }
+      .tier__price .lab {
+        font:
+          300 30px/1 "PingFang SC",
+          sans-serif;
+      }
+      .tier__price .num {
+        font: 400 40px/0.9 var(--oriental-content-font);
+        color: var(--oriental-accent);
+      }
+      .tier__body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 26px 22px 28px;
+        border: 2px solid var(--oriental-ink);
+        border-top: 0;
+        background: var(--tier-body-bg);
+      }
+      .tier__name-line {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .tier__name-line::before,
+      .tier__name-line::after {
+        content: "";
+        width: 40px;
+        height: 2px;
+      }
+      .tier__name-line::before {
+        background: linear-gradient(
+          to right,
+          rgba(148, 109, 89, 0),
+          var(--oriental-line)
+        );
+      }
+      .tier__name-line::after {
+        background: linear-gradient(
+          to right,
+          var(--oriental-line),
+          rgba(148, 109, 89, 0)
+        );
+      }
+      .tier__name {
+        font: 400 28px/1 var(--oriental-content-font);
+      }
+      .tier__rooms {
+        color: var(--oriental-heading);
+        text-align: center;
+        font:
+          300 24px/1.5 "PingFang SC",
+          sans-serif;
+      }
+      .benefits {
+        width: 710px;
+        margin-top: 32px;
+        padding: 38px 40px 32px;
+        background: linear-gradient(
+          180deg,
+          var(--tier-body-bg) 0%,
+          var(--tier-body-bg) 72%,
+          rgba(244, 239, 234, 0) 100%
+        );
+      }
+      .benefit {
+        display: grid;
+        grid-template-columns: 64px minmax(0, 1fr);
+        column-gap: 18px;
+        align-items: start;
+      }
+      .benefit + .benefit {
+        position: relative;
+        margin-top: 26px;
+        padding-top: 34px;
+      }
+      .benefit + .benefit::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 630px;
+        height: 2px;
+        transform: translateX(-50%);
+        background: rgba(148, 109, 89, 0.16);
+      }
+      .benefit__tag {
+        display: flex;
+        align-items: center;
+        width: 64px;
+        height: 38px;
+        gap: 4px;
+        color: var(--oriental-ink);
+        white-space: nowrap;
+        font: 400 30px/1 var(--oriental-content-font);
+      }
+      .benefit__icon {
+        display: block;
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+      }
+      .benefit__icon--food {
+        transform: rotate(-45deg);
+      }
+      .food-icon {
+        transform: rotate(-45deg);
+      }
+      [data-benefit-icon="food"] {
+        transform: rotate(-45deg);
+      }
+      .benefit__items {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        min-width: 0;
+        color: var(--oriental-heading);
+        font:
+          300 26px/1.385 "PingFang SC",
+          sans-serif;
+      }
+      .tier-rules {
+        position: relative;
+        width: 710px;
+        padding: 39px 10px 0;
+        color: var(--oriental-heading);
+      }
+      .tier-rules::before {
+        content: "";
+        position: absolute;
+        top: 2px;
+        left: 16px;
+        right: 16px;
+        height: 1px;
+        background: var(--oriental-line);
+        opacity: 0.78;
+      }
+      .tier-rules::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--oriental-line);
+        box-shadow: 705px 0 0 var(--oriental-line);
+      }
+      .shared-rules {
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+      }
+      .shared-rule {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .shared-rule__key {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        font: 400 28px/1.28 var(--oriental-content-font);
+      }
+      .shared-rule__value {
+        flex: 1;
+        color: var(--oriental-body);
+        font:
+          300 26px/1.385 "PingFang SC",
+          sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="demo-shell">
+      <!-- ASSET-SOURCE: package-E-shanxuepan.html + approved Oriental family | reused: tiers,tier,tier__header,tier__body,tier-benefits-module,benefits,benefit,tier-rules,shared-rules | adapted: canonical Oriental complete family -->
+      <section
+        class="oriental-package"
+        data-layout="E"
+        data-package-style="oriental"
+        data-package-family="E-oriental"
+        data-package-group="asset-demo"
+        data-asset-state="approved"
+      >
+        <div class="tiers">
+          <article class="tier" data-package-role="price-room">
+            <div
+              class="tier__header package-b-header--oriental"
+              data-oriental-role="header"
+            >
+              <span
+                class="package-b-header__shape"
+                data-oriental-header-component="canonical-mask-v1"
+              ></span>
+              <div class="tier__price">
+                <span class="tier__price-inner"
+                  ><span class="lab">1晚</span><span class="num">499</span
+                  ><span class="lab">元</span></span
+                >
+              </div>
+            </div>
+            <div class="tier__body">
+              <div class="tier__name-line">
+                <span class="tier__name" data-oriental-role="price-room-copy"
+                  >示例甲店</span
+                >
+              </div>
+              <div class="tier__rooms">示例大床房 / 示例双床房</div>
+            </div>
+          </article>
+          <article class="tier" data-package-role="price-room">
+            <div
+              class="tier__header package-b-header--oriental"
+              data-oriental-role="header"
+            >
+              <span
+                class="package-b-header__shape"
+                data-oriental-header-component="canonical-mask-v1"
+              ></span>
+              <div class="tier__price">
+                <span class="tier__price-inner"
+                  ><span class="lab">2晚</span><span class="num">899</span
+                  ><span class="lab">元</span></span
+                >
+              </div>
+            </div>
+            <div class="tier__body">
+              <div class="tier__name-line">
+                <span class="tier__name" data-oriental-role="price-room-copy"
+                  >示例乙店</span
+                >
+              </div>
+              <div class="tier__rooms">示例庭院房 / 示例景观房</div>
+            </div>
+          </article>
+        </div>
+        <section class="tier-benefits-module" data-package-scope="shared">
+          <div class="benefits" data-package-role="benefits">
+            <div class="benefit">
+              <div class="benefit__tag" data-oriental-role="benefit-tag">
+                食<img
+                  class="benefit__icon benefit__icon--food food-icon"
+                  data-benefit-icon="food"
+                  src="components/oriental-benefit-food.svg"
+                  alt=""
+                />
+              </div>
+              <div class="benefit__items" data-oriental-role="benefit-body">
+                <div>双人早餐</div>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit__tag" data-oriental-role="benefit-tag">
+                饮<img
+                  class="benefit__icon"
+                  data-benefit-icon="drink"
+                  src="components/oriental-benefit-drink.svg"
+                  alt=""
+                />
+              </div>
+              <div class="benefit__items" data-oriental-role="benefit-body">
+                <div>双人饮品</div>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit__tag" data-oriental-role="benefit-tag">
+                享<img
+                  class="benefit__icon"
+                  data-benefit-icon="play"
+                  src="components/oriental-benefit-play.svg"
+                  alt=""
+                />
+              </div>
+              <div class="benefit__items" data-oriental-role="benefit-body">
+                <div>双人体验项目</div>
+              </div>
+            </div>
+          </div>
+          <div class="tier-rules" data-package-role="rules">
+            <div class="shared-rules">
+              <div class="shared-rule">
+                <span class="shared-rule__key" data-oriental-role="rule-key"
+                  >可使用日期：</span
+                ><span class="shared-rule__value" data-oriental-role="rule-body"
+                  >即日起至示例日期</span
+                >
+              </div>
+              <div class="shared-rule">
+                <span class="shared-rule__key" data-oriental-role="rule-key"
+                  >加价规则：</span
+                ><span class="shared-rule__value" data-oriental-role="rule-body"
+                  >按来源规则替换</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

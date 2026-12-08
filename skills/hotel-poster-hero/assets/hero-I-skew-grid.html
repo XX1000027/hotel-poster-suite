@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>明训别院·hero demo (Layout I — 斜体网格标题 + 底部贴口号价格 + 暖棕图包 + 3 圆括号 tag)</title>
+<style>
+  /* ============================================================
+     Hero Layout I (斜体网格式)
+     来源: Figma FVeGQSPiEWcSaenaawgsuq node 91:40 (Frame 85)
+
+     与 G/H 同源 (全幅 bg 沉浸 + 底部贴口号价格 + 3 横向 tags), 关键差异:
+     - 主标题: 中文网格 (限宽 2 字/行) + 英文草书居中叠加, 整体斜体变形
+     - 中文: 115.2px Source Han Serif SC Light, 限宽 235px 强制每行 2 字
+     - 英文: 60px Brittany Signature 黄 #fffc57, absolute 居中
+     - 整体 transform: scale(1.1) rotate(-15deg) skewX(-15deg) scaleY(0.97)
+     - 英文/中文内容均可替换, 自动居中
+
+     真实 token:
+     - 容器: 790×1086
+     - bg image: 全幅 cover + 上下双暖棕渐变 overlay
+     - 顶左 logo: 39px 高, top:31 left:56
+     - 顶右地点: PingFang Medium 28px 白, top:36 right:56
+     - 主标题:
+       · 外层: position:absolute top:140 left:50% translateX(-50%)
+       · 内层: flex column align-items:center + transform:scale(1.1) rotate(-15deg) skewX(-15deg) scaleY(0.97)
+       · CN: Source Han Serif SC Light 115.2px/180px 白, width:235px (2字/行), text-align:justify
+       · EN: Brittany Signature 60px #fffc57, position:absolute top:50% left:50% translate(-50%,-50%)
+     - 价格 / tags: 与 G/H 完全一致 (底部贴口号变体)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1086px;
+    background:#1a1410;
+    overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:1086px;
+    background-image:url('img/sanya-bg.jpg');
+    background-size:cover;
+    background-position:center;
+  }
+  .hero__overlay{
+    position:absolute;left:0;top:0;
+    width:790px;height:925px;
+    background:linear-gradient(180deg,rgba(58,40,24,0.30) 0%,rgba(58,40,24,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+  .hero__overlay-bottom{
+    position:absolute;left:0;bottom:0;
+    width:790px;height:925px;
+    background:linear-gradient(0deg,rgba(58,40,24,0.30) 0%,rgba(58,40,24,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+
+  .hero__logo{
+    position:absolute;top:31px;left:56px;
+    height:39px;width:auto;
+    z-index:2;
+  }
+  .hero__loc{
+    position:absolute;top:36px;right:56px;
+    color:#fff;
+    font:500 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* 主标题 — 斜体网格 (cite Figma Frame 85)
+     外层居中定位, 内层 flex column + 斜体变形
+     中文限宽 235px 强制 2 字/行, 英文 absolute 居中叠加 */
+  .hero__title{
+    position:absolute;
+    top:140px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:2;
+  }
+  .hero__title-inner{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    transform:scale(1.1) rotate(-15deg) skewX(-15deg) scaleY(0.97);
+  }
+  .hero__title .cn{
+    font:300 115.2px/180px "Source Han Serif SC","Source Han Serif SC VF","Noto Serif CJK SC","Songti SC",serif;
+    color:#fff;
+    width:235px;
+    text-align:justify;
+  }
+  .hero__title .en{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font:400 60px/1 "Brittany Signature","Dancing Script","Snell Roundhand","Apple Chancery",cursive;
+    color:#fffc57;
+    white-space:nowrap;
+  }
+
+  /* 价格条 — 底部贴口号变体 */
+  .hero__price{
+    position:absolute;
+    bottom:140px;
+    left:70px;
+    display:flex;
+    align-items:baseline;
+    gap:6px;
+    z-index:2;
+  }
+  .hero__price .lab{
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold",serif;
+    color:#fff;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+    transform:translateY(-3px);
+  }
+  .hero__price .num{
+    font:700 50px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#fed671;
+    letter-spacing:0.02em;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+  }
+
+  /* 3 tags 底部 */
+  .hero__tags{
+    position:absolute;
+    bottom:60px;
+    left:0;right:0;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+    color:#fff;
+    z-index:2;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+  }
+  .hero__tag{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    text-align:center;
+  }
+  .hero__tag .cn{
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold",serif;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .hero__tag .en{
+    font:400 14px/1 "Helvetica Neue","Arial",sans-serif;
+    color:#fff;
+    opacity:0.7;
+    letter-spacing:0.05em;
+    white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout I 斜体网格式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__overlay-bottom"></div>
+
+    <img class="hero__logo" src="img/sanya-logo.png" alt="">
+    <div class="hero__loc">大理</div>
+
+    <!-- 主标题: 中文网格 + 英文居中叠加, 整体斜体 -->
+    <div class="hero__title">
+      <div class="hero__title-inner">
+        <span class="cn">明训别院</span>
+        <span class="en">The hidden Isle</span>
+      </div>
+    </div>
+
+    <!-- 价格 底部贴口号变体 -->
+    <div class="hero__price">
+      <span class="lab">1晚</span>
+      <span class="num">599</span>
+      <span class="lab">元起</span>
+    </div>
+
+    <!-- 3 tags -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="cn">（苍山）</div>
+        <div class="en">MOUNTAIN</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（洱海）</div>
+        <div class="en">LAKE</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（古城）</div>
+        <div class="en">OLD TOWN</div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

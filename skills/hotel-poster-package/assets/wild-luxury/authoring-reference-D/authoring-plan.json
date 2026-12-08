@@ -1,0 +1,31 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "D",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790646901241000000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-D-changxing.html",
+  "sha256": "62895007669014e5bd04ce583639f8e3868df517670ad487212131c123278cbb",
+  "request": "下一个layout",
+  "content": "Original D sample copy, template preview only",
+  "preserve": [
+    "710px blocks; gap56px",
+    "78px header;98px price bar",
+    "benefits outside price card; padding32px24px; two-column grid gap12px24px",
+    "individual block benefits; outside rules"
+  ],
+  "overrides": {
+    "theme": "Shared title and vertical background; dark header; cream pricebar; green prices;26px category and WildSemi brackets; rule key27/35 regular body25/35",
+    "geometry": "Original D geometry retained; title uses shared module component"
+  },
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "header_font": {
+      "quote": "都用32px",
+      "normal": "32px",
+      "long": "32px"
+    }
+  },
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-D-wild-luxury.html",
+  "confirmation": "现在进行登记"
+}

@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "id": "cutout-copy-first-v1",
+  "role": "composable-opening",
+  "status": "registered-template-requires-project-visual-review",
+  "asset": "zone1-cutout-opening.html",
+  "stylesheet": "zone1-cutout-opening.css",
+  "reference": "../../references/modern-cutout-backdrop.md",
+  "selection": "Actively prefer for modern Zone1 outdoor scenes with a separable natural skyline when existing architecture remains intact and removing sky improves opening space. Partial architecture alone is not disqualifying if the natural contour is reliable and existing structures are preserved. Keep normal backdrop for interiors, unreliable edges, damage to existing subjects or important sky content. Inspect the photograph first; do not wait for user to name cutout.",
+  "theme": "modern; other themes retain structure but supply their own typography and colors",
+  "order": [
+    "opener and source-backed highlights",
+    "transparent skyline photograph",
+    "adaptive fade with original S1 body",
+    "independently selected Zone1 photo layout"
+  ],
+  "required_project_css": [
+    "--cutout-opener-top",
+    "--cutout-photo-top",
+    "--cutout-copy-top",
+    "--cutout-fade-start",
+    "--cutout-fade-end",
+    "--cutout-transition-color",
+    "--cutout-ground-end",
+    "--cutout-ground-hold",
+    "--cutout-copy-photo-gap"
+  ],
+  "coordinate_system": "CSS pixels from opening top at 790px display width; fade positions are global, mask subtracts photo top",
+  "fade_selection": "Inspect rendered building/roof/foreground; select fade start below protected architecture, fade end and ground continuation according to foreground and body readability. No fixed 160px/212px height or universal percentages.",
+  "composition": "Replace PROJECT_S1_ID with actual section ID. Move original S1 body here once. Insert selected canonical image core into photo slot with original geometry/data-zone1-layout. Do not nest a duplicate section ID or duplicate its body. S2+ follow normal routing outside this component.",
+  "optional_slots": "Remove opener fields or highlights only according to source contract. With no S1 body remove the copy carrier and provide a clean photo gap, never fabricate copy.",
+  "highlights": "Positions and connector endpoints derive from actual text and skyline; use existing reference rules, no fixed project-specific coordinates.",
+  "validation_scope": "Template structure, local dependencies and absence of fixed fade fallback checked. No automatic architectural recognition or universal visual pass is claimed. Final project render must be inspected.",
+  "visual_reference": "../../references/examples/yolo-cutout/index.html",
+  "current_guide": "../../references/cutout-current-guide.md",
+  "optional_project_css": [
+    "--cutout-photo-mask",
+    "--cutout-ground-gradient",
+    "--cutout-copy-color",
+    "--cutout-copy-shadow"
+  ],
+  "color_selection": "Sample representative opaque foreground at the actual photograph bottom; visually review. Never force neutral gray or copy reference blue-gray. Photo alpha fade and ground continuation are independent.",
+  "reuse_workflow": {
+    "guide": "../../references/cutout-current-guide.md",
+    "relationship_section": "3. 整体构图顺序",
+    "review_sections": [
+      "9. 参数与复用边界",
+      "10. 制作与检查"
+    ],
+    "copy_roles": [
+      "source-backed highlights positioned against the visible skyline",
+      "original S1 body carried by the independent ground transition before S1 photos"
+    ],
+    "dependency_order": [
+      "source/cutout",
+      "visible contour and protected architecture",
+      "opener and highlights",
+      "glyph-based connectors",
+      "photo fade and original body",
+      "S1 photo group and normal-flow following sections"
+    ],
+    "recheck_on": [
+      "source image",
+      "cutout result",
+      "scale or photo position",
+      "opening height",
+      "font or text wrapping",
+      "copy",
+      "fade geometry"
+    ],
+    "scope": "production and human visual review; no new export gate"
+  },
+  "opener_highlight_gap": {
+    "default_px": 80,
+    "measurement": "790px design space; highest highlight line-box top minus address line-box bottom",
+    "adjustment": "translate all highlights, photo, fade, ground and copy anchors by identical delta; subsequent content flows",
+    "checker": "zone1-cutout-gap.js",
+    "rule_id": "ZONE1-CUTOUT-GAP-027"
+  }
+}

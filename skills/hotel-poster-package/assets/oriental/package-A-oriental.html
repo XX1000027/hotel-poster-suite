@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>东方套餐 · Layout A Asset</title>
+  <link rel="stylesheet" href="components/oriental-package-header-component.css">
+  <style>
+    @font-face{font-family:"Sky Heart Clear Serif SC";src:url("../SkyHeartClearSerifSC-Regular.ttf") format("truetype");font-weight:400}
+    :root{--oriental-ink:#25150a;--oriental-heading:#5d453e;--oriental-body:#88716a;--oriental-accent:#f65d06;--oriental-line:#946d59;--oriental-paper:#f5f1ed;--oriental-header-font:"PingFang SC",sans-serif;--oriental-content-font:"Sky Heart Clear Serif SC","Songti SC",serif}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html,body{min-height:100%;background:#e7e4df}body{display:flex;justify-content:center;padding:32px 0;font-family:"PingFang SC",sans-serif}.demo-shell{width:790px;padding:40px;background:#faf8f5;overflow:hidden}
+    .oriental-package{width:710px;color:var(--oriental-ink);font-family:var(--oriental-content-font);overflow:visible}
+    .card{width:710px;background:transparent;border:0;overflow:visible}
+    .card__head{display:flex}.card__head > div{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;height:74px;padding:0;color:#fff;background:transparent;text-align:center;font:500 26px/1 var(--oriental-header-font)}.card__head > div:first-child{flex:0 0 42%}.card__head > div:last-child{flex:0 0 58%}.card__head > .card__head-price{flex:0 0 42%}.card__head > .card__head-room{flex:0 0 58%}
+    .card__row{display:flex;border-right:2px solid var(--oriental-ink);border-bottom:2px solid var(--oriental-ink);border-left:2px solid var(--oriental-ink);background:#f5f1ed}
+    .card__col{padding:32px 0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:11px;min-width:0;background:#f5f1ed}.card__col:first-child{flex:0 0 42%}.card__col:last-child{flex:0 0 58%;border-left:2px solid var(--oriental-ink)}
+    .price-row{display:flex;align-items:flex-end;gap:4px;color:var(--oriental-heading)}.price-row .lab{font:300 30px/1 "PingFang SC",sans-serif}.price-row .num{font:400 40px/.9 "Sky Heart Clear Serif SC","Songti SC",serif;color:var(--oriental-accent)}
+    .room-text{display:inline-block;padding-left:18px;padding-right:18px;text-align:left;color:var(--oriental-heading);font:400 28px/1.5 "Sky Heart Clear Serif SC","Songti SC",serif}.room-text > span{display:inline-block;white-space:nowrap}
+    .combined-block{width:710px}.combined-block--breathing{padding-bottom:34px;background:linear-gradient(180deg,#f4efea 0%,rgba(244,239,234,0) 100%) bottom/100% 240px no-repeat,linear-gradient(#f4efea,#f4efea) top/100% calc(100% - 240px) no-repeat}.benefits{display:flex;flex-direction:column}.benefit{gap:12px;color:var(--oriental-heading)}.rule{color:var(--oriental-heading)}
+    .oriental-benefits{display:block;width:710px;min-height:399px;margin-top:41px;padding:38px 40px 30px;background:linear-gradient(180deg,#f4efea 0%,rgba(244,239,234,0) 100%)}
+    .oriental-benefit{display:grid;grid-template-columns:64px 1fr;column-gap:18px;align-items:start}.oriental-benefit+.oriental-benefit{position:relative;margin-top:26px;padding-top:34px}.oriental-benefit+.oriental-benefit::before{content:"";position:absolute;top:0;left:50%;width:630px;height:2px;transform:translateX(-50%);background:rgba(148,109,89,.16)}
+    .oriental-benefit__tag{display:flex;align-items:center;height:38px;color:var(--oriental-ink);white-space:nowrap}.oriental-benefit__label{font:400 30px/1 "Sky Heart Clear Serif SC","Songti SC",serif}.oriental-benefit__icon{width:28px;height:28px;margin-left:4px;object-fit:contain}.oriental-benefit__icon--food{transform:rotate(-45deg)}
+    .oriental-benefit__content{display:flex;flex-direction:column;gap:12px;min-width:0;color:var(--oriental-heading);font:300 26px/1.385 "PingFang SC",sans-serif}
+    .oriental-rules-divider{display:flex;align-items:center;width:710px;height:5px;margin-top:40px}.oriental-rules-divider::before,.oriental-rules-divider::after{content:"";flex:0 0 5px;width:5px;height:5px;border-radius:50%;background:var(--oriental-line)}.oriental-rules-divider span{flex:1;height:1px;margin:0 11px;background:var(--oriental-line);opacity:.78}
+    .rules.oriental-rules{display:flex;flex-direction:column;gap:11px;width:710px;margin:39px 0 0;padding:0 6px 0 10px;color:var(--oriental-heading)}.shared-rule{display:flex;align-items:flex-start;gap:8px}.shared-rule__key{flex:0 0 auto;color:var(--oriental-heading);font:400 28px/1.28 "Sky Heart Clear Serif SC","Songti SC",serif;letter-spacing:-.06em;white-space:nowrap}.shared-rule__value{flex:1;min-width:0;color:var(--oriental-body);font:300 26px/1.385 "PingFang SC",sans-serif}.shared-rule__line{display:block}
+  </style>
+</head>
+<body>
+  <main class="demo-shell">
+    <!-- ASSET-SOURCE: package-A-yuemushan.html + approved Oriental family | reused: Layout A one-room-group-to-N-prices relationship and complete benefits/rules family | adapted: approved Oriental header, typography roles, icons and divider geometry -->
+    <section class="oriental-package" data-layout="A" data-package-style="oriental" data-package-family="A-oriental" data-package-group="asset-demo" data-asset-state="approved">
+      <div class="card" data-package-role="price-room">
+        <div class="card__head package-b-header--oriental" data-oriental-role="header"><span class="package-b-header__shape" data-oriental-header-component="canonical-mask-v1" aria-hidden="true"></span><div class="card__head-price" data-oriental-role="price-room-copy">价格</div><div class="card__head-room" data-oriental-role="price-room-copy">房型</div></div>
+        <div class="card__row"><div class="card__col"><div class="price-row"><span class="lab">1晚</span><span class="num">538</span><span class="lab">元起</span></div><div class="price-row"><span class="lab">2晚</span><span class="num">1038</span><span class="lab">元起</span></div><div class="price-row"><span class="lab">3晚</span><span class="num">1338</span><span class="lab">元起</span></div></div><div class="card__col"><p class="room-text" data-oriental-role="price-room-copy"><span>梧桐丨惬意阳光大床房/</span><span>陶忘丨疗愈安睡大床房/</span><span>青釉丨舒眠暖叙双床房/</span><span>稚梦丨治愈零感亲子房</span></p></div></div>
+      </div>
+      <section class="combined-block combined-block--breathing" data-package-state="breathing">
+        <div class="benefits oriental-benefits" data-package-role="benefits" aria-label="套餐权益">
+          <div class="benefit oriental-benefit"><div class="benefit__tag oriental-benefit__tag" data-oriental-role="benefit-tag"><span class="oriental-benefit__label" data-benefit-source-tag="⻝">⻝</span><img class="oriental-benefit__icon oriental-benefit__icon--food" data-benefit-icon="food" src="components/oriental-benefit-food.svg" alt=""></div><div class="benefit__content oriental-benefit__content" data-oriental-role="benefit-body"><div>精致早餐</div><div>古城观景下午茶</div><div>欢迎水果</div><div>客房迷你吧(不限量畅饮）</div><div>每日晚安甜汤</div></div></div>
+          <div class="benefit oriental-benefit"><div class="benefit__tag oriental-benefit__tag" data-oriental-role="benefit-tag"><span class="oriental-benefit__label" data-benefit-source-tag="享">享</span><img class="oriental-benefit__icon" data-benefit-icon="gift" src="components/oriental-benefit-gift.svg" alt=""></div><div class="benefit__content oriental-benefit__content" data-oriental-role="benefit-body"><div>连住两晚丽江高铁站接/送站1次</div><div>连住三晚丽江机场接/送机1次</div><div>丽江古城北门区域行李接驳服务</div><div>免费停车</div></div></div>
+        </div>
+        <div class="oriental-rules-divider" aria-hidden="true"><span></span></div>
+        <section class="rules oriental-rules" data-package-role="rules" aria-label="套餐规则"><div class="rule shared-rule"><span class="rule__key shared-rule__key" data-oriental-role="rule-key">可使用日期：</span><span class="rule__value shared-rule__value" data-oriental-role="rule-body">即日起-2026/12/31</span></div><div class="rule shared-rule"><span class="rule__key shared-rule__key" data-oriental-role="rule-key">加价规则：</span><span class="rule__value shared-rule__value" data-oriental-role="rule-body"><span class="shared-rule__line">平日不加价！</span><span class="shared-rule__line">国庆(2026/9/30-10/6)每天补差价500元/间夜</span></span></div></section>
+      </section>
+    </section>
+  </main>
+<script src="../package-a-room-fit.js" data-package-a-room-fit="canonical-v1"></script>
+</body>
+</html>

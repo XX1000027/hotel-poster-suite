@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "skill": "hotel-poster-zone1-narrative",
+  "consistency_audit": {
+    "required_rule_ids": [
+      "ZONE1-VISIBLE-SEQUENCE-014",
+      "ZONE1-TRIPLE-GAP-020",
+      "ZONE1-CATALOG-ROLE-021",
+      "ZONE1-ASSET-EXTRACTION-022",
+      "ZONE1-CANONICAL-ASSET-ROUTING-023",
+      "ZONE1-FIVE-MOSAIC-3P2L-024",
+      "ZONE1-PDF-COPY-OPTIONAL-025"
+    ]
+  },
+  "rules": [
+    {
+      "id": "ZONE1-S1-WORD-FIT-026",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "../hotel-poster-package/tests/test_n_flow.cjs"
+      ],
+      "description": "Each Oriental S1 English word fits its 480px safe width and is text-centered after fonts load."
+    },
+    {
+      "id": "ZONE1-ASSET-001",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "Selected Zone1 narrative asset DOM and protected CSS are frozen."
+    },
+    {
+      "id": "ZONE1-IMAGE-COVER-002",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Zone1 narrative images use cover cropping when image nodes are present.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".gongqu img",
+        "required": false,
+        "styles": {
+          "object-fit": "cover"
+        }
+      }
+    },
+    {
+      "id": "ZONE1-SHARED-2L1P-004",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "shared-landscape-plus-style5-v2-pass",
+        "shared-landscape-plus-style5-v2-tall-pass",
+        "shared-landscape-plus-style5-v2-image-height-fail",
+        "shared-landscape-plus-style5-v2-overflow-fail",
+        "adhoc-unnamespaced-style5-fail"
+      ],
+      "description": "Exact 2-landscape plus 1-portrait uses one independent full-width landscape above one unchanged, namespaced Style 5 atom. The upper landscape may not alter Style 5 DOM or geometry.",
+      "assert": {
+        "type": "closed-layout-atom",
+        "selector": "[data-zone1-layout=\"shared-landscape-plus-style5-2l1p-v2\"] > .pa-landscape-plus-style5",
+        "plan_token": "shared-landscape-plus-style5-2l1p-v2",
+        "photo_roles": [
+          "landscape",
+          "portrait",
+          "landscape"
+        ],
+        "cell_count": 3,
+        "direct_children": [
+          ".pa-landscape-plus-style5__top",
+          ".pa-style5[data-layout-atom=\"style5-1p1l-embedded-copy\"]"
+        ],
+        "image_gap_px": 16,
+        "embedded_body_selector": ":scope > .pa-style5 > .pa-style5__right > .pa-style5__body",
+        "adaptive_group_selector": ":scope > .pa-style5",
+        "adaptive_height_min_px": 430,
+        "adaptive_image_selector": ":scope > .pa-style5 > .pa-style5__right > .pa-style5__landscape",
+        "adaptive_image_min_height_px": 200,
+        "bottom_align_selectors": [
+          ":scope > .pa-style5 > .pa-style5__portrait",
+          ":scope > .pa-style5 > .pa-style5__right > .pa-style5__landscape"
+        ],
+        "overflow_guard_selector": ":scope > .pa-style5 > .pa-style5__right"
+      }
+    },
+    {
+      "id": "ZONE1-CROP-003",
+      "level": "visual",
+      "checker": [
+        "human-visual"
+      ],
+      "description": "Zone1 focal-point crop and text-image balance require visual review."
+    },
+    {
+      "id": "ZONE1-SECTION-SPACING-005",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Adjacent Zone1 narrative sections keep one computed 64px boundary gap; nested asset margins may not double it.",
+      "assert": {
+        "type": "zone1-section-spacing",
+        "selector": "[data-zone1-section-id]",
+        "gap_px": 64,
+        "tolerance_px": 0.5
+      }
+    },
+    {
+      "id": "ZONE1-STRUCTURE-CLOSED-006",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-oriental-s1-pass",
+        "zone1-oriental-composer-shell-fail",
+        "test_selected_asset_carriers_pass_and_fail_in_both_styles"
+      ],
+      "description": "Visible Zone1 copy is restricted to section-scoped text carriers automatically derived by freeze from selected asset text nodes and copy slots. Render verifies that the declaration still equals the selected assets; broad manual allowlists, invented headings and hidden contract-only copy are forbidden. Full Poster owns opener selectors; optional copy stays optional in both styles.",
+      "assert": {
+        "type": "zone1-structure-closed",
+        "selector": ".public-section > .gongqu",
+        "plan_key": "text_carrier_selectors"
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "text_carrier_selectors",
+              "自动生成",
+              "可选文案槽存在不代表必须填文案"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "../hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "def zone1_text_carriers",
+              "carriers, carrier_errors = zone1_text_carriers"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "zone1_text_carrier_errors",
+              "expected_carriers",
+              "zone1-structure-closed"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "../hotel-poster-full-poster/tests/test_zone1_text_carriers.py",
+          "cases": [
+            "test_selected_asset_carriers_pass_and_fail_in_both_styles"
+          ]
+        },
+        "assets": {
+          "glob": "assets/zone1-double-landscape-stack.html",
+          "module": "zone1"
+        }
+      }
+    },
+    {
+      "id": "ZONE1-MODULE-SECTION-BINDING-015",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Every asset-plan Zone1 module declares one unique section_id and renders as one non-nested data-zone1-section-id sibling container; visual-only support modules use kind visual-support without invented copy.",
+      "assert": {
+        "type": "zone1-module-section-binding",
+        "selector": "[data-zone1-section-id]"
+      }
+    },
+    {
+      "id": "ZONE1-ORIENTAL-VISUAL-SUPPORT-016",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "description": "An Oriental visual-support section is a copy-free 710x380 landscape frame, a sibling of other Zone1 sections, with a computed 64px preceding boundary gap.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-zone1-section-kind=\"visual-support\"] .landscape-frame",
+        "required": false,
+        "styles": {
+          "width": "710px",
+          "height": "380px",
+          "overflow": "hidden"
+        }
+      }
+    },
+    {
+      "id": "ZONE1-PDF-COPY-OPTIONAL-025",
+      "level": "hard",
+      "supersedes": "ZONE1-ORIENTAL-VISUAL-SUPPORT-016",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_zone1_visual_support_mosaic_pass",
+        "test_zone1_visual_support_invented_copy_fail"
+      ],
+      "description": "Zone1 section ownership and copy presence come only from PDF/content-contract evidence. A copy-free visual-support section remains in Zone1 and selects any registered orientation-compatible layout; it must not be forced into a single landscape frame, moved to Zone2, or given invented title/body copy.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "Zone1文案以用户指示和来源原文为准",
+              "禁止仅因无文案改派 Zone2",
+              "layout-5mosaic-3p2l"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "visual-support must not invent title/body copy",
+              "layout-5mosaic-3p2l"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_content_contract.py",
+          "cases": [
+            "test_zone1_visual_support_mosaic_pass",
+            "test_zone1_visual_support_invented_copy_fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/zone1-5mosaic-mixed-orientation.html",
+            "contains": [
+              "layout-5mosaic-3p2l",
+              "data-image-signature=\"3p2l\""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-STYLE5-BODY-ALIGN-007",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Style 5 right-column narrative body remains left/start aligned; centering is forbidden.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".grp .right .body",
+        "required": false,
+        "styles": {
+          "text-align": {
+            "allowed": [
+              "start",
+              "left"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ZONE1-ADJACENT-LAYOUT-RHYTHM-008",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Within each Zone1 narrative section, adjacent visible layout atoms must declare different stable data-zone1-layout tokens.",
+      "assert": {
+        "type": "zone1-adjacent-layout-rhythm",
+        "selector": "[data-zone1-section-id]",
+        "layout_selector": "[data-zone1-layout]"
+      }
+    },
+    {
+      "id": "ZONE1-OPENER-CONTENT-BOUNDARY-009",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "Store opener contains only hotel name and address; narrative copy found in the opener region remains an unresolved routing issue until the user explicitly routes or excludes it."
+    },
+    {
+      "id": "ZONE1-SPLIT3-GUTTER-010",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "When layout-split3 is used, both internal pseudo-element dividers are exactly 12px, matching the 12px vertical image gap.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".layout-split3 .split",
+        "required": false,
+        "pseudo": "::before",
+        "styles": {
+          "width": "12px"
+        }
+      }
+    },
+    {
+      "id": "ZONE1-SPLIT3-GUTTER-AFTER-011",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "The second layout-split3 divider also remains exactly 12px.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".layout-split3 .split",
+        "required": false,
+        "pseudo": "::after",
+        "styles": {
+          "width": "12px"
+        }
+      }
+    },
+    {
+      "id": "ZONE1-SPLIT3-ROUTE-012",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "human-visual"
+      ],
+      "description": "Two landscape images default to vertical stack. Split3 is allowed only when the frozen layout decision confirms a continuous second panorama, clear divider-safe zones, and a real adjacent-rhythm need, with double-stack retained as fallback. Four landscape images with two primary and two supporting images use layout-1l2s1l so the two full-width primary images are separated by the supporting pair."
+    },
+    {
+      "id": "ZONE1-ORIENTAL-S1-013",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Oriental S1 selects exact double-landscape (2L) or landscape-triple-portrait (1L3P) canonical assets; both retain common geometry and typography.",
+      "assert": {
+        "type": "zone1-oriental-s1",
+        "selector": "[data-zone1-recipe=\"oriental-s1-double-landscape\"], [data-zone1-recipe=\"oriental-s1-landscape-triple-portrait\"]",
+        "photo_selector": "[data-oriental-s1-photo]",
+        "orientation": "landscape",
+        "count": 2,
+        "style_word_selector": "[data-style-word]",
+        "style_word_safe_width_px": 480,
+        "visual_selector": ".visual",
+        "photo_stack_selector": ".photo-stack",
+        "top_photo_selector": ".photo--top",
+        "bottom_photo_selector": ".photo--bottom",
+        "copy_selector": ".section-copy",
+        "copy_title_selector": ".section-copy__title",
+        "copy_body_selector": ".section-copy__body",
+        "side_selector": ".side",
+        "side_title_selector": ".side__title",
+        "side_rule_selector": ".side__rule",
+        "side_dot_selector": ".side__dot"
+      }
+    },
+    {
+      "id": "ZONE1-OPENER-ORIENTAL-BRACKET-014",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "regression"
+      ],
+      "description": "An Oriental Zone1 opener whose source hotel name ends with a complete Chinese or ASCII parenthetical store group must not add the decorative square brackets; an opener without that parenthetical group keeps data-oriental-title and its square brackets."
+    },
+    {
+      "id": "ZONE1-ORIENTAL-SIDE-COPY-017",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-oriental-side-copy-pass",
+        "zone1-oriental-side-copy-fail",
+        "test_side_copy_plan_pass_and_fail",
+        "test_side_copy_browser_pass_and_fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "semantic_side_labels",
+              "不按 `<br>` 拆字"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "zone1_side_copy_plan_errors"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "checkedSideLabels",
+              "source-bound selection"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_side_copy.py",
+          "cases": [
+            "test_side_copy_plan_pass_and_fail",
+            "test_side_copy_browser_pass_and_fail"
+          ]
+        }
+      },
+      "description": "Only the canonical Oriental S1 requires two complete semantic side labels of exactly two Chinese characters each. Freeze section/side/text/source_quote/reason in semantic_side_labels, verify quotes against that section or sourced location context, and never split/repeat the hotel name. Render/static copy checks treat each side label as one phrase across br/span boundaries and compare it to its scoped selection; individual characters found elsewhere are not evidence. Generic and other layouts do not inherit this two-character constraint. Quote traceability does not replace the agent's semantic review.",
+      "assert": {
+        "type": "text-pattern",
+        "selector": "[data-zone1-recipe=\"oriental-s1-double-landscape\"] .side__title, [data-zone1-recipe=\"oriental-s1-landscape-triple-portrait\"] .side__title",
+        "required": false,
+        "pattern": "^[\\u4E00-\\u9FFF]{2}$",
+        "mode": "require"
+      }
+    },
+    {
+      "id": "ZONE1-ORIENTAL-BODY-TYPOGRAPHY-018",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-oriental-body-typography-pass",
+        "zone1-oriental-body-typography-fail",
+        "test_selected_body_browser_cases"
+      ],
+      "description": "Every Oriental Zone1 narrative body carrier, including S1 and S2+, uses the shared 24px/1.6 Sky Heart body role and Oriental heading color. The final renderer derives section-scoped body paths from the selected asset through the existing text-carrier extractor (body slot, data-zone1-body, or canonical S1/body-center role), rather than a fixed pair of classes. Oriental coverage uses the same paths and the effective content contract: present body requires rendered text, explicit empty body needs no invented copy, and unknown source is not an empty-body exemption. Generic output does not apply this Oriental typography gate.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-style-variant=\"oriental\"] .section-copy__body, [data-style-variant=\"oriental\"] .body-center-540",
+        "required": false,
+        "styles": {
+          "font-size": "24px",
+          "line-height": "38.4px",
+          "color": "rgb(93, 69, 62)"
+        }
+      }
+    },
+    {
+      "id": "ZONE1-FIVE-MIXED-MOSAIC-019",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-five-mixed-mosaic-pass",
+        "zone1-five-mixed-mosaic-fail"
+      ],
+      "description": "An exact five-photo Zone1 narrative signature defaults to the orientation-safe mosaic family: 2 landscape plus 3 portrait selects layout-5mosaic-3p2l, while 3 landscape plus 2 portrait selects layout-5mosaic-3l2p. A different recipe is allowed only with a current-user authorization and a non-empty reason frozen in the layout decision; landscape images may not be assigned to portrait slots or vice versa.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "layout-5mosaic-3p2l",
+              "layout-5mosaic-3l2p"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "mixed_five_mosaic",
+              "current-user"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "zone1-five-mixed-mosaic-pass",
+            "zone1-five-mixed-mosaic-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/zone1-5mosaic-mixed-orientation.html",
+            "contains": [
+              "layout-5mosaic--3p2l",
+              "layout-5mosaic--3l2p"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-FIVE-MOSAIC-3P2L-024",
+      "level": "hard",
+      "supersedes": "ZONE1-FIVE-MIXED-MOSAIC-019",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-five-mosaic-3p2l-pass",
+        "zone1-five-mosaic-3l2p-removed-fail"
+      ],
+      "description": "The Zone1 five-photo mosaic is available only for 2 landscape plus 3 portrait as layout-5mosaic-3p2l. The former layout-5mosaic-3l2p is removed and cannot appear in eligible_layouts or selected; 3 landscape plus 2 portrait may use the retained layout-1plus-pairs recipe after its primary landscape is known.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "2横+3竖 → layout-5mosaic-3p2l",
+              "3横+2竖` 不使用五图错落拼贴",
+              "layout-1plus-pairs"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "layout-5mosaic-3l2p has been removed",
+              "layout-5mosaic-3p2l"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "zone1-five-mosaic-3p2l-pass",
+            "zone1-five-mosaic-3l2p-removed-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/zone1-5mosaic-mixed-orientation.html",
+            "contains": [
+              "layout-5mosaic--3p2l",
+              "data-image-signature=\"3p2l\""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-TRIPLE-GAP-020",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_triple_gap_16_pass",
+        "test_triple_gap_16_fail"
+      ],
+      "description": "Zone1 layout-triple and landscape-plus-triple-portrait use a 16px image-structure gap. In the combined recipe this covers both the landscape-to-triple gap and the gaps between portrait columns.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "layout-triple",
+              "landscape-plus-triple-portrait",
+              "专用 16px"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "zone1 triple portrait image gap must be 16px",
+              "zone1 landscape-plus-triple portrait image gap must be 16px"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_module_validator.py",
+          "cases": [
+            "test_triple_gap_16_pass",
+            "test_triple_gap_16_fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/zone1-triple-portrait.html",
+            "contains": [
+              ".layout-triple",
+              "gap:16px"
+            ]
+          },
+          {
+            "path": "assets/zone1-landscape-plus-triple-portrait.html",
+            "contains": [
+              ".photo-composition",
+              ".layout-triple",
+              "gap:16px"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-CATALOG-ROLE-021",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_independent_canonical_assets_pass_as_single_sections",
+        "test_catalog_only_asset_fail_is_rejected"
+      ],
+      "description": "Zone1 catalog-only pages may be browsed for comparison but cannot be selected, frozen or copied as a complete asset. Selectable canonical assets contain exactly one narrative section.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "catalog-only",
+              "禁止选择、冻结或整页复制"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "catalog-only asset cannot be selected or frozen"
+            ]
+          },
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "catalog-only asset is not selectable"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_module_validator.py",
+          "cases": [
+            "test_independent_canonical_assets_pass_as_single_sections",
+            "test_catalog_only_asset_fail_is_rejected"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/catalog/zone1-body-styles-demo.html",
+            "contains": [
+              "asset-role",
+              "catalog-only"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-ASSET-EXTRACTION-022",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "test_zero_loss_asset_extraction_pass",
+        "test_zero_loss_asset_extraction_fail"
+      ],
+      "description": "A single-section canonical asset extracted from a Zone1 catalog or demo preserves source image order and protected CSS declarations exactly. Registry switching is forbidden until the extraction manifest passes.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "asset-extraction-manifest.json",
+              "validate_asset_extractions.py",
+              "禁止切换 registry"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "regression",
+            "path": "scripts/validate_asset_extractions.py",
+            "contains": [
+              "image paths are not an ordered source subsequence",
+              "CSS differs for"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_module_validator.py",
+          "cases": [
+            "test_zero_loss_asset_extraction_pass",
+            "test_zero_loss_asset_extraction_fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "references/asset-extraction-manifest.json",
+            "contains": [
+              "zero-loss extractions",
+              "zone1-style5-embedded-copy.html"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-CANONICAL-ASSET-ROUTING-023",
+      "level": "hard",
+      "checker": [
+        "regression",
+        "module-validator"
+      ],
+      "regression_cases": [
+        "test_canonical_asset_routing_pass",
+        "test_canonical_asset_routing_fail"
+      ],
+      "description": "Every Zone1 canonical-selectable asset has one exact route from registry id to an existing single-section HTML file and its stable identity token. Copy slots and local stylesheet dependencies are declared, catalog/legacy paths are forbidden, and the routed asset passes the Zone1 module validator.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "canonical-asset-routing.json",
+              "validate_canonical_asset_routing.py",
+              "不得从 catalog 页的位置、标题或文件名猜测"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "regression",
+            "path": "scripts/validate_canonical_asset_routing.py",
+            "contains": [
+              "registry asset mismatch",
+              "identity token missing",
+              "copy slots differ"
+            ]
+          },
+          {
+            "kind": "module-validator",
+            "path": "scripts/validate_canonical_asset_routing.py",
+            "contains": [
+              "MODULE.validate_zone1"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_module_validator.py",
+          "cases": [
+            "test_canonical_asset_routing_pass",
+            "test_canonical_asset_routing_fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "references/canonical-asset-routing.json",
+            "contains": [
+              "canonical-selectable",
+              "style5-1p1l-embedded-copy-mirror",
+              "layout-1l2s1l"
+            ]
+          },
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/public-area-photo-layout-registry.json",
+            "contains": [
+              "zone1-four-landscape-1l2s1l.html",
+              "zone1-split3.html",
+              "zone1-style5-embedded-copy-mirror.html"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE1-VISIBLE-SEQUENCE-014",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-number-prefix-pass",
+        "zone1-number-prefix-fail"
+      ],
+      "description": "Visible Zone1 narrative text omits wireframe structure prefixes such as `1.`, `2、` and `(3)`; ordering belongs in data-zone1-section-id rather than display copy.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "序号",
+              "data-zone1-section-id"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "zone1 可见正文不得保留线框结构序号"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_generic_hardening.py",
+          "cases": [
+            "zone1-number-prefix-pass",
+            "zone1-number-prefix-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ZONE1-CUTOUT-GAP-027",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "tests/test_cutout_gap.cjs"
+      ],
+      "description": "Modern cutout opener gap defaults to80 design px; gap-only changes translate complete downstream composition equally. Executable browser snapshot assert in assets/modern/zone1-cutout-gap.js."
+    },
+    {
+      "id": "ZONE1-CUTOUT-DEFAULT-028",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "tests/test_cutout_decision.py"
+      ],
+      "description": "User-supplied Zone1 backdrop defaults to transparent contour cutout. Partial subjects and edge sunlight do not justify skipping. Background preservation requires explicit user confirmation; unresolved segmentation damage is pending. Review lower nonessential cropping separately from alpha fade and compose highlights against the actual contour.",
+      "validation_script": "scripts/validate_cutout_decision.py",
+      "validation_scope": "Decision records only; image quality requires visual review."
+    },
+    {
+      "id": "ZONE1-LARGE-LANDSCAPE-029",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "tests/test_large_landscape_size.py"
+      ],
+      "description": "On a790px poster, Zone1 and Zone2 full-width landscape photographs use710x380px, including single, stacked and top-one-bottom-two layouts. Only landscape frames inside a2+3 composition retain their dedicated geometry. Backdrops, Hero and small images are outside this rule. Source geometry is checked by test_large_landscape_size.py; crop quality requires visual review."
+    },
+    {
+      "id": "ZONE1-HIGHLIGHT-THREE-029",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/tests/test_modern_composition.cjs"
+      ],
+      "description": "User preference: three sourced highlight groups, middle centered; insufficient source is needs-review, never invent copy. Latest explicit user exceptions take precedence."
+    },
+    {
+      "id": "ZONE1-CONNECTOR-INK-030",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/tests/test_modern_composition.cjs"
+      ],
+      "description": "Use loaded-font actualBoundingBox ink extents,3px endpoint clearance, angle≤45deg and visible last dash; inspect roof crossings and contour clearance visually."
+    }
+  ]
+}

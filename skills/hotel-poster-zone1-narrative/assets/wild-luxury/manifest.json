@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "style": "wild-luxury",
+  "module": "zone1",
+  "scope": "single-store",
+  "status": "registered-style-overlay",
+  "theme": "zone1-theme.css",
+  "reference": "../../references/wild-luxury-zone1-style.md",
+  "approved_reference": "approved-reference/index.html",
+  "decoration": "leisure-retreat.svg",
+  "layout_selection": "Existing Zone1 registry, per section; no new photo layout IDs.",
+  "s1": {
+    "decoration": [
+      "wild-word",
+      "wild-card"
+    ],
+    "copy_placement": "independent-outside-photo-composition",
+    "exclude_embedded_copy": true,
+    "confirmed_layouts": [
+      "double-stack"
+    ],
+    "card": {
+      "width": 710,
+      "padding": [
+        24,
+        24,
+        40
+      ],
+      "color": "#fffbf2",
+      "photo_inner_width": 662,
+      "photo_scale": 0.9323943661971831
+    },
+    "art_overlap_px": 4.266602
+  },
+  "s2_plus": {
+    "layout_selection": "existing Zone1 routing",
+    "confirmed_layouts": [
+      "style5-1p1l-embedded-copy"
+    ]
+  },
+  "canonical_assets": {
+    "double-stack": "../zone1-double-landscape-stack.html",
+    "style5-1p1l-embedded-copy": "../zone1-style5-embedded-copy.html"
+  },
+  "validation": "registration-report.json",
+  "sample_content": "Replace all hotel/address/body/photos with project sources; section count and sample pair are not fixed.",
+  "style5_decoration": {
+    "anchor": "body-top-right",
+    "outer_diameter": 31.85,
+    "border": 9.1,
+    "opacity": 0.4
+  },
+  "narrative_decoration": {
+    "opacity": 0.4,
+    "style5": {
+      "placement": "over first-line text at upper right, behind glyphs",
+      "right": 18,
+      "top": 9,
+      "outer_diameter": 31.85,
+      "stroke": 9.1
+    },
+    "source": "user-confirmed Yundu adaptation"
+  },
+  "decoration_spec": {
+    "text": "Leisure Retreat",
+    "format": "outlined-svg",
+    "source": "approved-reference/leisure-retreat-source.svg",
+    "source_sha256": "b15215c4028e3a8e530a2a20a8ccb383281b30453a644af757941906cc6e517a",
+    "sha256": "db6704ede2e2b8e2bdab2c20f80956d47a4bd5c2fc75627b7f2ce0faa9690cdb",
+    "bounds": {
+      "x": 50.550125,
+      "y": 80.735001,
+      "width": 695.647644,
+      "height": 71.531601
+    },
+    "gradient": {
+      "start": "#FFFBF2",
+      "end": "#FFF0D0",
+      "original_svg_coordinates_preserved": true
+    },
+    "anchor": "bottom overlaps S1 card top by 4.266602px; left=50.550125px in 790px poster",
+    "approved": "2026-10-30",
+    "legacy": "approved-reference/assets/wild-retreat.png",
+    "scope": "Decoration replacement; photo layouts remain content-routed"
+  }
+}

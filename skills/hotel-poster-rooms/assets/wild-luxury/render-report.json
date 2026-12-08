@@ -1,0 +1,117 @@
+{
+  "cards": [
+    {
+      "layout": "single",
+      "headerWidth": 710,
+      "headerHeight": 76,
+      "headerPhotoGap": 20,
+      "leftAligned": true,
+      "textGap": 308.875,
+      "nameSize": "32px",
+      "metaSize": "22px",
+      "slots": [
+        {
+          "width": 710,
+          "height": 400,
+          "position": "50% 100%"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "headerWidth": 710,
+      "headerHeight": 76,
+      "headerPhotoGap": 20,
+      "leftAligned": true,
+      "textGap": 282.5,
+      "nameSize": "32px",
+      "metaSize": "22px",
+      "slots": [
+        {
+          "width": 349,
+          "height": 223,
+          "position": "50% 100%"
+        },
+        {
+          "width": 349,
+          "height": 223,
+          "position": "50% 100%"
+        }
+      ]
+    },
+    {
+      "layout": "main-plus-pair",
+      "headerWidth": 710,
+      "headerHeight": 76,
+      "headerPhotoGap": 20,
+      "leftAligned": true,
+      "textGap": 275.140625,
+      "nameSize": "32px",
+      "metaSize": "22px",
+      "slots": [
+        {
+          "width": 710,
+          "height": 400,
+          "position": "50% 100%"
+        },
+        {
+          "width": 349,
+          "height": 223,
+          "position": "50% 100%"
+        },
+        {
+          "width": 349,
+          "height": 223,
+          "position": "50% 100%"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "loaded": true,
+      "width": 710,
+      "height": 455
+    },
+    {
+      "loaded": true,
+      "width": 710,
+      "height": 455
+    },
+    {
+      "loaded": true,
+      "width": 347,
+      "height": 223
+    },
+    {
+      "loaded": true,
+      "width": 710,
+      "height": 455
+    },
+    {
+      "loaded": true,
+      "width": 347,
+      "height": 223
+    },
+    {
+      "loaded": true,
+      "width": 710,
+      "height": 455
+    }
+  ],
+  "fonts": [
+    {
+      "family": "WildRoomJun",
+      "status": "loaded"
+    },
+    {
+      "family": "WildFliggy",
+      "status": "loaded"
+    },
+    {
+      "family": "WildScript",
+      "status": "loaded"
+    }
+  ],
+  "overflow": false
+}

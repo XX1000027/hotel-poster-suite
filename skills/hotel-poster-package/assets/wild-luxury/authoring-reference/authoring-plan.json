@@ -1,0 +1,43 @@
+{
+  "kind": "new-family-authoring-preview",
+  "status": "frozen-before-html",
+  "style": "wild-luxury",
+  "layout": "H-STORE-HEADER",
+  "source": {
+    "fileKey": "WZK9K1obCTXOFz8b5nHnVJ",
+    "nodeId": "3:3",
+    "capture": "/__HOTEL_POSTER_SUITE__/home/Desktop/野奢套餐单店/figma-source.json",
+    "sha256": "34bc6a2712b2938aa593fa8a4996f9e0d03ad39827f2fcf22e1532f5925624af"
+  },
+  "scope": "单店，先复刻 Figma 这一种套餐结构，确认后再扩展",
+  "base_asset_read": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-H-store-header.html",
+  "registration": "pending-user-style-review",
+  "source_issues": [
+    "源 Figma 的单店卡片下仍含明训堂/在山野及云水谣规则；保留原文供样式审阅，不认定为已核验销售政策。"
+  ],
+  "font_substitutions": [
+    "Alibaba PuHuiTi 3.0 → 本机 2.0 相应字重",
+    "Fliggy Fonts Medium → 本机 FliggyFont Bold"
+  ],
+  "geometry": {
+    "canvas": 790,
+    "content": 710,
+    "left": 40,
+    "card_top": 217,
+    "card_header_height": 79,
+    "room_row_height": 89,
+    "benefits_height": 124.25,
+    "shared_gap": 24,
+    "shared_height": 206,
+    "rules_top": 763.25
+  },
+  "user_amendments": {
+    "header": "店名在header垂直居中",
+    "price": "价格数字和汉字基于同一条基线底部对齐；两个block的汉字应该是对齐排列的",
+    "rules": "使用规则的小标题大2个字号，然后正文内容不用加粗",
+    "title": "装饰元素在文字的下一层；每个模块的标题都是一样的样式，除了zone1的opener",
+    "price_optical_offset": "数字下移1px",
+    "benefit_alignment": "卡内左右权益列与下方通用权益对应列左边线一致",
+    "benefit_title_color": "类别汉字深绿#032c13；用户最新要求「」恢复原荧光绿#8fcb45"
+  }
+}

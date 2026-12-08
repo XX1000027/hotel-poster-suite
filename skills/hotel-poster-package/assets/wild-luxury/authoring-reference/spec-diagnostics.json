@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "output": "\n=== /__HOTEL_POSTER_SUITE__/home/Desktop/野奢套餐单店/index.html ===\n❌ Layout H `.pkg-card` 外描边必须使用 `1px solid var(--pkg-stroke, ...)`。\n❌ Layout H 明训变体 `.pkg-card__price-text` 必须 `align-items:flex-end`。\n❌ 权益类别 `娱` 必须归并到 `享`，不能作为独立可见类别；将项目原文并入同一作用范围的享类 carrier。\n❌ 使用规则中的门店名称必须加粗（`.pkg-rule-hotel` font-weight 至少 600）。\n",
+  "note": "当前用户明确覆盖：规则正文含门店名不加粗；旧H布局诊断继续保留。浏览器对齐核对见render-report.json。"
+}

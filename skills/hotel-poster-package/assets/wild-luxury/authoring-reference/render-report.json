@@ -1,0 +1,127 @@
+{
+  "height": 1236,
+  "overflow": [
+    {
+      "tag": "H2",
+      "class": "",
+      "scroll": 204,
+      "client": 194
+    }
+  ],
+  "fonts": [
+    {
+      "family": "WildChill",
+      "status": "loaded"
+    },
+    {
+      "family": "WildLight",
+      "status": "loaded"
+    },
+    {
+      "family": "WildSemi",
+      "status": "loaded"
+    },
+    {
+      "family": "WildJun",
+      "status": "loaded"
+    },
+    {
+      "family": "WildFliggy",
+      "status": "loaded"
+    },
+    {
+      "family": "WildScript",
+      "status": "loaded"
+    },
+    {
+      "family": "WildFliggy",
+      "status": "loaded"
+    },
+    {
+      "family": "WildScript",
+      "status": "loaded"
+    }
+  ],
+  "carriers": [
+    {
+      "role": "price-room",
+      "x": 40,
+      "width": 710
+    },
+    {
+      "role": "benefits",
+      "x": 41,
+      "width": 708
+    },
+    {
+      "role": "benefits",
+      "x": 40,
+      "width": 710
+    },
+    {
+      "role": "rules",
+      "x": 40,
+      "width": 710
+    }
+  ],
+  "alignment": {
+    "benefitColumns": [
+      {
+        "tagX": 53.5,
+        "bodyX": 136.5,
+        "color": "rgb(3, 44, 19)",
+        "bracketColor": "rgb(143, 203, 69)"
+      },
+      {
+        "tagX": 53.5,
+        "bodyX": 136.5,
+        "color": "rgb(3, 44, 19)",
+        "bracketColor": "rgb(143, 203, 69)"
+      },
+      {
+        "tagX": 403.5,
+        "bodyX": 486.5,
+        "color": "rgb(3, 44, 19)",
+        "bracketColor": "rgb(143, 203, 69)"
+      },
+      {
+        "tagX": 53.5,
+        "bodyX": 136.5,
+        "color": "rgb(3, 44, 19)",
+        "bracketColor": "rgb(143, 203, 69)"
+      },
+      {
+        "tagX": 403.5,
+        "bodyX": 486.5,
+        "color": "rgb(3, 44, 19)",
+        "bracketColor": "rgb(143, 203, 69)"
+      }
+    ],
+    "headerCenterDelta": 0,
+    "baselines": [
+      352.5,
+      352.5,
+      353.5,
+      352.5
+    ],
+    "ruleKeySize": "27px",
+    "ruleWeights": [
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400",
+      "400"
+    ],
+    "titleLayers": {
+      "copy": "1",
+      "accent": "0"
+    }
+  }
+}

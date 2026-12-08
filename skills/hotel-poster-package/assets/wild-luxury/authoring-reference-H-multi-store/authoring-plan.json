@@ -1,0 +1,25 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "H",
+  "branch": "multi-store",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790664679967143000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-H-heikuang.html",
+  "sha256": "0789b192aca5828d09c19866c3657e4f33cfb020d15cdf2917173439a4c0a047",
+  "theme_source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-H-wild-luxury.css",
+  "theme_sha256": "320935192de5f78ab339ab074733047f398270914e981b1906dbffae7ebdcf21",
+  "request": "接下来把h和n做好给我",
+  "scope": "First original multi-store group; approved single-store assets unchanged",
+  "preserve": "Original multi-store DOM, columns, cell heights/paddings, room/store bindings and own benefits/rules",
+  "overrides": {
+    "theme": "reuse registered same-layout wild style",
+    "outer_stroke": "1.5px opaque #344c43",
+    "header": "no divider, as previously requested",
+    "title": "Full Poster module title absent; package header/price summary preserved"
+  },
+  "content": "Original template sample only; historical dates not sales verified",
+  "registration": "registered-user-confirmed",
+  "confirmation": "登记",
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-H-multi-store-wild-luxury.html"
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>三亚神秘岛·hero demo (Layout J — 自适应线框标题 + 仅顶部暗 overlay + 极简无价格/tags)</title>
+<style>
+  /* ============================================================
+     Hero Layout J (自适应线框式)
+     来源: Figma FVeGQSPiEWcSaenaawgsuq node 91:13 (Frame 87)
+
+     极简变体: 仅背景 + 顶部暗 overlay + 装饰线框 + 居中标题 + 右上地名
+     无底部价格 / 无 tags / 无 logo / hero 高度 1053 (非 1086)
+
+     核心自适应逻辑:
+     - .hero__frame 宽度由标题文字撑开 (padding 0 20px = V线与文字间距)
+     - V 线在 frame 左右边缘 (left:0 / right:0)
+     - H 线用 calc(100% + 延伸量) 超出 frame, 不对称
+     - 地址固定在 frame 右上角, 右端与右 V 线保持间距
+     - Y 坐标全部固定 (文字始终单行, 高度不变)
+     - 4 条线两端渐隐 (taper width profile)
+
+     真实 token:
+     - 容器: 790×1053
+     - bg image: 全幅 cover
+     - overlay: 仅顶部 925 高, linear-gradient(180deg, rgba(0,0,0,0.30) 0%, transparent 72.1%)
+     - 线框容器: top:40, 居中 translateX(-50%), padding:0 20px, height:470
+     - 标题: Source Han Serif SC Medium 84px/1.6, 白, padding-top:81px (撑宽 frame)
+     - 地名: PingFang SC Medium 22px, 白, top:44 right:11 (距右V线)
+     - 上横线: left:-85px, top:80, width:calc(100% + 108px)
+     - 下横线: left:-30px, top:215, width:calc(100% + 170px)
+     - 左竖线: left:0, top:-19, height:331
+     - 右竖线: right:0, top:12, height:458
+     - 线条: 1px, 两端渐隐 gradient (transparent→#fff 10%→#fff 90%→transparent)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1053px;
+    background:#1a1410;
+    overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:1053px;
+    background-image:url('img/sanya-bg.jpg');
+    background-size:cover;
+    background-position:center;
+  }
+  .hero__overlay{
+    position:absolute;left:0;top:0;
+    width:790px;height:925px;
+    background:linear-gradient(180deg,rgba(0,0,0,0.30) 0%,rgba(0,0,0,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+
+  /* 线框容器 — 由标题文字撑宽, 居中于 hero */
+  .hero__frame{
+    position:absolute;
+    top:40px;
+    left:50%;
+    transform:translateX(-50%);
+    height:470px;
+    padding:0 20px;
+    z-index:2;
+  }
+
+  /* 标题 — 在文档流中撑宽 frame */
+  .hero__frame-title{
+    padding-top:81px;
+    font:500 84px/1.6 "Source Han Serif SC","Source Han Serif SC VF","Noto Serif CJK SC","Songti SC",serif;
+    color:#fff;
+    white-space:nowrap;
+    text-align:center;
+  }
+
+  /* 地名 — 右上角, 右端距 frame 右边缘固定间距 */
+  .hero__frame-loc{
+    position:absolute;
+    top:44px;
+    right:11px;
+    font:500 22px/1 "PingFang SC",sans-serif;
+    color:#fff;
+    white-space:nowrap;
+  }
+
+  /* 4 条装饰线 — 两端渐隐 taper (模拟 Figma width profile)
+     H 线用 calc(100% + 延伸) 不对称超出 frame
+     V 线贴 frame 左右边缘 */
+  .hero__line{position:absolute;}
+  .hero__line--h-top{
+    left:-85px;top:80px;
+    width:calc(100% + 85px + 23px);
+    height:1px;
+    background:linear-gradient(to right, transparent 0%, #fff 10%, #fff 90%, transparent 100%);
+  }
+  .hero__line--h-bottom{
+    left:-30px;top:215px;
+    width:calc(100% + 30px + 140px);
+    height:1px;
+    background:linear-gradient(to right, transparent 0%, #fff 10%, #fff 90%, transparent 100%);
+  }
+  .hero__line--v-left{
+    left:0;top:-19px;
+    width:1px;height:331px;
+    background:linear-gradient(to bottom, transparent 0%, #fff 10%, #fff 90%, transparent 100%);
+  }
+  .hero__line--v-right{
+    right:0;top:12px;
+    width:1px;height:458px;
+    background:linear-gradient(to bottom, transparent 0%, #fff 10%, #fff 90%, transparent 100%);
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout J 自适应线框式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__frame">
+      <div class="hero__frame-title">三亚神秘岛</div>
+      <div class="hero__frame-loc">三亚</div>
+      <div class="hero__line hero__line--h-top"></div>
+      <div class="hero__line hero__line--h-bottom"></div>
+      <div class="hero__line hero__line--v-left"></div>
+      <div class="hero__line hero__line--v-right"></div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

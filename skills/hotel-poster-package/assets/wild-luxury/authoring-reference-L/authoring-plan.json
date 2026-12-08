@@ -1,0 +1,30 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "L",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790653629487595000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-L-p10-single-price-roomlist.html",
+  "sha256": "1b6e5a2be152eea8c27068295a5a208a79c28ecbecc6697d41ee06aa0438af40",
+  "content": "Original L sample only; not validated sales content",
+  "preserve": [
+    "710x155px card,202px/486px columns,22px gap,20px radius",
+    "room-fit script and original typography",
+    "benefit32px40px34px padding,28px group gap,10px items,original horizontal relationship",
+    "rules spacing and stacked long rule"
+  ],
+  "overrides": {
+    "visual": "wild shared title/background, dark price slab with original56deg gradient,green price,cream card and original benefit fade,26px category,27px rule key/25px body"
+  },
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "benefits": {
+      "request": "权益内容还是一样的修改，不要修改类别的正文的位置，然后类别标题可以大一点",
+      "category": "28px/36px; keep existing container left position, no negative margin",
+      "content": "below category, padding-left17.08px aligns with visible opening bracket at 28px",
+      "preserve": "body typography,40px carrier inset,28px group gap,10px item spacing"
+    }
+  },
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-L-wild-luxury.html",
+  "confirmation": "登记完之后继续"
+}

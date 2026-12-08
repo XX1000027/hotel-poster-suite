@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "skill": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster",
+  "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json",
+  "rules": [
+    "FP-PUBLIC-PORTRAIT-STACK-034"
+  ],
+  "checks": [
+    {
+      "surface": "documentation",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/SKILL.md",
+      "status": "passed",
+      "verification": "text-anchors"
+    },
+    {
+      "surface": "validator",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+      "status": "passed",
+      "verification": "text-anchors",
+      "kind": "render-validator"
+    },
+    {
+      "surface": "regression",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_portrait_stack.py",
+      "status": "passed",
+      "verification": "case-registration-only"
+    },
+    {
+      "surface": "asset",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/shared-portrait-stack-1p2l.html",
+      "status": "passed",
+      "verification": "text-anchors"
+    },
+    {
+      "surface": "asset",
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/shared-top-landscape-portrait-stack.html",
+      "status": "passed",
+      "verification": "text-anchors"
+    }
+  ],
+  "errors": []
+}

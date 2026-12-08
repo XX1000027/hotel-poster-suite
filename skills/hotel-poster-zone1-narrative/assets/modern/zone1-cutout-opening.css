@@ -1,0 +1,13 @@
+/* Required geometry is supplied per photograph; no universal fade height. */
+.z1-cutout{position:relative;isolation:isolate;width:790px;overflow:hidden;background:var(--cutout-ground,#e8e9e6);color:var(--cutout-ink,#292d2a)}
+.z1-cutout__ground{position:absolute;z-index:0;left:0;right:0;top:var(--cutout-fade-start);height:calc(var(--cutout-ground-end) - var(--cutout-fade-start));background:var(--cutout-ground-gradient,linear-gradient(to bottom,var(--cutout-transition-color) 0%,var(--cutout-transition-color) var(--cutout-ground-hold),transparent 100%));pointer-events:none}
+.z1-cutout__stage{position:relative;height:var(--cutout-copy-top)}
+.z1-cutout__opener{position:absolute;z-index:2;left:40px;top:var(--cutout-opener-top);width:710px;margin:0;padding:0;text-align:center}
+.z1-cutout__opener .opener__name{margin:0;font:600 64px/75px ModernChill,sans-serif;font-variation-settings:"wdth" 850,"wght" 600}
+.z1-cutout__opener .opener__address{margin:16px 0 0;font:400 24px/34px "PingFang SC",sans-serif}
+.z1-cutout__photo{position:absolute;z-index:1;left:0;top:var(--cutout-photo-top);width:790px;height:auto;display:block;mask-image:var(--cutout-photo-mask,linear-gradient(to bottom,#000 0px,#000 calc(var(--cutout-fade-start) - var(--cutout-photo-top)),transparent calc(var(--cutout-fade-end) - var(--cutout-photo-top))));-webkit-mask-image:var(--cutout-photo-mask,linear-gradient(to bottom,#000 0px,#000 calc(var(--cutout-fade-start) - var(--cutout-photo-top)),transparent calc(var(--cutout-fade-end) - var(--cutout-photo-top))))}
+.z1-cutout__connections,.z1-cutout__highlights{position:absolute;z-index:2;inset:0;pointer-events:none}
+.z1-cutout__s1{position:relative;z-index:2;margin:0;padding:0 40px}
+.z1-cutout__copy{width:540px;max-width:100%;margin:0 auto var(--cutout-copy-photo-gap);text-align:center;color:var(--cutout-copy-color,#fff);text-shadow:var(--cutout-copy-shadow,none)}
+.z1-cutout__copy p{margin:0;font:400 24px/34px ModernPuHui3,"PingFang SC",sans-serif}
+.z1-cutout__photos{width:710px;margin:0;padding:0}

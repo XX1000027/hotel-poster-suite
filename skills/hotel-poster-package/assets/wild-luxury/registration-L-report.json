@@ -1,0 +1,48 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "L",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "登记完之后继续",
+  "base_asset": "../package-L-p10-single-price-roomlist.html",
+  "scope": "Complete L family: shared left price/right room list, own benefits and rules; 28px category retains container inset; body below aligned to visible opening bracket.",
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 40,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "f586ecfa9060696d628f6bebc696b35028ca548ee30447e0c2341ef8b9986c42",
+  "css_sha256": "a0192572dac739c953f0772dcfefa5a1026e1426110fc95199e2a86c0abf1e87",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

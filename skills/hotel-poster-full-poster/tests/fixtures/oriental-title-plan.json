@@ -1,0 +1,17 @@
+{
+  "preflight": {
+    "poster_style": {
+      "id": "oriental",
+      "title_accent_component": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/oriental-module-title-accent.css",
+      "theme_component": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/oriental-theme.css",
+      "hero_style_reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/oriental-hero-style.md"
+    },
+    "module_titles": {
+      "package": "standard",
+      "zone1": "none",
+      "zone2": "standard",
+      "rooms": "standard",
+      "notice": "standard"
+    }
+  }
+}

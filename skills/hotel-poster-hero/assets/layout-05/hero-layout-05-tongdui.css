@@ -1,0 +1,3 @@
+html,body{margin:0}.poster{width:790px;max-width:100%}.hero{width:100%!important;max-width:790px;position:relative}.hero>svg{width:100%!important}.hero__top{position:absolute;top:36px;left:40px;right:40px;z-index:5;display:flex;align-items:center;justify-content:space-between}.hero .hero__logo{width:auto;height:36px;filter:none;opacity:1;box-shadow:none}.hero__addr{font:400 28px/1 "PingFang SC",sans-serif;color:#fff;opacity:1;text-shadow:none;filter:none;white-space:nowrap}
+
+.hero05__canvas{display:block;width:100%;height:auto}

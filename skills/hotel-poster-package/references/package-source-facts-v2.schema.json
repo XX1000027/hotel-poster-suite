@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "package-source-facts-v2",
+  "title": "Package source relationship facts v2",
+  "type": "object",
+  "required": ["version", "package_groups", "benefits", "rules", "grouping"],
+  "properties": {
+    "version": {"const": 2},
+    "source_amendments": {
+      "description": "Optional ordered field changes explicitly requested by the user. Keep original PDF unchanged. Before freezing, verify instruction_quote against instruction_ref, update the targeted final fact, content contract and module copy together. Never infer approval from a rendered poster or module-wide content_provenance. Later changes to the same field must use the preceding approved value as before. context must uniquely locate the old value in the source after earlier changes. Structural additions/removals or unclear targets require source reconciliation, not a broad replacement.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target", "context", "before", "after", "source", "instruction_ref", "instruction_quote"],
+        "properties": {
+          "target": {"type": "string", "description": "JSON pointer to one final source_facts_v2 text field, e.g. /package_groups/0/prices/0/label"},
+          "context": {"type": "string", "minLength": 1},
+          "before": {"type": "string", "minLength": 1},
+          "after": {"type": "string", "minLength": 1},
+          "source": {"enum": ["user-current-turn", "user-confirmed"]},
+          "instruction_ref": {"type": "string", "minLength": 1},
+          "instruction_quote": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "package_groups": {
+      "type": "array",
+      "description": "展示分组，不要求与 PDF SKU 一一对应；多个 SKU 可合并展示。通过 room_groups.price_refs 保留每个房型对应的晚数和价格，按 PDF 加本任务用户明确修改后的有效来源核对，不按分组数量核对。只有没有内容的 SKU 占位副本可忽略。",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "presentation", "prices", "room_groups"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "title": {"type": "string", "minLength": 1},
+          "presentation": {"enum": ["title_with_prices", "explicit_room_groups"]},
+          "prices": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "label"],
+              "properties": {
+                "id": {"type": "string", "minLength": 1},
+                "label": {"type": "string", "minLength": 1},
+                "description": {"type": "string"}
+              },
+              "additionalProperties": true
+            }
+          },
+          "room_groups": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "rooms", "price_refs"],
+              "properties": {
+                "id": {"type": "string", "minLength": 1},
+                "rooms": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+                "price_refs": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "benefits": {
+      "type": "object",
+      "required": ["scope"],
+      "properties": {
+        "scope": {"enum": ["none", "shared_all", "per_package_group", "per_price", "per_room_group", "side_column", "table_column", "mixed"]},
+        "evidence_quote": {"type": "string", "minLength": 1},
+        "shared_items": {
+          "type": "array",
+          "items": {"type": "object", "required": ["label", "evidence_quote"], "properties": {"label": {"type": "string", "minLength": 1}, "evidence_quote": {"type": "string", "minLength": 1}}, "additionalProperties": false}
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "scope", "items"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "scope": {"enum": ["per_price", "per_package_group", "per_room_group"]},
+              "price_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "package_group_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "room_group_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "items": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["label", "evidence_quote"], "properties": {"label": {"type": "string", "minLength": 1}, "evidence_quote": {"type": "string", "minLength": 1}}, "additionalProperties": false}}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "rules": {
+      "type": "object",
+      "required": ["scope"],
+      "properties": {
+        "scope": {"enum": ["none", "shared_all", "per_package_group", "per_price", "per_room_group", "table_column"]},
+        "evidence_quote": {"type": "string", "minLength": 1},
+        "items": {
+          "type": "array",
+          "items": {"type": "object", "required": ["label", "evidence_quote"], "properties": {"label": {"type": "string", "minLength": 1}, "evidence_quote": {"type": "string", "minLength": 1}}, "additionalProperties": false}
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "scope", "items"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "scope": {"enum": ["per_price", "per_package_group", "per_room_group"]},
+              "price_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "package_group_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "room_group_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "items": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["label", "evidence_quote"], "properties": {"label": {"type": "string", "minLength": 1}, "evidence_quote": {"type": "string", "minLength": 1}}, "additionalProperties": false}}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "grouping": {"type": "object", "required": ["dimension"], "properties": {"dimension": {"enum": ["none", "tier", "category", "store", "region", "destination"]}}, "additionalProperties": true},
+    "source_evidence": {"type": "array", "items": {"type": "object", "required": ["field", "quote"], "properties": {"field": {"type": "string"}, "quote": {"type": "string", "minLength": 1}}, "additionalProperties": true}}
+  },
+  "additionalProperties": false
+}

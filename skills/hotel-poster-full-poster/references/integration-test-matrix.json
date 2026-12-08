@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "policy": "Integration tests are independent from owner test-execution proof and may require a browser runtime.",
+  "owners": [
+    {
+      "id": "full-poster-integration",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json",
+      "commands": [
+        {
+          "id": "full-poster-cross-module",
+          "argv": ["python3", "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py"],
+          "proof_regex": "\\[ok\\].*passed",
+          "minimum_tests": 1
+        }
+      ]
+    }
+  ]
+}

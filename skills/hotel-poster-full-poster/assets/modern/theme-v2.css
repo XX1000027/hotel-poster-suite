@@ -1,0 +1,3 @@
+@import url("theme.css");
+@import url("theme-v2-overrides.css");
+:root{--modern-theme-version:2}

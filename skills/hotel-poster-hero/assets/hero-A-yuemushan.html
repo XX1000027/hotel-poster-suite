@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>悦慕山·hero demo (Layout A 自然主题大背景 + 巨字白标题 + 3 中英 tag) — Frame 66</title>
+<style>
+  /* ============================================================
+     Hero Layout A (悦慕山式) — 1:1 from figma Frame 66
+     来源: figma FVeGQSPiEWcSaenaawgsuq / node 83:2 (Frame 66, 790×1086)
+
+     真实 token (cite get_design_context):
+     - 容器: 790×1086
+     - bg image: full coverage (无 overlay 渐变, 用户 [[feedback]] 偏好无 overlay)
+     - 顶右地点 「四川·甘孜」: PingFang Medium 28px 白, top:36 right edge
+     - 主标题 悦慕山: Songti SC Regular 180px 白, top:~150 center (在 540×252 frame 内居中),
+       text-shadow: 0 4px 4px rgba(0,0,0,0.3)
+     - 价格条: 344.7×59.4 center top:321.3
+       bg: linear-gradient(90deg, rgba(58,58,58,0) 3.7%, rgb(33,33,33) 22.2%, rgb(33,33,33) 72.9%, rgba(58,58,58,0) 96.7%)
+       shadow: 0 3.6px 3.6px rgba(0,0,0,0.25)
+       lab (1-2晚/元起): Songti Regular 27px 白
+       num (798): DIN Alternate Bold 43.2px #fed671 (gold)
+     - 3 tags bottom y:967, 横向 spread (左/中/右), 每 tag CN+EN 居中:
+       CN: Songti SC Bold 32px 白
+       EN: Helvetica Regular 14px 白 opacity 0.7
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1086px;
+    background:#1a1410;
+    overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:1086px;
+    background-image:url('img/yuemushan-bg.png');
+    background-size:cover;
+    background-position:center;
+  }
+
+  /* 顶右地点 */
+  .hero__loc{
+    position:absolute;top:36px;right:56px;
+    color:#fff;
+    font:500 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* 主标题 悦慕山 180px Songti 白 居中 */
+  .hero__title{
+    position:absolute;
+    top:150px;
+    left:50%;
+    transform:translateX(-50%);
+    color:#fff;
+    font:400 180px/1 "Songti SC","STSongti-SC-Regular","STSong",serif;
+    letter-spacing:0.02em;
+    text-shadow:0 4px 4px rgba(0,0,0,0.3);
+    white-space:nowrap;
+    z-index:2;
+  }
+
+  /* 价格条: 暗 gradient bar (两端 fade) */
+  .hero__price{
+    position:absolute;
+    top:380px;
+    left:50%;
+    transform:translateX(-50%);
+    width:345px;
+    height:60px;
+    background:linear-gradient(90deg,
+      rgba(58,58,58,0) 3.7%,
+      rgb(33,33,33) 22.2%,
+      rgb(33,33,33) 72.9%,
+      rgba(58,58,58,0) 96.7%);
+    box-shadow:0 3.6px 3.6px 0 rgba(0,0,0,0.25);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    z-index:2;
+  }
+  .hero__price .lab{
+    font:400 27px/1 "Songti SC","STSong",serif;
+    color:#fff;
+  }
+  .hero__price .num{
+    font:700 43px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#fed671;
+    letter-spacing:0.02em;
+  }
+
+  /* 3 tags bottom, 横向 group + 整体居中 (2026-05-22 用户偏好更新, 替代旧 spread to edges 方案)
+     CN 字号按 3 tags 总字数阶梯缩 32→28→26→24 (cite [[feedback-no-overflow]] + [[feedback-title-no-wrap]]):
+     - 14 字以内 (e.g. 贡嘎雪山/户外硫磺温泉/新店开业 4+6+4=14) → 32px ✓
+     - 18 字 (e.g. 泉州 新店开业/坐落于泉州古城心脏/周末不加价 4+9+5=18) → 26px ✓
+     - 字数总 X CN + gap×(N-1) + 双 padding 20 必须 ≤ 790, 否则字号下调一档 */
+  .hero__tags{
+    position:absolute;
+    top:967px;
+    left:0;right:0;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:32px;
+    padding:0 20px;
+    color:#fff;
+    z-index:2;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+  }
+  .hero__tag{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    text-align:center;
+  }
+  .hero__tag .cn{
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold","STSong",serif;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .hero__tag .en{
+    font:400 14px/1 "Helvetica Neue","Arial",sans-serif;
+    color:#fff;
+    opacity:0.7;
+    letter-spacing:0.05em;
+    white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout A 悦慕山式 (Frame 66) -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+
+    <!-- 顶右地点 -->
+    <div class="hero__loc">「四川·甘孜」</div>
+
+    <!-- 巨字主标 -->
+    <h1 class="hero__title">悦慕山</h1>
+
+    <!-- 价格 gradient bar -->
+    <div class="hero__price">
+      <span class="lab">1-2晚</span>
+      <span class="num">798</span>
+      <span class="lab">元起</span>
+    </div>
+
+    <!-- 3 tags 横向 spread -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="cn">（贡嘎雪山）</div>
+        <div class="en">PEAK VIEW</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（户外硫磺温泉）</div>
+        <div class="en">WILD SPRING</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（新店开业）</div>
+        <div class="en">NEW OPEN</div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

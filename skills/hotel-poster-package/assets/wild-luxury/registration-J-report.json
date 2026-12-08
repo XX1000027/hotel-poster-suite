@@ -1,0 +1,54 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "J",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "算了这样也行，下一个layout/",
+  "base_asset": "../package-J-compact-price.html",
+  "scope": "Complete J family: compact room-title/price cards and own outside benefits/rules; approved vertical categories with visible bracket and body left aligned.",
+  "price_number_transform": "translateY(1px)",
+  "validation": {
+    "roles": [
+      "price-room",
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 40,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "ChillDINGothic",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "b6eb7214b76176daccc4f036df962dce86ce4cae0c48c219c86397ec25a9abf0",
+  "css_sha256": "c4d76922cff1565f713d16c723455598eb1fa4028129658c20afb37f8ecb3778",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

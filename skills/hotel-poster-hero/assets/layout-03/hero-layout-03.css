@@ -1,0 +1,33 @@
+@font-face{font-family:ClearSerif;src:url(clear-serif.ttf)}@font-face{font-family:PriceSong;src:url(price-font.ttf)}@font-face{font-family:ChillDIN;src:url(chill-din.otf)}
+*{box-sizing:border-box}html,body{margin:0}body{background:#d1e3dd}.canvas{position:relative;width:790px;margin:auto}.hero{position:relative;width:790px;height:980px;overflow:hidden;background:#d1e3dd;color:#fff}.photo{position:absolute;top:-149px;left:0;width:790px;height:1186px}.fade{position:absolute;top:849px;left:0;width:790px;height:133px;background:linear-gradient(180deg,rgba(209,227,221,0),rgba(209,227,221,.7) 62.0223%,#d1e3dd)}.title{margin:0;position:absolute;inset:0;pointer-events:none}.title svg{width:790px;height:980px;display:block}.location{position:absolute;left:571px;top:40px;font:400 32px/32px ChillDIN,sans-serif;white-space:nowrap}.offer-label,.price>*{position:absolute;white-space:nowrap;font:400 42px/1 ClearSerif,serif;letter-spacing:-5px;-webkit-text-stroke:.6px #fff}.offer-label{left:329px;top:160px}.offer-rule{position:absolute;left:254px;top:203px;width:280px;height:20px;overflow:visible;fill:none;stroke:#fffc57;stroke-width:3px;stroke-linejoin:bevel;opacity:.5}.nights{left:277px;top:247px}.price strong{left:363px;top:225px;font:400 64px/1 PriceSong,serif;letter-spacing:-1px;color:#fffc57;-webkit-text-stroke:0}.unit{left:437px;top:247px}
+
+/* Shared chrome; title and highlight arrangements vary by title length. */
+.hero[data-title-count="5"] .photo{top:-88px;height:1187px}
+.location{left:auto;right:34px}
+.highlights{position:absolute;z-index:2;color:#fff;text-shadow:none}
+.highlight .cn{font:400 28px/36px ClearSerif,serif;letter-spacing:-3.111px;-webkit-text-stroke:.4px #fff;white-space:nowrap}
+.highlight .en{font:400 12px/18px Arial,sans-serif;opacity:.8;margin-top:3px;white-space:nowrap}
+.highlights.vertical{left:48px;top:611px;display:flex;flex-direction:column;gap:64px}
+.vertical .en{padding-left:16px}
+.vertical .highlight+.highlight:before{content:"";position:absolute;width:30px;height:2px;background:#fff;opacity:.6;transform:translate(32px,-31px) rotate(-47deg)}
+.highlights.horizontal{top:815px;left:40px;right:40px;display:flex;align-items:start;justify-content:space-between;text-align:center}
+.horizontal .en{font-size:11px}
+
+@font-face{font-family:SkyHeartClearSerifSC-Regular;src:url(clear-serif.ttf)}
+.highlights-original{position:absolute;left:48px;top:611px;width:265px;height:310px;overflow:visible}
+.hero__logo-flat{position:absolute;right:40px;bottom:48px;width:158px;height:40px;background:#fff;mask:url(logo-flat.png) center/contain no-repeat;-webkit-mask:url(logo-flat.png) center/contain no-repeat}
+.location{left:auto;right:34px}
+
+/* Taller photo field leaves room for the lower-left highlights. */
+.hero{height:1100px}.photo{width:833px;height:1250px;left:-21.5px;top:-149px}.hero[data-title-count="5"] .photo{width:790px;height:1187px;left:0;top:-87px}.fade{top:967px}.highlights-original{top:731px}
+
+/* Single-store: center location above rule, logo upper right. */
+.hero[data-store-mode="single"] .hero__logo-flat{top:36px;bottom:auto}
+.hero[data-store-mode="single"] .single-location{left:235px;width:320px;text-align:center;letter-spacing:0}
+
+/* Unified English subtitle opacity */
+[data-html-hero-layout="html-hero-03"] :is(.highlights-original #oriental-esthetics,.highlights-original #scenic-area,.highlights-original #no-markup,.highlight .en){opacity:.6}
+
+/* Existing photo-subject rule: remove only the large curve, never the offer divider. */
+[data-html-hero-layout="html-hero-03"]:is([data-photo-subject="architecture"],[data-photo-subject="landscape"]) .title svg > path[id="形状"],
+[data-html-hero-layout="html-hero-03"][data-hero-curve="hidden"] .title svg > path[id="形状"]{display:none}

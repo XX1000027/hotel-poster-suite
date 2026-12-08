@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Package Layout K — 门店房型 + 权益双列</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+.poster{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18);padding:48px 0}
+
+/* Layout K: 左列门店/地址/房型，右列权益。覆盖 Figma p1。 */
+.section-title{text-align:center;margin-bottom:48px}
+.section-title h2{font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;color:var(--pkg-heading,#3a3a3a);letter-spacing:0}
+.section-title__en{margin-top:12px;font:400 22px/1 Helvetica,Arial,sans-serif;color:#dad3d1;letter-spacing:0}
+
+.pkg-section{padding:0 30px}
+.store-benefit-card{
+  width:730px;
+  border:1px solid var(--pkg-stroke,rgba(116,87,55,.45));
+  border-radius:12px;
+  overflow:hidden;
+  background:#fff;
+}
+.store-benefit-card__head{
+  display:grid;
+  grid-template-columns:330px 1fr;
+  height:76px;
+  background:var(--pkg-head-bg,#3a3a3a);
+  color:var(--pkg-head-text,#fff);
+}
+.store-benefit-card__head>div{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font:700 30px/1 "Songti SC","STSong",serif;
+}
+.store-benefit-card__head>div+div{border-left:1px solid rgba(255,255,255,.35)}
+
+.store-benefit-card__body{
+  display:grid;
+  grid-template-columns:330px 1fr;
+  min-height:420px;
+}
+.store-list{
+  border-right:1px solid var(--pkg-stroke,rgba(116,87,55,.45));
+  background:var(--pkg-store-bg,#f8f2ea);
+}
+.store-block{
+  padding:28px 24px;
+  color:var(--pkg-heading,#3a3a3a);
+}
+.store-block+.store-block{border-top:1px solid var(--pkg-stroke,rgba(116,87,55,.45))}
+.store-block__name{
+  font:600 28px/1.25 "PingFang SC",sans-serif;
+  text-align:center;
+}
+.store-block__address{
+  margin-top:10px;
+  font:400 22px/1.45 "PingFang SC",sans-serif;
+  text-align:center;
+  opacity:.78;
+}
+.store-block__room{
+  margin-top:18px;
+  font:400 26px/1.45 "PingFang SC",sans-serif;
+  text-align:center;
+}
+
+.benefit-panel{
+  display:flex;
+  align-items:center;
+  padding:34px 34px 34px 38px;
+  color:var(--pkg-heading,#3a3a3a);
+}
+.benefits{width:100%;display:flex;flex-direction:column;gap:28px}
+.benefit{display:flex;gap:12px;align-items:flex-start;font:400 24px/1.5 "PingFang SC",sans-serif}
+.benefit__tag{
+  flex-shrink:0;
+  font-weight:600;
+  color:var(--pkg-accent,#8a633b);
+}
+.benefit__items{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.benefit__item{min-width:0}
+.benefit__note{
+  display:inline-block;
+  margin-left:6px;
+  opacity:.74;
+  font-size:22px;
+}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <header class="section-title">
+    <h2>套餐详情</h2>
+    <div class="section-title__en">PACKAGE DETAILS</div>
+  </header>
+
+  <section class="pkg-section">
+    <div class="store-benefit-card">
+      <div class="store-benefit-card__head">
+        <div>门店地址&房型</div>
+        <div>套餐权益</div>
+      </div>
+
+      <div class="store-benefit-card__body">
+        <div class="store-list" data-package-role="price-room">
+          <div class="store-block">
+            <div class="store-block__name">宜兴一线天店</div>
+            <div class="store-block__address">江苏省无锡市宜兴市湖滏镇</div>
+            <div class="store-block__room">观山大床房 / 观山双床房</div>
+          </div>
+          <div class="store-block">
+            <div class="store-block__name">宜兴竹海店</div>
+            <div class="store-block__address">江苏省无锡市宜兴市竹海景区旁</div>
+            <div class="store-block__room">竹隐大床房 / 竹隐双床房</div>
+          </div>
+        </div>
+
+        <div class="benefit-panel">
+          <div class="benefits" data-package-role="benefits">
+            <div class="benefit">
+              <span class="benefit__tag">[食]</span>
+              <div class="benefit__items">
+                <div class="benefit__item">每日双人早餐</div>
+                <div class="benefit__item">双人下午茶1份<span class="benefit__note">限入住首日</span></div>
+              </div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[享]</span>
+              <div class="benefit__items">
+                <div class="benefit__item">免费停车</div>
+                <div class="benefit__item">管家服务</div>
+                <div class="benefit__item">周边游玩体验1次</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

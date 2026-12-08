@@ -1,0 +1,44 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "N",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790661177807616000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-N-dense-exchange-split.html",
+  "sha256": "0f97b974847236fcfc7c934ae0212d903680152022e71258a80c4cbc909a6472",
+  "scope": "Original second single-store villa group only; exchange branch not adapted",
+  "content": "Original sample only; not sales verified",
+  "preserve": [
+    "730px card,370/360px columns,68px header",
+    "outside price summary and bottom rules",
+    "original paddings,18px benefit group gap,4px item gap and horizontal tags"
+  ],
+  "overrides": {
+    "theme": "dark header gradient,cream fill,30% dividers,green price,dark category with green brackets",
+    "fonts": "32px Chill column headers;26px categories;rule key27/body25",
+    "price": "wrap original digits to apply green accent without altering content"
+  },
+  "module_title_policy": {
+    "owner": "full-poster",
+    "asset_includes_module_title": false
+  },
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "price_summary_title": {
+      "request": "标题价格不单独添加样式，字重加1，字号加2",
+      "selector": ".pkg-dense-price-text",
+      "font-size": "38px",
+      "font-weight": 500,
+      "price_digits": "inherit title font, weight and color"
+    },
+    "outer_stroke": {
+      "request": "描边呢",
+      "selector": ".pkg-dense-card",
+      "outline": "1.5px solid #344c43",
+      "outline-offset": "-1.5px",
+      "reason": "Add visible outer stroke without changing column geometry"
+    }
+  },
+  "confirmation": "可以登入了",
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-N-wild-luxury.html"
+}

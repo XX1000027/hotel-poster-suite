@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "package-demo-plan-v2",
+  "type": "object",
+  "required": ["version", "style_variant", "source_pdf", "source_facts_v2", "route", "target_html"],
+  "properties": {
+    "version": {"const": 2},
+    "style_variant": {"enum": ["default", "oriental", "wild-luxury"]},
+    "source_pdf": {"type": "string", "minLength": 1},
+    "source_facts_v2": {"type": "object"},
+    "route": {
+      "type": "object",
+      "properties": {
+        "relation_signature": {"type": "string", "readOnly": true},
+        "ranked_candidates": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+        "candidate_assessment": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["layout", "reason"],
+            "properties": {
+              "layout": {"type": "string"},
+              "reason": {"type": "string", "minLength": 1}
+            },
+            "additionalProperties": false
+          }
+        },
+        "selected_layout": {"type": "string"},
+        "selection_override": {
+          "type": "object",
+          "required": ["selected_layout", "source", "reason", "quote"],
+          "properties": {
+            "selected_layout": {"type": "string", "minLength": 1},
+            "source": {"const": "user-current-turn"},
+            "reason": {"type": "string", "minLength": 1},
+            "quote": {"type": "string", "minLength": 1}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "selected_asset": {"type": "string", "minLength": 1, "description": "Generated from the exact layout-to-family registry mapping."},
+    "candidate_assets_read": {"type": "array", "minItems": 1, "uniqueItems": true, "readOnly": true, "items": {"type": "string"}},
+    "target_html": {"type": "string", "minLength": 1},
+    "theme_adaptable_properties": {
+      "type": "array",
+      "items": {"enum": ["color", "background", "background-color", "border-color", "box-shadow"]}
+    },
+    "property_overrides": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["selector", "property", "reason", "source", "quote"],
+        "properties": {
+          "selector": {"type": "string", "minLength": 1},
+          "property": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1},
+          "source": {"const": "user-current-turn"},
+          "quote": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}

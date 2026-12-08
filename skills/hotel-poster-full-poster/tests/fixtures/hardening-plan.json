@@ -1,0 +1,32 @@
+{
+  "preflight": {
+    "module_titles": {
+      "package": "standard",
+      "zone1": "none",
+      "rooms": "standard",
+      "notice": "standard"
+    },
+    "hero_topbar": {
+      "contrast": "pass",
+      "address": "「浙江·丽水」"
+    },
+    "hero_fade": {
+      "state": "enabled",
+      "curve": "smoothstep-v1",
+      "height_px": 280,
+      "poster_ground": "#eef1e8"
+    },
+    "zone1": {
+      "opener_title_mode": "single",
+      "opener_title": {
+        "source": "松阳桃野民宿",
+        "display_lines": ["松阳桃野民宿"],
+        "font_size_px": 44
+      }
+    }
+  },
+  "modules": [
+    {"id": "hero-topbar"},
+    {"id": "zone1-opener"}
+  ]
+}

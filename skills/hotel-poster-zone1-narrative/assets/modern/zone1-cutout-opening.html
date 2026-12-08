@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="asset-role" content="composable-opening">
+<title>Zone1 · 轮廓垫图与正文过渡</title>
+<link rel="stylesheet" href="../../../hotel-poster-full-poster/assets/modern/theme-v2.css">
+<link rel="stylesheet" href="zone1-cutout-opening.css">
+</head><body>
+<!-- Geometry variables are required project inputs; see zone1-cutout-opening.json.
+     Opener-to-highest-highlight gap defaults to 80px. Adjust the complete downstream group;
+     see zone1-cutout-gap.js and current guide section 3.
+     Empty copy/image slots must be populated from the project contract, never example hotel text. -->
+<div class="z1-cutout" data-zone1-opening="cutout-copy-first-v1">
+  <div class="z1-cutout__ground" aria-hidden="true"></div>
+  <div class="z1-cutout__stage">
+    <header class="z1-cutout__opener modern-opener">
+      <h2 class="opener__name" data-opener-content-model="canonical-text-v1" data-opener-title-mode="single" data-opening-slot="hotel-name"></h2>
+      <p class="opener__address" data-opening-slot="address"></p>
+    </header>
+    <img class="z1-cutout__photo" data-opening-slot="transparent-backdrop" alt="">
+    <svg class="z1-cutout__connections" width="790" height="100%" aria-hidden="true" data-opening-slot="measured-connectors"></svg>
+    <div class="z1-cutout__highlights" data-opening-slot="source-backed-highlights"></div>
+  </div>
+  <section class="z1-cutout__s1" data-zone1-section-id="PROJECT_S1_ID" data-copy-module="zone1">
+    <div class="z1-cutout__copy" data-copy-source="content-contract"><p data-copy-slot="body"></p></div>
+    <div class="z1-cutout__photos" data-opening-slot="selected-zone1-photo-assets"></div>
+  </section>
+</div>
+</body></html>

@@ -1,0 +1,3 @@
+// Execute the same validator probe in a controlled browser context and emit its DOM.
+const {chromium}=require('/__HOTEL_POSTER_SUITE__/agent/node_modules/playwright');
+(async()=>{let browser;try{browser=await chromium.launch({executablePath:process.argv[2],headless:true});const page=await browser.newPage({viewport:{width:900,height:1200}});await page.goto(process.argv[3],{waitUntil:'load',timeout:20000});await page.waitForSelector('#tongdui-render-report',{state:'attached',timeout:20000});process.stdout.write(await page.content());}finally{if(browser)await browser.close();}})().catch(e=>{console.error(e.message);process.exitCode=2});

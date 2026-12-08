@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="750" height="1000" viewBox="0 0 750 1000"><defs><path d="M84.8440018,8 L126.844002,8 L126.844002,44 L84.8440018,44 Z M0,0 L83,0 L83,44 L0,44 Z" id="path-tyifwsvdhj-11" />
+        <polygon id="path-tyifwsvdhj-3" points="0 0 0 565.050966 58.3567549 595.67042 60.6464641 754 797.752753 754 797.752753 0" />
+        <linearGradient x1="84.9798652%" y1="77.3742939%" x2="0%" y2="77.3742939%" id="linearGradient-tyifwsvdhj-9">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%" />
+            <stop stop-color="#FFFFFF" stop-opacity="0.45" offset="100%" />
+        </linearGradient>
+        <filter x="-12.3%" y="-4.4%" width="124.7%" height="108.9%" filterUnits="objectBoundingBox" id="filter-tyifwsvdhj-2">
+            <feGaussianBlur stdDeviation="5" in="SourceGraphic" />
+        </filter>
+        <path d="M11.0640185,0 L137.779982,0 C143.89047,0 148.844,4.95352979 148.844,11.0640185 L148.844,37.9359815 C148.844,44.0464702 143.89047,49 137.779982,49 L11.0640185,49 C4.95352979,49 0,44.0464702 0,37.9359815 L0,11.0640185 C0,4.95352979 4.95352979,0 11.0640185,0 Z" id="path-tyifwsvdhj-10" />
+        <filter x="-0.3%" y="-0.8%" width="101.4%" height="103.3%" filterUnits="objectBoundingBox" id="filter-tyifwsvdhj-8">
+            <feOffset dx="3" dy="3" in="SourceAlpha" result="shadowOffsetOuter1" />
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowOffsetOuter1" />
+        </filter>
+        <text id="text-tyifwsvdhj-7" font-family="AlimamaShuHeiTi-Bold, Alimama ShuHeiTi" font-size="84" font-weight="bold" line-spacing="90" letter-spacing="1" fill="#19090A" data-slot="title">
+            <tspan x="166.98" y="221">Poka Stay</tspan>
+            <tspan x="159" y="311">Akihabara</tspan>
+        </text>
+        <linearGradient x1="49.5215301%" y1="40.2656691%" x2="50%" y2="66.4718542%" id="linearGradient-tyifwsvdhj-5">
+            <stop stop-color="#EBE1D8" offset="0%" />
+            <stop stop-color="#EADFD5" stop-opacity="0.766334991" offset="46.4005218%" />
+            <stop stop-color="#E9DCD1" stop-opacity="0" offset="100%" />
+        </linearGradient>
+        <path d="M0,0 L750,0 L750,8524 L0,8524 Z" id="path-tyifwsvdhj-1" />
+        <linearGradient x1="50%" y1="4.97249897%" x2="50%" y2="100%" id="linearGradient-tyifwsvdhj-6">
+            <stop stop-color="#19090A" stop-opacity="0" offset="0%" />
+            <stop stop-color="#19090A" stop-opacity="0.8" offset="8.73225411%" />
+            <stop stop-color="#19090A" offset="16.8778047%" />
+            <stop stop-color="#19090A" offset="41.4671522%" />
+            <stop stop-color="#19090A" stop-opacity="0.727586832" offset="91.9010535%" />
+            <stop stop-color="#19090A" stop-opacity="0" offset="100%" />
+        </linearGradient>
+        </defs><g fill="none" fill-rule="evenodd" stroke="none"><use fill="#FFFEFB" fill-rule="evenodd" xlink:href="#path-tyifwsvdhj-1" />
+            <image id="8ec0fdd8-a327-4699-961b-9b8428b2e912" transform="translate(391.0179, 474.1176) rotate(1) translate(-391.0179, -474.1176)" x="-155.624017" y="-152.935688" width="1093.28381" height="1254.10667" xlink:href="photo-00.png" data-slot="photo-00" />
+            <image id="8ec0fdd8-a327-4699-961b-9b8428b2e912" filter="url(#filter-tyifwsvdhj-2)" transform="translate(763.5871, 597.0652) rotate(1) translate(-763.5871, -597.0652)" x="702.735483" y="427.771042" width="121.703249" height="338.588343" xlink:href="photo-01.png" data-slot="photo-01" />
+            <image id="位图" x="-220" y="15.5" width="1174" height="422" xlink:href="photo-02.png" data-slot="photo-02" />
+            <g id="编组" stroke-width="1" fill-rule="evenodd" transform="translate(-75, 124)">
+                <image id="位图备份" x="0" y="0" width="1121" height="754" xlink:href="photo-03.png" data-slot="photo-03" />
+                <g id="位图备份" transform="translate(267.6605, 0)">
+                    <mask id="mask-tyifwsvdhj-4" fill="white">
+                        <use xlink:href="#path-tyifwsvdhj-3" />
+                    </mask>
+                    <use id="蒙版" fill="#4A60B2" xlink:href="#path-tyifwsvdhj-3" />
+                    <image mask="url(#mask-tyifwsvdhj-4)" x="-323.247247" y="0" width="1121" height="754" xlink:href="photo-04.png" data-slot="photo-04" />
+                </g>
+            </g>
+            <rect id="矩形-6" fill="url(#linearGradient-tyifwsvdhj-5)" fill-rule="evenodd" x="-1" y="-1" width="751" height="459" />
+            <rect id="矩形-4" fill="url(#linearGradient-tyifwsvdhj-6)" fill-rule="evenodd" x="-1" y="556" width="751" height="1612" />
+            <text id="「日本东京」" font-family="FZJUNH_ZHUNJW--GB1-0, FZJunHeiS-M-GB" font-size="32" font-weight="normal" letter-spacing="0.888888889" fill="#736961" data-slot="location">
+                <tspan x="293.208333" y="126">「日本东京」</tspan>
+            </text>
+            <polygon id="路径" fill="#D9D6C7" fill-rule="nonzero" opacity="0.8" style="mix-blend-mode: multiply;" transform="translate(587.0214, 133.2764) rotate(7) translate(-587.0214, -133.2764)" points="621.953036 130.92457 594.227144 135.898346 613.478581 155.574658 601.173151 163.777112 587.180514 141.099444 570.985359 164.49498 560.024003 156.126737 579.564503 136.247025 552.089862 132.585921 556.800219 118.811475 582.361404 128.98976 579.686064 102.447588 596.073722 102.057888 591.848996 128.764144 618.03831 117.355229" />
+            <g id="Poka-Stay-Akihabara" fill="#19090A" fill-opacity="1">
+                <use filter="url(#filter-tyifwsvdhj-8)" xlink:href="#text-tyifwsvdhj-7" />
+                <use xlink:href="#text-tyifwsvdhj-7" />
+            </g>
+            <text id="(" opacity="0.35" style="mix-blend-mode: multiply;" font-family="FZJUNH_XIJW--GB1-0, FZJunHeiS-L-GB" font-size="188" font-weight="normal" fill="#D9D6C7">
+                <tspan x="78" y="303">(</tspan>
+            </text>
+            <text id=")" opacity="0.35" style="mix-blend-mode: multiply;" font-family="FZJUNH_XIJW--GB1-0, FZJunHeiS-L-GB" font-size="188" font-weight="normal" fill="#D9D6C7">
+                <tspan x="617" y="303">)</tspan>
+            </text>
+            <g id="编组" stroke-width="1" fill-rule="evenodd" transform="translate(112, 339)">
+                <rect id="矩形-5" stroke="url(#linearGradient-tyifwsvdhj-9)" fill="#000000" x="117.5" y="0.5" width="198" height="47" rx="12" />
+                <text id="3天2晚" font-family="PingFangSC-Regular, PingFang SC" font-size="28" font-weight="normal" line-spacing="32" letter-spacing="0.777777778" fill="#FFFFFF" data-slot="duration">
+                    <tspan x="137" y="38">3天2晚</tspan>
+                </text>
+                <g id="层叠-2备份-2" transform="translate(244, 0)" xlink:href="#path-tyifwsvdhj-10">
+                    <use fill="#FF022B" fill-rule="evenodd" xlink:href="#path-tyifwsvdhj-10" />
+                    <g id="层叠" transform="translate(12, 2)" xlink:href="#path-tyifwsvdhj-11" fill="#FFFDF0" font-weight="normal">
+                        <text id="元起" font-family="FZJUNH_ZHONGJW--GB1-0, FZJunHeiS-DB-GB" font-size="24" line-spacing="35.0360584" letter-spacing="0.923076926" data-slot="unit">
+                            <tspan x="84.8440018" y="30">元起</tspan>
+                        </text>
+                        <text id="2490" font-family="FZJUNH_CUJW--GB1-0, FZJunHeiS-B-GB" font-size="38" data-slot="price">
+                            <tspan x="0" y="35">2490</tspan>
+                        </text>
+                    </g>
+                </g>
+            </g>
+            <g id="编组" stroke-width="1" fill-rule="evenodd" transform="translate(31.5, 864)">
+                <g transform="translate(19.5, 0)" fill="#FFFDE8" font-family="FZJUNH_ZHONGJW--GB1-0, FZJunHeiS-DB-GB" font-weight="normal">
+                    <g>
+                        <text id="（" font-size="64">
+                            <tspan x="0" y="59">（</tspan>
+                        </text>
+                        <text id="霓虹-夜泊" font-size="36" line-spacing="35" data-slot="highlight-1">
+                            <tspan x="55" y="34">霓虹</tspan>
+                            <tspan x="55" y="69">夜泊</tspan>
+                        </text>
+                        <text id="*" font-size="80" line-spacing="40">
+                            <tspan x="144" y="85">*</tspan>
+                        </text>
+                        <text id="）" font-size="64">
+                            <tspan x="114" y="59">）</tspan>
+                        </text>
+                    </g>
+                    <g id="编组备份-2" transform="translate(240, 0)">
+                        <text id="（" font-size="64">
+                            <tspan x="0" y="59">（</tspan>
+                        </text>
+                        <text id="新店-开业" font-size="36" line-spacing="35" data-slot="highlight-2">
+                            <tspan x="55" y="34">新店</tspan>
+                            <tspan x="55" y="69">开业</tspan>
+                        </text>
+                        <text id="*" font-size="80" line-spacing="40">
+                            <tspan x="144" y="85">*</tspan>
+                        </text>
+                        <text id="）" font-size="64">
+                            <tspan x="114" y="59">）</tspan>
+                        </text>
+                    </g>
+                    <g id="编组备份-3" transform="translate(478, 0)">
+                        <text id="（" font-size="64">
+                            <tspan x="0" y="59">（</tspan>
+                        </text>
+                        <text id="江户-遗梦" font-size="36" line-spacing="35" data-slot="highlight-3">
+                            <tspan x="55" y="34">江户</tspan>
+                            <tspan x="55" y="69">遗梦</tspan>
+                        </text>
+                        <text id="*" font-size="80" line-spacing="40">
+                            <tspan x="144" y="85">*</tspan>
+                        </text>
+                        <text id="）" font-size="64">
+                            <tspan x="114" y="59">）</tspan>
+                        </text>
+                    </g>
+                </g>
+                </g>
+            </g></svg>

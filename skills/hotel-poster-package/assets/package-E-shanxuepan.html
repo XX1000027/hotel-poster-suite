@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>山雪畔·套餐详情 demo (Layout: 多 tier 蓝卡 + 多价列)</title>
+<style>
+  /* ============================================================
+     套餐详情 Layout 山雪畔式 — 多 tier 蓝渐变卡 + 多价列 + 共享权益
+     来源：figma 1R10JyyxblWkRoTnX95oN9 / node 227:6417
+
+     真实 token (cite get_design_context + SVG)：
+     - 章节标题: Songti SC Bold 44px (跨模块)
+     - tier 蓝渐变 header: linear-gradient(#2071A3 → #275E89) 78px 高
+     - 价格 lab (2晚/3晚/元): ChillDINGothic Medium 32px white
+     - 价格 num: DIN Alternate Bold 40px #f6cca1 cream
+     - tier 名 (山景房型): PingFang Medium 26px #1d0d07 + 左右横线装饰
+     - 房型文字: PingFang Regular 26px #2e6890 dark teal
+     - 食/享 tag: ChillDINGothic Semibold 32px #0c3f53
+     - 权益文字: PingFang Regular 26px #264e5f
+     - 权益特殊备注: PingFang Medium 26px #1d0d07
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  :root{--tier-body-bg:#f8faf7;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+  /* 章节标题 */
+  .section-title{
+    text-align:center;
+    margin-bottom:56px;
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#1d0d07;
+    letter-spacing:0.02em;
+  }
+
+  /* tier cards 容器 */
+  .tiers{
+    margin:0 40px;
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+  }
+
+  /* 每个 tier 卡片 */
+  .tier{
+    width:710px;
+    border-radius:8px;
+    overflow:hidden;
+  }
+
+  /* tier header bar — 蓝渐变 + 2 价格列 */
+  .tier__header{
+    height:78px;
+    background:linear-gradient(to left, #2071A3 0%, #275E89 100%);
+    display:flex;
+  }
+  .tier__price{
+    flex:1 1 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .tier__price-inner{
+    display:inline-flex;
+    align-items:flex-end;
+    gap:8px;
+  }
+  .tier__price + .tier__price{
+    /* 不加 divider — figma 没有 */
+  }
+  .tier__price .lab{
+    display:block;
+    font:500 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+  }
+  .tier__price .num{
+    display:block;
+    font:700 40px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#f6cca1;                      /* cream 强调 */
+    transform:translateY(1px);
+  }
+
+  /* tier body — white-tone bg + tier name + room types */
+  .tier__body{
+    background:var(--tier-body-bg);      /* Package block fill */
+    padding:24px 16px 24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+  }
+  /* tier name 带左右横线装饰（cite figma SVG: #1688BF 渐变到 transparent，靠近 name 一端实色）*/
+  .tier__name-line{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#1d0d07;
+  }
+  .tier__name-line::before,
+  .tier__name-line::after{
+    content:"";
+    width:40px;height:2px;
+  }
+  /* 左侧线：transparent → #1688BF (靠近 name 实色) */
+  .tier__name-line::before{
+    background:linear-gradient(to right,
+      rgba(22,136,191,0) 0%,
+      #1688BF 100%);
+  }
+  /* 右侧线：#1688BF → transparent (远离 name 渐淡) */
+  .tier__name-line::after{
+    background:linear-gradient(to right,
+      #1688BF 0%,
+      rgba(22,136,191,0) 100%);
+  }
+  .tier__name{
+    font:600 26px/1.4 "PingFang SC",sans-serif;
+    text-align:center;
+    color:#1d0d07;
+  }
+  .tier__rooms{
+    font:400 26px/1.5 "PingFang SC",sans-serif;
+    color:#2e6890;                       /* dark teal */
+    text-align:center;
+  }
+
+  /* 权益区 */
+  /* PACKAGE-E-CONFIRMED-044: shared footer owns the complete fade and its single 32px bottom space. */
+  .tier-benefits-module{
+    padding-bottom:32px;
+    margin:32px 40px 0;
+    width:710px;
+    background:linear-gradient(180deg,var(--tier-body-bg) 0%,var(--tier-body-bg) 72%,rgba(249,250,244,0) 100%);
+  }
+  .benefits{
+    margin:0;
+    width:710px;
+    padding:32px 24px;
+    background:transparent;
+  }
+  .tier__name-line{max-width:100%}
+  .tier__name-suffix{display:block;white-space:nowrap}
+  /* 类别 vertical 排列（tag 上 / items 下）*/
+  .benefit{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    color:#264e5f;
+    font:400 26px/1.5 "PingFang SC",sans-serif;
+  }
+  /* 类别之间隔断线 */
+  .benefit + .benefit{
+    margin-top:24px;
+    padding-top:24px;
+    border-top:1px solid rgba(46,104,144,0.2);
+  }
+  .benefit__tag{
+    font:600 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    color:#0c3f53;
+  }
+  .benefit__items{
+    width:100%;
+  }
+  /* 所有类别统一使用 vertical list；Layout E 不使用双列权益。 */
+  .benefit__items--list > div + div{
+    margin-top:8px;
+  }
+  /* ⭐ 括号内容（注释/时间段）整体不换行：超出行宽时整体换到下一行 */
+  .benefit__paren{
+    display:inline-block;
+    white-space:nowrap;
+    color:inherit;
+    font-weight:500;
+  }
+  /* 特殊备注（如"仅雪景房/亲子房套餐可享"用 medium weight + 黑色强化）*/
+  .benefit__note{
+    color:#1d0d07;
+    font-weight:500;
+  }
+
+  /* Layout E 使用规则：无背景填充；所有权益隔断线统一为内容宽度 662px。 */
+  .tier-rules{
+    width:710px;
+    margin:0;
+    padding:32px 24px 0;
+    border-top:0;
+    background:transparent;
+    color:#264e5f;
+    position:relative;
+  }
+  .tier-rules::before{content:"";position:absolute;top:0;left:24px;right:24px;height:1px;background:rgba(46,104,144,0.2)}
+  .shared-rules{display:flex;flex-direction:column;gap:12px;font:400 24px/1.5 "PingFang SC",sans-serif}
+  .shared-rule{display:flex;align-items:flex-start;gap:8px}
+  .shared-rule__key{flex:0 0 auto;font-weight:600;white-space:nowrap}
+  .shared-rule__value{flex:1;min-width:0}
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <header class="section-title">
+    <h2>套餐详情</h2>
+  </header>
+
+  <div class="tiers" data-package-role="price-room">
+
+    <!-- Tier 1: 山景房型 -->
+    <div class="tier">
+      <div class="tier__header">
+        <div class="tier__price">
+          <span class="tier__price-inner">
+            <span class="lab">2晚</span>
+            <span class="num">798</span>
+            <span class="lab">元</span>
+          </span>
+        </div>
+        <div class="tier__price">
+          <span class="tier__price-inner">
+            <span class="lab">3晚</span>
+            <span class="num">1086</span>
+            <span class="lab">元</span>
+          </span>
+        </div>
+      </div>
+      <div class="tier__body">
+        <div class="tier__name-line">
+          <span class="tier__name">山景房型</span>
+        </div>
+        <div class="tier__rooms">雪坞.田园大床房/望云.田园双床房/枕月.树影大床房</div>
+      </div>
+    </div>
+
+    <!-- Tier 2: 雪景房型 -->
+    <div class="tier">
+      <div class="tier__header">
+        <div class="tier__price">
+          <span class="tier__price-inner">
+            <span class="lab">2晚</span>
+            <span class="num">798</span>
+            <span class="lab">元</span>
+          </span>
+        </div>
+        <div class="tier__price">
+          <span class="tier__price-inner">
+            <span class="lab">3晚</span>
+            <span class="num">1086</span>
+            <span class="lab">元</span>
+          </span>
+        </div>
+      </div>
+      <div class="tier__body">
+        <div class="tier__name-line">
+          <span class="tier__name">雪景房型</span>
+        </div>
+        <div class="tier__rooms">雪野.雪山观景大床房/山语.雪山全景浴缸大床房/<br>山岚.日照金山浴缸大床房/见山.观日照金山全景浴缸套房</div>
+      </div>
+    </div>
+
+    <!-- Tier 3: 亲子房型 -->
+    <div class="tier">
+      <div class="tier__header">
+        <div class="tier__price">
+          <span class="tier__price-inner">
+            <span class="lab">2晚</span>
+            <span class="num">798</span>
+            <span class="lab">元</span>
+          </span>
+        </div>
+        <div class="tier__price">
+          <span class="tier__price-inner">
+            <span class="lab">3晚</span>
+            <span class="num">1086</span>
+            <span class="lab">元</span>
+          </span>
+        </div>
+      </div>
+      <div class="tier__body">
+        <div class="tier__name-line">
+          <span class="tier__name">亲子房型</span>
+        </div>
+        <div class="tier__rooms">听风.塌塌米浴缸家庭房/青野.田园山景双卧浴缸套房/<br>听雪.雪山塌塌米浴缸家庭房</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ASSET-SOURCE: package-E-shanxuepan.html | reused: tiers,tier,tier__header,tier__body,tier-benefits-module,benefits,benefit,tier-rules,shared-rules | adapted: asset demo text and tier count -->
+  <!-- 权益完整模块 = 权益内容 + 使用规则 -->
+  <section class="tier-benefits-module">
+  <div class="benefits" data-package-role="benefits">
+    <div class="benefit">
+      <span class="benefit__tag">食</span>
+      <div class="benefit__items benefit__items--list">
+        <div>精致双人早餐</div>
+        <div>入住欢迎水果</div>
+        <div>雪山观景双人下午茶</div>
+        <div>助眠晚安甜汤</div>
+      </div>
+    </div>
+    <div class="benefit">
+      <span class="benefit__tag">享</span>
+      <div class="benefit__items benefit__items--list">
+        <div>非遗东巴文字体验<span class="benefit__paren">（12:00-16:00，入住期间可享一次）</span></div>
+        <div>免费接机/接站/送机/送站4选1<span class="benefit__paren benefit__note">（仅雪景房/亲子房套餐可享）</span></div>
+        <div>入住贴心礼包：睡眠眼罩、睡眠耳塞、一次性洗脸巾、发圈<span class="benefit__paren">（14:00-22:00，入住首日可享）</span></div>
+        <div>白沙古镇接送<span class="benefit__paren">（10:00-20:30，每日可享）</span></div>
+        <div>每日畅饮迷你吧<span class="benefit__paren">（14:00-22:00，每日可享）</span></div>
+        <div>儿童入住专享礼包：儿童洗护套装、儿童拖鞋<span class="benefit__paren">（14:00-22:00，入住首日可享）</span></div>
+        <div>24小时管家服务 / 免费停车</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Layout E rules: transparent carrier; no fill. -->
+  <div class="tier-rules" data-package-role="rules">
+    <div class="shared-rules">
+      <div class="shared-rule"><span class="shared-rule__key">可使用日期：</span><span class="shared-rule__value">即日起-2026/12/31</span></div>
+      <div class="shared-rule"><span class="shared-rule__key">加价规则：</span><span class="shared-rule__value">周末不加价；指定节假日按线框规则在线补差</span></div>
+    </div>
+  </div>
+  </section>
+
+</div>
+
+<script src="package-e-name-break.js"></script>
+</body>
+</html>

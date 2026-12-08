@@ -1,0 +1,931 @@
+{
+  "version": 1,
+  "skill": "hotel-poster-hero",
+  "rules": [
+    {
+      "id": "HERO-ASSET-001",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "Selected hero asset DOM and protected CSS are frozen before rendering."
+    },
+    {
+      "id": "HERO-TOPBAR-COPY-002",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "When an address node is present, topbar copy uses the layout-declared province-city wrapper; adaptive modern uses ASCII parentheses, ruled-title-editorial uses unwrapped province-city text, and other layouts retain corner brackets. The full-poster harness enforces the exact layout-specific choice; logo-only is valid.",
+      "assert": {
+        "type": "text-pattern",
+        "selector": ".hero__addr",
+        "pattern": "^(?:「[^「」]+·[^「」]+」|\\([^()]+·[^()]+\\)|[^「」()]+·[^「」()]+)$",
+        "required": false
+      }
+    },
+    {
+      "id": "HERO-TOPBAR-STYLE-003",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "When an address node is present, it keeps locked size, weight, line-height, opacity, shadow and filter. Exact color is enforced by the full-poster layout-specific contract: white by default, title/rule ink for ruled-title-editorial.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".hero__addr",
+        "required": false,
+        "styles": {
+          "font-size": "28px",
+          "font-weight": "400",
+          "line-height": "28px",
+          "opacity": "1",
+          "text-shadow": "none",
+          "filter": "none"
+        }
+      }
+    },
+    {
+      "id": "HERO-CROP-004",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "description": "A user-supplied finished Hero bitmap is rendered at its exact source aspect ratio unless the user explicitly authorizes cropping.",
+      "assert": {
+        "type": "hero-finished-bitmap-fit",
+        "selector": ".hero__bg",
+        "aspect_tolerance": 0.001
+      }
+    },
+    {
+      "id": "HERO-RULED-OVERLAY-005",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "hero-ruled-overlay-pass",
+        "hero-ruled-overlay-fail",
+        "hero-ruled-overlay-geometry-fail"
+      ],
+      "description": "When a ruled-title Hero is rendered, the final HTML—not only the Golden Example—contains one visible layout address, one 1.5px theme-colored closed frame and four same-color userSpaceOnUse extensions fading from opacity 1 at the frame joint to 0 outward; the frame is recomputed from and directly touches the current visible title bbox with zero visible whitespace, and the address edges are derived from the current frame rather than historical absolute coordinates.",
+      "assert": {
+        "type": "hero-ruled-overlay",
+        "selector": ".hero",
+        "required": false,
+        "frame_selector": ".hero__frame .rule-frame",
+        "extension_selector": ".hero__frame .rule-extension",
+        "address_selector": ".hero__frame-address",
+        "stroke_width_px": 1.5,
+        "address_font_size_px": 22,
+        "title_bbox_preflight_key": "hero_ruled_overlay.title_bbox_px",
+        "frame_gap_px_at_1024": {
+          "min": 0,
+          "max": 0
+        },
+        "address_right_gap_px_at_1024": 18,
+        "address_bottom_gap_px_at_1024": 11,
+        "gap_tolerance_px_at_1024": 2
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/history/legacy-html-layouts.md",
+            "contains": [
+              "natural-retreat__subject-center__ruled-title-editorial",
+              "title_bbox_px",
+              "间距为0"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "kind": "render-validator",
+            "contains": [
+              "ruledLayoutSelected",
+              "title_bbox_px",
+              "addressRightGap"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "../hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "hero-ruled-overlay-pass",
+            "hero-ruled-overlay-fail",
+            "hero-ruled-overlay-geometry-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HERO-HTML-DEFAULT-006",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "description": "Default Hero mode is real-photo HTML, with active Layout01/02 selected by title structure. A–K are historical references and require explicit user reproduction authorization; AI prompt generation requires an explicit AI request.",
+      "regression_cases": [
+        "hero-html-active-pass",
+        "hero-html-historical-fail",
+        "hero-html-historical-authorized-pass"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "HERO-HTML-DEFAULT-006",
+              "historical-reference"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "preflight",
+            "path": "../hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "validate_html_hero_selection"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout01.py",
+          "cases": [
+            "hero-html-active-pass",
+            "hero-html-historical-fail",
+            "hero-html-historical-authorized-pass"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-registry.json",
+            "contains": [
+              "html-hero-01",
+              "historical-reference"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT01-007",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "HTML Layout01 preserves the approved 790x1041 composition, independently positioned logo and title-relative ChillDIN location, non-overlapping title punctuation, four title-color rules, glyph-aligned price and source-backed three-item or omitted highlights. Keep canonical runtime when composing. Location is opaque white PingFang SC Regular 28px/1 without shadow/filter; highlights remain inside the canvas. Photo crop and local readability require visual review after outpainting.",
+      "assert": {
+        "type": "html-hero-layout01",
+        "selector": "[data-html-hero-layout=\"html-hero-01\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-layout01-pass",
+        "hero-layout01-title-overlap-fail",
+        "hero-layout01-price-misalignment-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-01.md",
+            "contains": [
+              "790×1041",
+              "120px",
+              "opacity .6"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout01"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout01.py",
+          "cases": [
+            "hero-layout01-pass",
+            "hero-layout01-title-overlap-fail",
+            "hero-layout01-price-misalignment-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-01/hero-layout-01.html",
+            "contains": [
+              "data-html-hero-layout",
+              "hero-layout-01.js"
+            ]
+          }
+        ]
+      },
+      "regression": [
+        "scripts/tests/test_layout01_fit.cjs",
+        "../hotel-poster-full-poster/scripts/tests/test_hero_selector_closure.py"
+      ]
+    },
+    {
+      "id": "HERO-HTML-TITLE-COUNT-008",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "HTML Layout01 is eligible for exactly four Han characters, optionally separated as two Han characters, one middle dot and two Han characters. The dot is preserved but excluded from the Han count. Freeze visible_title against the source contract; other title lengths must not auto-select this layout. Resolve source full name, display title and semantic subtitle before matching visible_title. Count filters candidates; user intent, reference composition and photo fit determine selection. Layout02 accepts an approved two- or three-character display title with optional middle_text even when the full source name is longer.",
+      "assert": {
+        "type": "html-hero-title-count",
+        "selector": "[data-html-hero-layout=\"html-hero-01\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-title-four-pass",
+        "hero-title-dot-pass",
+        "hero-title-other-length-fail",
+        "hero-title-wrong-dot-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-01.md",
+            "contains": [
+              "HERO-HTML-TITLE-COUNT-008"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "preflight",
+            "path": "../hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "HERO-HTML-TITLE-COUNT-008"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-title-count"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout01.py",
+          "cases": [
+            "hero-title-four-pass",
+            "hero-title-dot-pass",
+            "hero-title-other-length-fail",
+            "hero-title-wrong-dot-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-registry.json",
+            "contains": [
+              "title_match",
+              "han_count"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-HIGHLIGHT-ORDER-009",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Arrange three parallel Chinese highlights so the closest character-count pair occupies the two sides and the remaining item occupies the center. Exclude spaces and punctuation from counts. Preserve existing endpoints on ties and pair relative order. Move English subtitles with their Chinese parent groups without rewriting source copy.",
+      "assert": {
+        "type": "html-hero-highlight-order",
+        "selector": "[data-html-hero-layout=\"html-hero-01\"] .hero__highlights",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-highlight-symmetric-pass",
+        "hero-highlight-asymmetric-fail",
+        "hero-highlight-pair-preserved-pass"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-01.md",
+            "contains": [
+              "HERO-HTML-HIGHLIGHT-ORDER-009",
+              "字数差最小"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-highlight-order"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout01.py",
+          "cases": [
+            "hero-highlight-symmetric-pass",
+            "hero-highlight-asymmetric-fail",
+            "hero-highlight-pair-preserved-pass"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-01/hero-layout-01.js",
+            "contains": [
+              "orderHighlights",
+              "appendChild(items[i])"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT02-010",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout02 preserves two-character geometry. Three-character titles retain 140px source glyphs and 24px source gaps, then scale the entire title group to 85% around 395px 410px and translate Y by -50px. Highlights top is 825px; topbar and highlights do not scale. Preserve source-backed copy. User authorizes outpainting when source photo space cannot preserve these relationships and the subject; subject clearance requires visual review.",
+      "assert": {
+        "type": "html-hero-layout02",
+        "selector": "[data-html-hero-layout=\"html-hero-02\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-layout02-two-pass",
+        "hero-layout02-three-pass",
+        "hero-layout02-horizontal-fail",
+        "hero-layout02-gap-fail",
+        "hero-layout02-scale-fail",
+        "hero-layout02-highlights-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-02.md",
+            "contains": [
+              "HERO-HTML-LAYOUT02-010"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout02"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout02.py",
+          "cases": [
+            "hero-layout02-two-pass",
+            "hero-layout02-three-pass",
+            "hero-layout02-horizontal-fail",
+            "hero-layout02-gap-fail",
+            "hero-layout02-scale-fail",
+            "hero-layout02-highlights-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-02/hero-layout-02.html",
+            "contains": [
+              "html-hero-02",
+              "hero-layout-02.js"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT03-011",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout03 supports four-character left2/right2 and five-character left2/right3 variants with visible SVG glyphs, gradients and horizontal blur; variant, title count, canvas and source title must agree.",
+      "assert": {
+        "type": "html-hero-layout03",
+        "selector": "[data-html-hero-layout=\"html-hero-03\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-layout03-four-pass",
+        "hero-layout03-five-pass",
+        "hero-layout03-missing-title-fail",
+        "hero-layout03-count-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-03.md",
+            "contains": [
+              "HERO-HTML-LAYOUT03-011"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout03"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout03.py",
+          "cases": [
+            "hero-layout03-four-pass",
+            "hero-layout03-five-pass",
+            "hero-layout03-missing-title-fail",
+            "hero-layout03-count-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-03/hero-layout-03.html",
+            "contains": [
+              "html-hero-03",
+              "hero-layout-03.js"
+            ]
+          },
+          {
+            "path": "assets/layout-03/hero-layout-03-five.html",
+            "contains": [
+              "html-hero-03",
+              "hero-layout-03.js"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT04-012",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout04 uses exactly three matched title glyphs and trails, a 790x1000 canvas, measured price gaps, 60% English opacity, and resolved highlight width.",
+      "assert": {
+        "type": "html-hero-layout04",
+        "selector": "[data-html-hero-layout=\"html-hero-04\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-layout04-reference-pass",
+        "hero-layout04-reuse-pass",
+        "hero-layout04-invalid-title-fail",
+        "hero-layout04-overflow-fail",
+        "hero-layout04-recovery-pass",
+        "hero-layout04-integration-pass"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-04.md",
+            "contains": [
+              "HERO-HTML-LAYOUT04-012"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout04"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout04.py",
+          "cases": [
+            "hero-layout04-reference-pass",
+            "hero-layout04-reuse-pass",
+            "hero-layout04-invalid-title-fail",
+            "hero-layout04-overflow-fail",
+            "hero-layout04-recovery-pass",
+            "hero-layout04-integration-pass"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-04/hero-layout-04.html",
+            "contains": [
+              "data-title-index",
+              "hero-layout-04.js"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT05-013",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout05 preserves its Han-only single-title route; the explicitly selected tongdui-two-line variant supports intact mixed-script brand and source-bound scope titles, measured title hierarchy, glyph shadows, original themed curve, resolved highlights, compact prices and variant-specific gradients. The long-name-two-line variant reconstructs one complete name from two semantic lines with identical typography and per-line width checks.",
+      "assert": {
+        "type": "html-hero-layout05",
+        "selector": "[data-html-hero-layout=\"html-hero-05\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-layout05-reference-pass",
+        "hero-layout05-reuse-pass",
+        "hero-layout05-invalid-title-fail",
+        "hero-layout05-overflow-fail",
+        "hero-layout05-recovery-pass",
+        "hero-layout05-isolation-pass",
+        "hero-layout05-tongdui-route-pass",
+        "hero-layout05-tongdui-route-mismatch-fail",
+        "hero-layout05-tongdui-render-pass",
+        "hero-layout05-tongdui-scope-fail",
+        "hero-layout05-tongdui-overlap-fail",
+        "hero-layout05-tongdui-gradient-fail",
+        "hero-long-name-route-pass",
+        "hero-long-name-missing-text-fail",
+        "hero-long-name-render-pass",
+        "hero-long-name-weight-mismatch-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-05.md",
+            "contains": [
+              "HERO-HTML-LAYOUT05-013"
+            ]
+          },
+          {
+            "path": "references/layout-05-two-line.md",
+            "contains": [
+              "HERO-HTML-LAYOUT05-013"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout05"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout05.py",
+          "cases": [
+            "hero-layout05-reference-pass",
+            "hero-layout05-reuse-pass",
+            "hero-layout05-invalid-title-fail",
+            "hero-layout05-overflow-fail",
+            "hero-layout05-recovery-pass",
+            "hero-layout05-isolation-pass"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-05/hero-layout-05.html",
+            "contains": [
+              "hero-layout-05.js",
+              "data-visible-title"
+            ]
+          },
+          {
+            "path": "assets/layout-05/hero-layout-05-tongdui.html",
+            "contains": [
+              "data-layout-variant=\"tongdui-two-line\"",
+              "data-scope-title",
+              "hero-layout-05.js"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT06-014",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout06: 790px container, 750x1000 viewBox, sourced two-line title, measured price padding and 12px black underlay, theme foreground, declared source highlight count and single-line centered groups; photo-aware fades.",
+      "assert": {
+        "type": "html-hero-layout06",
+        "selector": "[data-html-hero-layout=\"html-hero-06\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "hero-layout06-reference-pass",
+        "hero-layout06-title-fail",
+        "hero-layout06-price-fail",
+        "hero-layout06-overflow-fail",
+        "hero-layout06-isolation-pass",
+        "hero-layout06-recovery-pass"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-06.md",
+            "contains": [
+              "HERO-HTML-LAYOUT06-014"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout06"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_html_layout06.py",
+          "cases": [
+            "hero-layout06-reference-pass",
+            "hero-layout06-title-fail",
+            "hero-layout06-price-fail",
+            "hero-layout06-overflow-fail",
+            "hero-layout06-isolation-pass",
+            "hero-layout06-recovery-pass"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-06/hero-layout-06.html",
+            "contains": [
+              "data-visible-title",
+              "data-copy-module",
+              "data-slot=\"price-bar\""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-NAME-SELECTION-015",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "regression",
+        "human-visual"
+      ],
+      "description": "Confirmed complete manor names retain 庄园 unless the user explicitly authorizes a short name; generic lodging descriptors may be removed after semantic review. HTML and AI follow the same naming guidance.",
+      "regression_cases": [
+        "hero-name-manor-pass",
+        "hero-name-manor-truncation-fail",
+        "hero-name-designer-suffix-pass"
+      ],
+      "implementation": "touring-hero/scripts/validate_hero_prompt.py:validate_title_selection; semantic boundaries require source review"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT07-016",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout07 canvas, four title slots, single/exchange badge lifecycle, badge alignment, numeral font, location divider and containment.",
+      "assert": {
+        "type": "html-hero-layout07",
+        "selector": "[data-html-hero-layout=\"html-hero-07\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "layout07-title-valid",
+        "layout07-title-invalid",
+        "layout07-single-removes-tag",
+        "layout07-exchange-keeps-tag"
+      ]
+    },
+    {
+      "id": "HERO-LAYOUT-FIDELITY-017",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "description": "All registered HTML layouts and variants reject declared internal style overrides authorized only by generic theme/full-poster reasons; require explicit user property changes or an exact layout-reference citation. Scope is declared overrides, not visual equivalence.",
+      "regression_cases": [
+        "all-layouts-theme-photo-pass",
+        "all-layouts-internal-overrides-fail",
+        "explicit-property-change-pass",
+        "fabricated-reference-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-fidelity.md",
+            "contains": [
+              "HERO-LAYOUT-FIDELITY-017"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "../hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "fidelity.validate(plan)"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_layout_fidelity.py",
+          "cases": [
+            "all-layouts-theme-photo-pass",
+            "all-layouts-internal-overrides-fail",
+            "explicit-property-change-pass",
+            "fabricated-reference-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-registry.json",
+            "contains": [
+              "active",
+              "variants"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-SUBJECT-REVIEW-018",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "human-visual",
+        "regression"
+      ],
+      "description": "Before reusing any HTML Hero layout or variant, inspect the actual source and reference, record architecture and all element relationships, and bind the review to source hashes and layout parameters. After changes, inspect original-size output and renew Hero-specific evidence. Evidence validation does not perform architecture recognition or certify visual correctness. For HTML Layout02 only, reference-led title/architecture overlap is allowed when text is legible, architecture recognizable and whitespace balanced; overlap alone is not failure. Other layouts retain their avoidance requirements.",
+      "regression_cases": [
+        "all-layouts-pass",
+        "missing-review-fail",
+        "changed-image-fail",
+        "changed-layout-fail",
+        "changed-render-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/subject-review.md",
+            "contains": [
+              "HERO-SUBJECT-REVIEW-018"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "../hotel-poster-full-poster/scripts/hero_subject_review.py",
+            "contains": [
+              "HERO-SUBJECT-REVIEW-018",
+              "validate_review"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "../hotel-poster-full-poster/tests/test_hero_subject_review.py",
+          "cases": [
+            "all-layouts-pass",
+            "missing-review-fail",
+            "changed-image-fail",
+            "changed-layout-fail",
+            "changed-render-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-registry.json",
+            "contains": [
+              "composition_policy"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "HERO-HTML-LAYOUT08-019",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout08 supports one or two authored equal-level semantic title lines, each at most seven graphemes, reconstructing the complete visible title; preflight declares title_lines and bottom_fade, while runtime and render assertions measure line width and title-price flow and validate the fade state. Architecture relationships require renewed visual review. Single-line fitting starts at 128px; two-line fitting starts at and is capped at 100px, minimum 72px, with a maximum title block height of 216px on the 790px canvas. Both runtime and independent render assertions enforce these limits.",
+      "assert": {
+        "type": "html-hero-layout08",
+        "selector": "[data-html-hero-layout=\"html-hero-08\"]",
+        "required": false
+      },
+      "regression_cases": [
+        "single-pass",
+        "two-line-pass",
+        "eight-character-fail",
+        "missing-character-fail",
+        "fade-off-pass",
+        "fade-mismatch-fail",
+        "full-poster-assert-pass-fail",
+        "seven-character-pass",
+        "two-line-100px-pass",
+        "two-line-oversize-fail",
+        "two-line-height-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-08.md",
+            "contains": [
+              "HERO-HTML-LAYOUT08-019",
+              "每行最多7"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "html-hero-layout08",
+              "Layout08 max 7 characters per line"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_layout08.cjs",
+          "cases": [
+            "single-pass",
+            "two-line-pass",
+            "eight-character-fail",
+            "missing-character-fail",
+            "fade-off-pass",
+            "fade-mismatch-fail",
+            "full-poster-assert-pass-fail",
+            "seven-character-pass",
+            "two-line-100px-pass",
+            "two-line-oversize-fail",
+            "two-line-height-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/layout-08/hero-layout-08.html",
+            "contains": [
+              "hero08__title-line",
+              "data-bottom-fade=\"on\""
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "consistency_audit": {
+    "required_rule_ids": [
+      "HERO-HTML-DEFAULT-006",
+      "HERO-HTML-LAYOUT01-007",
+      "HERO-HTML-TITLE-COUNT-008",
+      "HERO-HTML-HIGHLIGHT-ORDER-009",
+      "HERO-HTML-LAYOUT02-010",
+      "HERO-HTML-LAYOUT03-011",
+      "HERO-HTML-LAYOUT04-012",
+      "HERO-HTML-LAYOUT05-013",
+      "HERO-HTML-LAYOUT06-014",
+      "HERO-LAYOUT-FIDELITY-017",
+      "HERO-SUBJECT-REVIEW-018",
+      "HERO-HTML-LAYOUT08-019"
+    ]
+  }
+}

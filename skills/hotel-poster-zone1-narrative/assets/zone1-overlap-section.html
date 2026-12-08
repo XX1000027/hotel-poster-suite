@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Zone1 Overlap Section (大图+右下竖图重叠+左下文字)</title>
+<style>
+  /* ============================================================
+     Zone1 Overlap Section Layout
+     来源: Figma 独立模版 page2 section1 (node 144:238)
+     当前权威版本: 2026-07-09 郁园 overlap demo 用户确认版
+
+     特征:
+     - 大图 (660×380) 占主体
+     - 右下竖图与大图底部重叠 (~95-112px), 竖图以 cover/zoom-cover 裁切形成嵌入感
+     - 左下文字区 (标题 + body / 或纯 body)
+     - 文段贴近主图底边, 与主图底边间距 18px
+     - 右图底部必须与文段底部同基线；文段短时，右图上移并增加覆盖主图面积
+     - 竖图不能 contain 或完整缩略图化
+
+     适用场景:
+     - 有标题的文段: sec-title + body
+     - 无标题的文段: 纯 body (padding-top 保证 18px 间距)
+
+     真实 token:
+     - 容器: 710px 宽, 高度自适应
+     - 大图: 660×380, cover, center
+     - bottom-row: margin-top:-95px (重叠量), position:relative
+     - text-block: width = 710 - 278 - 18, padding-top:113px (95px 重叠补偿 + 18px 间距)
+       · 无标题时: padding-top 同样 113px, body 直接开始
+       · 若 margin-top 改为 -112px, padding-top 同步改为 130px
+       · 有标题时: sec-title (Songti SC Medium 32px, #2a3d5c) + margin-bottom:20px + body
+     - body: PingFang SC Regular 400 24px/1.6, #5a6e82
+     - side-photo: 260-278px 宽, height 340-380px, position:absolute; right:0; bottom:0; cover; 可 zoom 108%-118% 强化裁切
+       · 右图底部必须与文段底部处于同一条基线
+       · 若文段高度不够，右图通过 bottom:0 自动上移，增加覆盖主图面积
+     - 验收: text.top - main.bottom = 18px; abs(side.bottom - text.bottom) <= 2px
+     - section 间距: margin-bottom:64px
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+    padding:60px 40px;
+  }
+
+  /* ============== OVERLAP SECTION ============== */
+  .z1__section{margin-bottom:64px}
+  .z1__section:last-child{margin-bottom:0}
+
+  .z1__overlap{position:relative;width:710px}
+  .z1__overlap .main-photo{width:660px;height:380px;overflow:hidden;background-size:cover;background-position:center}
+  .z1__overlap .bottom-row{margin-top:-95px;position:relative;z-index:1}
+  .z1__overlap .text-block{width:414px;min-width:0;padding-top:113px;display:flex;flex-direction:column}
+  .z1__overlap .text-block .sec-title{font:500 32px/1 "Songti SC","STSongti-SC-Black",serif;color:#2a3d5c;margin-bottom:16px}
+  .z1__overlap .text-block .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#5a6e82}
+  .z1__overlap .side-photo{position:absolute;right:0;bottom:0;width:278px;height:360px;overflow:hidden;background-size:cover;background-position:center}
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- 示例 1: 有标题的文段。右图 bottom:0 贴文段底线，短文段时右图会向上覆盖更多主图。 -->
+  <div class="z1__section">
+    <div class="z1__overlap">
+      <div class="main-photo" style="background-image:url('img/main.jpg');background:#ccc"></div>
+      <div class="bottom-row">
+        <div class="text-block">
+          <div class="sec-title">2026年新开业</div>
+          <div class="body">坐落仙居古村旁，近邻高迁古宅与神仙居群山<br>以青山为屏，田园为伴，隐居山野秘境<br>闲赏云雾山景，慢享村落悠然日常</div>
+        </div>
+        <div class="side-photo" style="background-image:url('img/side.jpg');background:#aaa"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 示例 2: 无标题的文段。padding-top 同样保证 18px 间距，右图底线仍与正文底线对齐。 -->
+  <div class="z1__section">
+    <div class="z1__overlap">
+      <div class="main-photo" style="background-image:url('img/main2.jpg');background:#ccc"></div>
+      <div class="bottom-row">
+        <div class="text-block">
+          <div class="body">整体建筑采用烟雨新中式风格，白墙黛瓦搭配原木肌理<br>四合院布局与庭院曲径营造出江南水墨意境<br>拍照打卡极具韵味</div>
+        </div>
+        <div class="side-photo" style="background-image:url('img/side2.jpg');background:#aaa"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>野奢 Zone1 · 单店样式确认稿</title><style>
+@font-face{font-family:WildFliggy;src:url('assets/FliggyFont-Bold.ttf');font-display:block}
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0}body{background:#dce5d8;color:#344c43;font-family:'PingFang SC',sans-serif}.poster{width:790px;margin:auto;padding:64px 0 100px;background:linear-gradient(90deg,#eaf1e6 17.66%,#e5efdf 23.8%,#eaf1e6)}.gongqu{position:relative;isolation:isolate}.opener{position:relative;z-index:2;text-align:center}.opener__name{margin:0;font:44px/61px WildFliggy,sans-serif;color:#344c43}.opener__address{margin:16px 0 0;font:600 22px/31px 'PingFang SC',sans-serif;color:#576f66}.wild-word{position:absolute;z-index:0;top:69.766px;left:57.379px;width:675.244px;height:92.234px;object-fit:contain;pointer-events:none}.wild-card{position:relative;z-index:1;width:758px;margin:48px auto 0;padding:24px 24px 40px;background:#fffbf2}.wild-card__photo{display:block;width:670px;height:446.492px;object-fit:cover}.sec-center{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;margin:26px auto 0;width:602px}.sec-center .body{position:relative;isolation:isolate;margin:0;width:600px;font:400 26px/41.858px 'PingFang HK','PingFang SC',sans-serif;color:#344c43;text-align:center}.sec-center .body::before{content:"";position:absolute;z-index:-1;box-sizing:border-box;left:-6px;top:-3px;width:31.5px;height:31.5px;border:7px solid #8fcb45;border-radius:50%;opacity:.65;pointer-events:none}.wild-secondary{width:710px;margin:64px auto 0}
+/* Shared 1P+2L atom; FP-PUBLIC-PORTRAIT-STACK-034. Geometry is theme-neutral. */
+.pa-portrait-stack,.pa-top-portrait-stack{box-sizing:border-box;width:710px;margin:0;padding:0}
+.pa-portrait-stack{display:grid;grid-template-columns:325px 377px;gap:8px;height:536px}
+.pa-portrait-stack__right{display:grid;grid-template-rows:264px 264px;gap:8px;min-width:0}
+.pa-top-portrait-stack{display:flex;flex-direction:column;gap:8px}
+.pa-portrait-stack__photo,.pa-top-portrait-stack__top{position:relative;margin:0;padding:0;overflow:hidden;min-width:0}
+.pa-portrait-stack__portrait{height:536px}
+.pa-portrait-stack__landscape{height:264px}
+.pa-top-portrait-stack__top{width:710px;height:400px}
+.pa-portrait-stack__photo img,.pa-top-portrait-stack__top img{display:block;width:100%;height:100%;object-fit:cover}
+.pa-portrait-stack__label{position:absolute;box-sizing:border-box;left:0;bottom:0;width:100%;padding:20px 10px;color:#fff;text-align:center;font:500 22px/1.4 "ChillDINGothic","PingFang SC",sans-serif;letter-spacing:4px;white-space:normal;background:linear-gradient(transparent,rgba(0,0,0,.35))}
+.pa-portrait-stack__label-line{display:block;white-space:nowrap}
+
+.single-photo{width:710px;height:380px;overflow:hidden}.single-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-landscape-stack{display:flex;flex-direction:column;gap:12px;width:710px}
+.layout-landscape-stack .ph{width:710px;height:360px;overflow:hidden}
+.layout-landscape-stack .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.grp{display:grid;grid-template-columns:325px 369px;column-gap:16px;margin-top:12px}
+.grp .left{overflow:hidden;position:relative}.grp .left img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.grp .right{height:430px;display:flex;flex-direction:column}.grp .right .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;padding-top:6px;flex:0 0 auto}
+.grp .right .photo{margin-top:18px;width:369px;flex:1;min-height:0;overflow:hidden}.grp .right .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.wild-secondary .grp{margin-top:0}.grp .right .body{color:#344c43}
+</style><link rel="stylesheet" href="../zone1-theme.css"></head><body><main class="poster" data-style-variant="wild-luxury"><section class="public-section" data-zone1-style="wild-luxury" data-copy-module="zone1"><div class="gongqu">
+<!-- Figma authoring reference 3:65. Opener remains independent of shared module-title component. -->
+<img class="wild-word" src="../leisure-retreat.svg" alt="" aria-hidden="true">
+<header class="opener"><h1 class="opener__name" data-opener-content-model="canonical-text-v1">酒店名称</h1><p class="opener__address">地址：四川荥经青龙镇柏香村5组云峰禅院斜对面</p></header>
+<section class="wild-card" data-zone1-section-id="s1"><div class="layout-landscape-stack" data-zone1-layout="double-stack"><div class="ph"><img src="assets/main-photo.png" data-photo-orientation="landscape" alt="酒店空间"></div><div class="ph"><img src="assets/right-top.png" data-photo-orientation="landscape" alt="酒店空间"></div></div><div class="sec-center"><p class="body" data-copy-slot="body">始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。</p></div></section>
+<section class="wild-secondary" data-zone1-section-id="s2"><div class="grp" data-zone1-layout="style5-1p1l-embedded-copy"><div class="left"><img src="assets/left-photo.png" data-photo-orientation="portrait" alt="酒店空间"></div><div class="right"><div class="body" data-copy-slot="body">始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。</div><div class="photo"><img src="assets/right-bottom.png" data-photo-orientation="landscape" alt="酒店空间"></div></div></div></section>
+</div></section></main></body></html>

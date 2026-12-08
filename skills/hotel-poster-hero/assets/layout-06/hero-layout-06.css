@@ -1,0 +1,10 @@
+@font-face{font-family:"AlimamaShuHeiTi-Bold";src:url("AlimamaShuHeiTi-Bold.ttf")}
+@font-face{font-family:"FZJUNH_ZHUNJW--GB1-0";src:url("FZJunHJW_Zhun.TTF")}
+@font-face{font-family:"FZJUNH_XIJW--GB1-0";src:url("FZJunHJW_Xi.TTF")}
+@font-face{font-family:"FZJUNH_ZHONGJW--GB1-0";src:url("FZJunHJW_Zhong.TTF")}
+@font-face{font-family:"FZJUNH_CUJW--GB1-0";src:url("FZJunHJW_Cu.TTF")}
+[data-html-hero-layout="html-hero-06"]{width:100%;max-width:790px;aspect-ratio:3/4;overflow:hidden;position:relative}
+[data-html-hero-layout="html-hero-06"]>.hero06__canvas{display:block;width:100%;height:100%}
+
+[data-html-hero-layout="html-hero-06"] .hero__top{position:absolute;top:36px;left:40px;right:40px;z-index:5;display:flex;align-items:center;justify-content:flex-start}
+[data-html-hero-layout="html-hero-06"] .hero__logo{display:block;height:36px;width:auto;filter:brightness(0);box-shadow:none}

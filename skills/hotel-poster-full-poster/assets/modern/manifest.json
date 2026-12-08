@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "style": "modern",
+  "name": "现代",
+  "scope": "single-store reference registration",
+  "source": {
+    "fileKey": "i62NbHF2d8yW8LfHbr9kth",
+    "nodeId": "1:139",
+    "frame": "Frame 108",
+    "preview": "source/figma-frame108.png"
+  },
+  "theme_component": "theme-v2.css",
+  "background": {
+    "source": "#EEEFED",
+    "default": "#E8E9E6",
+    "reason": "user-confirmed theme color before registration"
+  },
+  "modules": {
+    "package": {
+      "skill": "hotel-poster-package",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/modern/package-C-modern.html",
+      "status": "v2-style-updated",
+      "legacy_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/modern/package-F-modern.html",
+      "layout_selection": "content-first; single group: compact family such as J; multiple independent groups with shared benefits: consider C; no global C priority",
+      "asset_role": "reference family, not default layout"
+    },
+    "zone1": {
+      "skill": "hotel-poster-zone1-narrative",
+      "opening_variants": {
+        "cutout-copy-first-v1": {
+          "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/modern/zone1-cutout-opening.html",
+          "manifest": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/modern/zone1-cutout-opening.json",
+          "visual_reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/examples/yolo-cutout/index.html",
+          "production_guide": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/cutout-current-guide.md",
+          "selection": "Inspect the actual Zone1 photograph first. Prefer this opening when a reliable skyline can be separated without damaging the subject; do not wait for a crop request. Keep ordinary backdrop when important sky or unreliable boundaries make cutout unsuitable.",
+          "reuse": "Read and render the visual reference, then use the exact component HTML/CSS and manifest. Supply new hotel content and photo-specific parameters; never copy YOLO photos, facts, colors or coordinates as defaults. Select the following photo layout independently.",
+          "role": "composable-opening-not-photo-layout",
+          "status": "registered-template-requires-project-visual-review"
+        }
+      },
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/modern/zone1-modern-top1-bottom2-v2.html",
+      "status": "v2-style-updated",
+      "legacy_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/modern/zone1-modern-top1-bottom2.html"
+    },
+    "zone2": {
+      "skill": "hotel-poster-zone2-facilities",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/assets/modern/zone2-modern-3c-v2.html",
+      "status": "v2-style-updated",
+      "legacy_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/assets/modern/zone2-modern-3c.html"
+    },
+    "rooms": {
+      "skill": "hotel-poster-rooms",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/assets/modern/rooms-modern-v2.html",
+      "status": "v2-style-updated",
+      "legacy_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/assets/modern/rooms-modern.html",
+      "photo_selection_reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/photo-selection.md"
+    },
+    "notice": {
+      "skill": "hotel-poster-notice",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/assets/modern/notice-modern-v2.html",
+      "status": "v2-style-updated",
+      "legacy_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/assets/modern/notice-modern.html"
+    }
+  },
+  "hero": {
+    "status": "not-provided",
+    "note": "Zone1 hotel opener is not a Hero."
+  },
+  "fonts": {
+    "source_body": "Alibaba PuHuiTi 3.0 55 Regular",
+    "installed_substitute": "v2 embeds PuHuiTi3.0 Regular and Semibold; v1 retains historical substitute",
+    "status": "substitution-disclosed",
+    "current": "PuHuiTi 3.0 Regular/Semibold; Fliggy Sans 102 Bold prices"
+  },
+  "backdrop_contract": "backdrop-contract.json",
+  "sample_content": "Figma placeholder copy preserved for visual reference only; not verified hotel sales information.",
+  "status": "registered-render-verified",
+  "reference": "../../references/modern-style.md",
+  "validation": "registration-report.json",
+  "image_naming_convention": {
+    "source": "user-confirmed",
+    "backdrop_filename_stem": "垫",
+    "module_resolution": "containing module folder (zone1, zone2, 房型)",
+    "role": "backdrop",
+    "include_in_foreground_layout_count": false,
+    "automatic_parser_support": "not-implemented",
+    "reference": "../../references/modern-style.md"
+  },
+  "current_version": "v2",
+  "source_v2": {
+    "fileKey": "i62NbHF2d8yW8LfHbr9kth",
+    "nodeId": "46:1345",
+    "name": "现代"
+  },
+  "footer_component": "section-footer-v2.html",
+  "versioning_note": "v2 theme is current; base theme retains historical body defaults overridden by v2; original reports do not verify later revisions",
+  "module_gap_px": 80,
+  "module_spacing_component": "module-spacing-80.css",
+  "package_selection_guidance": {
+    "conditional": true,
+    "reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/modern-package-style.md",
+    "capacity_counterexample": "宽隅：3档价格+4个长房型名对比1档价格+1房型，优先A",
+    "conditional_candidate": "C",
+    "default": "content-first"
+  },
+  "current_visual_preferences": {
+    "price_color": "#E99A50",
+    "F_tier_gap_px": 24,
+    "package_title_width_px": 710,
+    "body_font": "ModernPuHui3",
+    "body_size_px": 24,
+    "body_line_height_px": 34,
+    "opener_font": "ModernChill",
+    "opener_weight": 600,
+    "opener_size_px": 64,
+    "opener_line_height_px": 75
+  },
+  "latest_sync_validation": {
+    "date": "2026-11-02",
+    "report": "/__HOTEL_POSTER_SUITE__/home/Downloads/modern-validation-20261102/browser-assets.json",
+    "scope": "F-v2 and C canonical standalone: price font loading/color/size, F gap, width, overflow and three content roles",
+    "status": "passed",
+    "not_covered": [
+      "all full-poster combinations",
+      "Zone1 cutout standalone asset registration",
+      "all title and cross-module spacing checks"
+    ]
+  },
+  "zone1_cutout": {
+    "reference": "../../../hotel-poster-zone1-narrative/references/modern-cutout-backdrop.md",
+    "status": "registered composable opening cutout-copy-first-v1; route through modules.zone1.opening_variants; project visual review required"
+  },
+  "production_guidance": {
+    "entrypoint": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/modern-style.md",
+    "hero_naming": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/title-and-contrast.md",
+    "zone1_opening": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/cutout-current-guide.md",
+    "zone1_visual_reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/examples/yolo-cutout/index.html",
+    "opener_wrap_owner": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/SKILL.md",
+    "rooms_photo_selection": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/photo-selection.md",
+    "scope": "Current user-approved editorial and visual guidance; read before selecting and composing modern modules. Human visual review remains required."
+  }
+}

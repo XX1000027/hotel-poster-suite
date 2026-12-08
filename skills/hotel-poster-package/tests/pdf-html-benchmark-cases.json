@@ -1,0 +1,15 @@
+{"version":1,"cases":[
+  {"id":"丽江古城宽隅酒店","pdf":"丽江古城宽隅酒店.pdf","html":"丽江古城宽隅酒店/index.html","relation":"multi_prices_same_room_group","layout":"A"},
+  {"id":"听涧阳羡","pdf":"听涧·阳羡|廿三湾精品民宿.pdf","html":"听涧·阳羡/index.html","relation":"multi_prices_same_room_group_side_benefits","layout":"M"},
+  {"id":"旧街墨野","pdf":"旧街墨野·徽墨非遗亲子田园民宿.pdf","html":"旧街墨野/index.html","relation":"multi_prices_same_room_group_side_benefits","layout":"M"},
+  {"id":"曲水善湾","pdf":"曲水善湾.pdf","html":"曲水善湾/index.html","relation":"multi_prices_same_room_group_side_benefits","layout":"M"},
+  {"id":"泉州无计","pdf":"泉州无计民宿(西街西湖店).pdf","html":"泉州无计民宿/index.html","relation":"one_price_per_room_group_shared_benefits","layout":"B"},
+  {"id":"松阳桃野","pdf":"松阳桃野民宿.pdf","html":"松阳桃野民宿/index.html","relation":"one_price_per_room_group_shared_benefits","layout":"B"},
+  {"id":"山与無外","pdf":"山与無外民宿.pdf","html":"山与無外民宿/index.html","relation":"one_price_room_list","layout":"L"},
+  {"id":"雲邸温泉","pdf":"雲邸温泉度假酒店.pdf","html":"贵阳云邸/index.html","relation":"title_with_prices","layout":"J"},
+  {"id":"祥瑞溪隐","pdf":"嵊州祥瑞溪隐2店通兑.pdf","html":"祥瑞溪隐通兑/index.html","relation":"store_region_exchange","layout":"E"},
+  {"id":"听花堂三店","pdf":"云南丽江听花堂3店通兑.pdf","html":"云南丽江听花堂3店通兑/index.html","relation":"store_region_exchange","layout":"N"},
+  {"id":"花筑奢映月庭","pdf":"花筑奢·映月庭(大同古城店).pdf","html":"花筑奢-映月庭/index.html","relation":"one_price_per_room_group_shared_benefits","layout":"B"},
+  {"id":"花间境御园","pdf":"西双版纳景洪花间境·御园-删除介绍2及花园.pdf","html":"花间境御园/index.html","relation":"title_with_prices","layout":"J"},
+  {"id":"仙居村边舍","pdf":"仙居村边·舍民宿.pdf","html":"仙居村边舍/index.html","relation":"multi_prices_same_room_group","layout":"A"}
+]}

@@ -1,0 +1,28 @@
+@font-face{font-family:WildChill;src:url('authoring-reference/fonts/ChillDINGothicVF.ttf');font-weight:100 900}
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+html,body{background:#dce5d8}.poster{box-shadow:none;padding:64px 0 80px}
+.poster[data-style-variant="wild-luxury"] .card{border:1.5px solid #344c43;border-radius:12px;background:#fffbf2}
+.card__head{height:79px;background:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65))}
+.card__head>div{display:flex;align-items:center;justify-content:center;background:transparent;padding:0 20px;font:500 32px/1 WildChill,sans-serif}
+.card__head>div+div{border:0}
+.card__row{border-top:0}.card__col{background:#fffbf2}.card__col+.card__col{border-left:1px solid rgba(52,76,67,.3)}
+.price-row,.room-text,.benefit{color:#344c43}.price-row .num{color:#8fcb45}
+.combined-block{background:#fffbf2;border:1.5px solid #344c43;border-radius:12px;padding:32px 40px;margin:24px 40px 0}
+.benefit__tag{color:#8fcb45}.benefit__word{color:#032c13;font-family:WildJun,sans-serif}
+.package-section>.rules{width:710px;margin:24px 40px 0;padding:0 12px;border:0;background:transparent;color:#032c13;font:400 25px/35px 'PingFang SC',sans-serif;gap:14.25px}
+.rule{align-items:flex-start}.rule__key{font:27px/35px WildJun,sans-serif}.rule__value,.rule__value *{font-weight:400}
+
+/* Preserve Layout A spacing; use the wild-luxury category typography. */
+.benefit__tag{font:400 26px/36px WildJun,sans-serif;color:#8fcb45}
+.benefit__word{color:#032c13}
+
+/* Literal corner brackets use the text font; category keeps WildJun. */
+.benefit__tag{font-family:"PingFang SC",sans-serif}
+.benefit__word{font-family:WildJun,sans-serif}
+
+@font-face{font-family:WildSemi;src:url("authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf")}
+.benefit__tag{font:400 26px/36px WildSemi,sans-serif}
+.benefit__word{font-family:WildJun,sans-serif}
+
+/* Only shorten the benefits container left inset. */
+.package-section>.combined-block{padding-left:24px}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Zone1 5图叙事：1横+两组横竖</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.zone1-five{width:710px}
+.layout-1plus-pairs{display:flex;flex-direction:column;gap:12px;width:710px}
+.feature{width:710px;height:360px;overflow:hidden}
+.pair{display:grid;grid-template-columns:430px 268px;gap:12px;height:290px}
+.pair--reverse{grid-template-columns:268px 430px}
+.ph{min-width:0;overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.body{width:540px;margin:18px auto 0;text-align:center;font:400 24px/1.6 "PingFang SC",sans-serif}
+</style>
+</head>
+<body>
+<section class="zone1-five">
+  <div class="layout-1plus-pairs">
+    <div class="feature"><img src="img/landscape-main.jpg" alt=""></div>
+    <div class="pair"><div class="ph"><img src="img/landscape-a.jpg" alt=""></div><div class="ph"><img src="img/portrait-a.jpg" alt=""></div></div>
+    <div class="pair pair--reverse"><div class="ph"><img src="img/portrait-b.jpg" alt=""></div><div class="ph"><img src="img/landscape-b.jpg" alt=""></div></div>
+  </div>
+  <p class="body">叙事文段距图片18px，居中展示。</p>
+</section>
+</body>
+</html>

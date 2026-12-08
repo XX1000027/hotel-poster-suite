@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-single-landscape.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/三亚神秘岛-zone1-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-double-landscape-stack.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/catalog/zone1-body-styles-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-four-landscape-1l2s1l.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/catalog/zone1-body-styles-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-top1-bottom2.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/明训别院-zone1-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-top2-bottom1.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/明训别院-zone1-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-split3.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/catalog/zone1-body-styles-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-style5-embedded-copy.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/catalog/zone1-body-styles-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-style5-embedded-copy-mirror.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/catalog/zone1-body-styles-demo.html",
+      "status": "passed"
+    },
+    {
+      "target": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-overlap-two-plus-three.html",
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-2plus3-approved-source.html",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}

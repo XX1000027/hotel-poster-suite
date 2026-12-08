@@ -1,0 +1,669 @@
+{
+  "id": "1:208",
+  "name": "Frame 108",
+  "type": "FRAME",
+  "x": 0,
+  "y": 2779,
+  "width": 790,
+  "height": 1340,
+  "opacity": 1,
+  "fills": [
+    {
+      "type": "SOLID",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "color": {
+        "r": 0.2666666805744171,
+        "g": 0.2666666805744171,
+        "b": 0.250980406999588
+      },
+      "boundVariables": {}
+    }
+  ],
+  "strokes": [],
+  "strokeWeight": 1,
+  "cornerRadius": 0,
+  "effects": [],
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 180,
+  "paddingTop": 160,
+  "paddingBottom": 100,
+  "paddingLeft": 59,
+  "paddingRight": 59,
+  "children": [
+    {
+      "id": "1:209",
+      "name": "公区大厅 1",
+      "type": "RECTANGLE",
+      "x": -224,
+      "y": 0,
+      "width": 1238,
+      "height": 697,
+      "opacity": 0.800000011920929,
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "scaleMode": "FILL",
+          "scalingFactor": 0.5,
+          "rotation": 0,
+          "filters": {
+            "exposure": 0,
+            "contrast": 0,
+            "saturation": 0,
+            "temperature": 0,
+            "tint": 0,
+            "highlights": 0,
+            "shadows": 0
+          },
+          "imageTransform": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "imageHash": "b0b5e50501a751abc911bb4c09582256c9f480f2"
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:210",
+      "name": "Rectangle 58",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 315,
+      "width": 790,
+      "height": 1234,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.9333333373069763,
+                "g": 0.9372549057006836,
+                "b": 0.929411768913269,
+                "a": 0
+              },
+              "position": 0.1583811491727829,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.9333333373069763,
+                "g": 0.9372549057006836,
+                "b": 0.929411768913269,
+                "a": 1
+              },
+              "position": 0.31132403016090393,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              -3.0910185522259326e-9,
+              0.9113875031471252,
+              0.08861251920461655
+            ],
+            [
+              -0.9113875031471252,
+              -2.7235360633426353e-8,
+              0.9556937217712402
+            ]
+          ]
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:211",
+      "name": "Rectangle 60",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": -19,
+      "width": 790,
+      "height": 559,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.6470588445663452,
+                "g": 0.6470588445663452,
+                "b": 0.6470588445663452,
+                "a": 0.36000001430511475
+              },
+              "position": 0.11368780583143234,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.4000000059604645
+              },
+              "position": 0.2805611193180084,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.800000011920929
+              },
+              "position": 0.4858109652996063,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.6000000238418579
+              },
+              "position": 0.7787590026855469,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6482930183410645,
+                "g": 0.6482930183410645,
+                "b": 0.6482930183410645,
+                "a": 0.36163419485092163
+              },
+              "position": 0.9509649276733398,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              -1.0349047130375766e-7,
+              0.9113875031471252,
+              0.08861256390810013
+            ],
+            [
+              -0.91138756275177,
+              4.2196894867174706e-8,
+              0.9556937217712402
+            ]
+          ]
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:212",
+      "name": "Frame 111",
+      "type": "FRAME",
+      "x": 315.5,
+      "y": 160,
+      "width": 159,
+      "height": 143,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 6,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:213",
+          "name": "民宿介绍",
+          "type": "TEXT",
+          "x": 42,
+          "y": 0,
+          "width": 75,
+          "height": 110,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "民宿介绍",
+          "segments": [
+            {
+              "characters": "民宿介绍",
+              "start": 0,
+              "end": 4,
+              "fontSize": 44,
+              "fontName": {
+                "family": "ChillDINGothic",
+                "style": "SemiBold",
+                "variationSettings": {
+                  "wdth": 850,
+                  "wght": 600
+                }
+              },
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 55
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:214",
+          "name": "Frame 133",
+          "type": "FRAME",
+          "x": 0,
+          "y": 116,
+          "width": 159,
+          "height": 27,
+          "opacity": 1,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:215",
+              "name": "INTRODUCTION",
+              "type": "TEXT",
+              "x": 0,
+              "y": 0,
+              "width": 159,
+              "height": 27,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.9529411792755127,
+                    "g": 0.9411764740943909,
+                    "b": 0.9215686321258545
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "effects": [],
+              "text": "INTRODUCTION",
+              "segments": [
+                {
+                  "characters": "INTRODUCTION",
+                  "start": 0,
+                  "end": 12,
+                  "fontSize": 22,
+                  "fontName": {
+                    "family": "Helvetica Neue",
+                    "style": "Light"
+                  },
+                  "lineHeight": {
+                    "unit": "AUTO"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9529411792755127,
+                        "g": 0.9411764740943909,
+                        "b": 0.9215686321258545
+                      },
+                      "boundVariables": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1:216",
+      "name": "Frame 110",
+      "type": "FRAME",
+      "x": 40,
+      "y": 483,
+      "width": 710,
+      "height": 785.0335693359375,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 36,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:217",
+          "name": "Frame 74",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 710,
+          "height": 632.0335693359375,
+          "opacity": 1,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:218",
+              "name": "露天电影 1",
+              "type": "RECTANGLE",
+              "x": 0,
+              "y": 0,
+              "width": 710,
+              "height": 400,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "IMAGE",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "scaleMode": "CROP",
+                  "scalingFactor": 0.5,
+                  "filters": {
+                    "exposure": 0,
+                    "contrast": 0,
+                    "saturation": 0,
+                    "temperature": 0,
+                    "tint": 0,
+                    "highlights": 0,
+                    "shadows": 0
+                  },
+                  "imageTransform": [
+                    [
+                      0.9998124837875366,
+                      0,
+                      0.00009374175715493038
+                    ],
+                    [
+                      0,
+                      0.8459914922714233,
+                      0.1540084332227707
+                    ]
+                  ],
+                  "imageHash": "44ffa9c1f0843946a7d8869d4bf4a95709a1b8a2"
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 16,
+              "effects": []
+            },
+            {
+              "id": "1:219",
+              "name": "Frame 70",
+              "type": "FRAME",
+              "x": 0,
+              "y": 412,
+              "width": 710,
+              "height": 220.03359985351562,
+              "opacity": 1,
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "children": [
+                {
+                  "id": "1:220",
+                  "name": "观景台 1",
+                  "type": "RECTANGLE",
+                  "x": 0,
+                  "y": 0,
+                  "width": 349,
+                  "height": 220.03359985351562,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "IMAGE",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "scaleMode": "FILL",
+                      "scalingFactor": 0.5,
+                      "rotation": 0,
+                      "filters": {
+                        "exposure": 0,
+                        "contrast": 0,
+                        "saturation": 0,
+                        "temperature": 0,
+                        "tint": 0,
+                        "highlights": 0,
+                        "shadows": 0
+                      },
+                      "imageTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "imageHash": "9293e5a52316188ea9e3cfb807023c42c72ca688"
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 16,
+                  "effects": []
+                },
+                {
+                  "id": "1:221",
+                  "name": "DSC07061-1 1",
+                  "type": "RECTANGLE",
+                  "x": 361,
+                  "y": 0,
+                  "width": 349,
+                  "height": 220.03359985351562,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "IMAGE",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "scaleMode": "FILL",
+                      "scalingFactor": 0.5,
+                      "rotation": 0,
+                      "filters": {
+                        "exposure": 0,
+                        "contrast": 0,
+                        "saturation": 0,
+                        "temperature": 0,
+                        "tint": 0,
+                        "highlights": 0,
+                        "shadows": 0
+                      },
+                      "imageTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "imageHash": "c992956cf1020aab297f05fab32082d4c1ac871b"
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 16,
+                  "effects": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:222",
+          "name": "慢下来，与山野共呼吸，-与水澜同生息的生",
+          "type": "GROUP",
+          "x": 85,
+          "y": 668.0335693359375,
+          "width": 540,
+          "height": 117,
+          "opacity": 1,
+          "effects": [],
+          "children": [
+            {
+              "id": "1:223",
+              "name": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。",
+              "type": "TEXT",
+              "x": 85,
+              "y": 668.0335693359375,
+              "width": 540,
+              "height": 117,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "effects": [],
+              "text": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。",
+              "segments": [
+                {
+                  "characters": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。",
+                  "start": 0,
+                  "end": 51,
+                  "fontSize": 28,
+                  "fontName": {
+                    "family": "Alibaba PuHuiTi 3.0",
+                    "style": "55 Regular"
+                  },
+                  "lineHeight": {
+                    "unit": "AUTO"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

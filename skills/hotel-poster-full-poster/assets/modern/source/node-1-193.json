@@ -1,0 +1,651 @@
+{
+  "id": "1:193",
+  "name": "Frame 107",
+  "type": "FRAME",
+  "x": 0,
+  "y": 1371,
+  "width": 790,
+  "height": 1408,
+  "opacity": 1,
+  "fills": [],
+  "strokes": [],
+  "strokeWeight": 1,
+  "cornerRadius": 0,
+  "effects": [],
+  "layoutMode": "NONE",
+  "itemSpacing": 240,
+  "paddingTop": 160,
+  "paddingBottom": 80,
+  "paddingLeft": 59,
+  "paddingRight": 59,
+  "children": [
+    {
+      "id": "1:194",
+      "name": "酒店外观-1 1",
+      "type": "RECTANGLE",
+      "x": -177,
+      "y": 0,
+      "width": 1145,
+      "height": 644,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "scaleMode": "CROP",
+          "scalingFactor": 0.5,
+          "filters": {
+            "exposure": 0,
+            "contrast": 0,
+            "saturation": 0,
+            "temperature": 0,
+            "tint": 0,
+            "highlights": 0,
+            "shadows": 0
+          },
+          "imageTransform": [
+            [
+              0.9999996423721313,
+              0,
+              2.7755575615628914e-16
+            ],
+            [
+              0,
+              0.7910556793212891,
+              0.10054632276296616
+            ]
+          ],
+          "imageHash": "4de18206cfb7388f3c3654634ad2ddf3d91730d4"
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:195",
+      "name": "Rectangle 58",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 296,
+      "width": 790,
+      "height": 1112,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.9333333373069763,
+                "g": 0.9372549057006836,
+                "b": 0.929411768913269,
+                "a": 0
+              },
+              "position": 0.1583811491727829,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.9333333373069763,
+                "g": 0.9372549057006836,
+                "b": 0.929411768913269,
+                "a": 1
+              },
+              "position": 0.31132403016090393,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              -3.0910185522259326e-9,
+              0.9113875031471252,
+              0.08861251920461655
+            ],
+            [
+              -0.9113875031471252,
+              -2.7235360633426353e-8,
+              0.9556937217712402
+            ]
+          ]
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:196",
+      "name": "Rectangle 60",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": -19,
+      "width": 790,
+      "height": 569,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 0.5,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.6470588445663452,
+                "g": 0.6470588445663452,
+                "b": 0.6470588445663452,
+                "a": 0.46000000834465027
+              },
+              "position": 0.11368780583143234,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.5
+              },
+              "position": 0.26722124218940735,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.800000011920929
+              },
+              "position": 0.4588390588760376,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.699999988079071
+              },
+              "position": 0.7787590026855469,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6482930183410645,
+                "g": 0.6482930183410645,
+                "b": 0.6482930183410645,
+                "a": 0.46000000834465027
+              },
+              "position": 0.9509649276733398,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              -1.0349047130375766e-7,
+              0.9113875031471252,
+              0.08861256390810013
+            ],
+            [
+              -0.91138756275177,
+              4.2196894867174706e-8,
+              0.9556937217712402
+            ]
+          ]
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:197",
+      "name": "Frame 110",
+      "type": "FRAME",
+      "x": 40,
+      "y": 463,
+      "width": 710,
+      "height": 845.2637939453125,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 36,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:198",
+          "name": "Frame 75",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 710,
+          "height": 692.2637939453125,
+          "opacity": 1,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 12,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:199",
+              "name": "DSC00262-HDR-1 1",
+              "type": "RECTANGLE",
+              "x": 0,
+              "y": 0,
+              "width": 710,
+              "height": 455.6758117675781,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "IMAGE",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "scaleMode": "FILL",
+                  "scalingFactor": 0.5,
+                  "rotation": 0,
+                  "filters": {
+                    "exposure": 0,
+                    "contrast": 0,
+                    "saturation": 0,
+                    "temperature": 0,
+                    "tint": 0,
+                    "highlights": 0,
+                    "shadows": 0
+                  },
+                  "imageTransform": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "imageHash": "ac6ae52f7fd8f51d5f8af8fc73973a4273d9185b"
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 16,
+              "effects": []
+            },
+            {
+              "id": "1:200",
+              "name": "Frame 69",
+              "type": "FRAME",
+              "x": 0,
+              "y": 467.6758117675781,
+              "width": 710,
+              "height": 224.5879669189453,
+              "opacity": 1,
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "layoutMode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "children": [
+                {
+                  "id": "1:201",
+                  "name": "DSC00268-1 1",
+                  "type": "RECTANGLE",
+                  "x": 349,
+                  "y": 0,
+                  "width": 349,
+                  "height": 224.5879669189453,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "IMAGE",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "scaleMode": "FILL",
+                      "scalingFactor": 0.5,
+                      "rotation": 0,
+                      "filters": {
+                        "exposure": 0,
+                        "contrast": 0,
+                        "saturation": 0,
+                        "temperature": 0,
+                        "tint": 0,
+                        "highlights": 0,
+                        "shadows": 0
+                      },
+                      "imageTransform": [
+                        [
+                          1,
+                          0,
+                          0
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "imageHash": "18a3476d2bb1a627780f96b37f799fc861c6caab"
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 16,
+                  "effects": []
+                },
+                {
+                  "id": "1:202",
+                  "name": "公区大厅 1",
+                  "type": "RECTANGLE",
+                  "x": 361,
+                  "y": 0,
+                  "width": 349,
+                  "height": 224.5879669189453,
+                  "opacity": 1,
+                  "fills": [
+                    {
+                      "type": "IMAGE",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "scaleMode": "CROP",
+                      "scalingFactor": 0.5,
+                      "filters": {
+                        "exposure": 0,
+                        "contrast": 0,
+                        "saturation": 0,
+                        "temperature": 0,
+                        "tint": 0,
+                        "highlights": 0,
+                        "shadows": 0
+                      },
+                      "imageTransform": [
+                        [
+                          0.8748594522476196,
+                          0,
+                          0.06257028877735138
+                        ],
+                        [
+                          0,
+                          1,
+                          0
+                        ]
+                      ],
+                      "imageHash": "b0b5e50501a751abc911bb4c09582256c9f480f2"
+                    }
+                  ],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 16,
+                  "effects": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:203",
+          "name": "慢下来，与山野共呼吸，-与水澜同生息的生",
+          "type": "GROUP",
+          "x": 85,
+          "y": 728.2637939453125,
+          "width": 540,
+          "height": 117,
+          "opacity": 1,
+          "effects": [],
+          "children": [
+            {
+              "id": "1:204",
+              "name": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。",
+              "type": "TEXT",
+              "x": 85,
+              "y": 728.2637939453125,
+              "width": 540,
+              "height": 117,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "effects": [],
+              "text": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。",
+              "segments": [
+                {
+                  "characters": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。",
+                  "start": 0,
+                  "end": 51,
+                  "fontSize": 28,
+                  "fontName": {
+                    "family": "Alibaba PuHuiTi 3.0",
+                    "style": "55 Regular"
+                  },
+                  "lineHeight": {
+                    "unit": "AUTO"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1:205",
+      "name": "Frame 111",
+      "type": "FRAME",
+      "x": 124,
+      "y": 160,
+      "width": 543,
+      "height": 143,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "visible": true,
+          "radius": 2,
+          "boundVariables": {},
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.10000000149011612
+          },
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "spread": 0,
+          "blendMode": "NORMAL",
+          "showShadowBehindNode": false
+        }
+      ],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 16,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:206",
+          "name": "未迟·山下四时",
+          "type": "TEXT",
+          "x": 101,
+          "y": 0,
+          "width": 341,
+          "height": 93,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "未迟·山下四时",
+          "segments": [
+            {
+              "characters": "未迟·山下四时",
+              "start": 0,
+              "end": 7,
+              "fontSize": 64,
+              "fontName": {
+                "family": "ChillDINGothic",
+                "style": "Bold",
+                "variationSettings": {
+                  "wdth": 850,
+                  "wght": 700
+                }
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:207",
+          "name": "地址：广东省惠州市龙门麻榨镇寨下村田布小组2号",
+          "type": "TEXT",
+          "x": 0,
+          "y": 109,
+          "width": 543,
+          "height": 34,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "地址：广东省惠州市龙门麻榨镇寨下村田布小组2号",
+          "segments": [
+            {
+              "characters": "地址：广东省惠州市龙门麻榨镇寨下村田布小组2号",
+              "start": 0,
+              "end": 23,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

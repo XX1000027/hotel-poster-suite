@@ -1,0 +1,49 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "G",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "现在可以进行登入了，下一个layout？",
+  "base_asset": "../package-G-conglaiman.html",
+  "scope": "Complete G family: integrated room-price, benefits and rules card. User-approved vertical categories at 28px, visible bracket left alignment. Sample copy only.",
+  "price_number_transform": "translateY(1px)",
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 40,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "5ab488424ca6ed468f9485ad287e2f20904cf8c67b7c596a1e537fc9e5a7eae1",
+  "css_sha256": "c3cbf6df331950813942c14c8c23806955f59dd4b4591a8d9ea07a1b3c6c25d9",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

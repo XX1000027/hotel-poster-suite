@@ -1,0 +1,1690 @@
+{
+  "texts": [
+    {
+      "id": "3:5",
+      "text": " Package Introduction",
+      "box": {
+        "x": 265,
+        "y": 121,
+        "width": 260,
+        "height": 48
+      },
+      "segments": [
+        {
+          "characters": " Package Introduction",
+          "start": 0,
+          "end": 21,
+          "fontSize": 40,
+          "fontName": {
+            "family": "Bickham Script Pro",
+            "style": "Semibold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 0.4000000059604645,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.34117648005485535,
+                "g": 0.43529412150382996,
+                "b": 0.4000000059604645
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:7",
+      "text": "[套餐详情]",
+      "box": {
+        "x": 296,
+        "y": 80,
+        "width": 199,
+        "height": 61
+      },
+      "segments": [
+        {
+          "characters": "[套餐详情]",
+          "start": 0,
+          "end": 6,
+          "fontSize": 44,
+          "fontName": {
+            "family": "Fliggy Fonts",
+            "style": "Medium"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.07450980693101883,
+                "g": 0.22745098173618317,
+                "b": 0.125490203499794
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:14",
+      "text": "「食」",
+      "box": {
+        "x": 68,
+        "y": 407.77850341796875,
+        "width": 73,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "「",
+          "start": 0,
+          "end": 1,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "食",
+          "start": 1,
+          "end": 2,
+          "fontSize": 26,
+          "fontName": {
+            "family": "FZJunHeiS-B-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "」",
+          "start": 2,
+          "end": 3,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:16",
+      "text": "非遗米酒",
+      "box": {
+        "x": 151,
+        "y": 410.27850341796875,
+        "width": 87,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "非遗米酒",
+          "start": 0,
+          "end": 4,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:19",
+      "text": "「享」",
+      "box": {
+        "x": 68,
+        "y": 452.77850341796875,
+        "width": 73,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "「",
+          "start": 0,
+          "end": 1,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "享",
+          "start": 1,
+          "end": 2,
+          "fontSize": 26,
+          "fontName": {
+            "family": "FZJunHeiS-DB-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "」",
+          "start": 2,
+          "end": 3,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:21",
+      "text": "婺源站接站服务1次",
+      "box": {
+        "x": 151,
+        "y": 455.27850341796875,
+        "width": 186,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "婺源站接站服务1次",
+          "start": 0,
+          "end": 9,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:24",
+      "text": "店内旗袍汉服体验",
+      "box": {
+        "x": 501,
+        "y": 451,
+        "width": 174,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "店内旗袍汉服体验",
+          "start": 0,
+          "end": 8,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:26",
+      "text": "「娱」",
+      "box": {
+        "x": 418,
+        "y": 409.77850341796875,
+        "width": 73,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "「",
+          "start": 0,
+          "end": 1,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "娱",
+          "start": 1,
+          "end": 2,
+          "fontSize": 26,
+          "fontName": {
+            "family": "FZJunHeiS-B-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "」",
+          "start": 2,
+          "end": 3,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:27",
+      "text": "思溪延村景区门票2张",
+      "box": {
+        "x": 501,
+        "y": 412.27850341796875,
+        "width": 208,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "思溪延村景区门票2张",
+          "start": 0,
+          "end": 10,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:30",
+      "text": "元",
+      "box": {
+        "x": 644.375,
+        "y": 325,
+        "width": 27,
+        "height": 33
+      },
+      "segments": [
+        {
+          "characters": "元",
+          "start": 0,
+          "end": 1,
+          "fontSize": 27,
+          "fontName": {
+            "family": "Inter",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400,
+              "slnt": 0
+            }
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:31",
+      "text": "598",
+      "box": {
+        "x": 582.375,
+        "y": 315,
+        "width": 58,
+        "height": 47
+      },
+      "segments": [
+        {
+          "characters": "598",
+          "start": 0,
+          "end": 3,
+          "fontSize": 40,
+          "fontName": {
+            "family": "DIN Alternate",
+            "style": "Bold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:32",
+      "text": "3天2晚",
+      "box": {
+        "x": 490,
+        "y": 325,
+        "width": 88,
+        "height": 33
+      },
+      "segments": [
+        {
+          "characters": "3天2晚",
+          "start": 0,
+          "end": 4,
+          "fontSize": 27,
+          "fontName": {
+            "family": "Inter",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400,
+              "slnt": 0
+            }
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:33",
+      "text": "明训别院·婺源明训堂",
+      "box": {
+        "x": 277,
+        "y": 231,
+        "width": 236,
+        "height": 43
+      },
+      "segments": [
+        {
+          "characters": "明训别院·婺源明训堂",
+          "start": 0,
+          "end": 10,
+          "fontSize": 30,
+          "fontName": {
+            "family": "ChillDINGothic",
+            "style": "Medium",
+            "variationSettings": {
+              "wdth": 850,
+              "wght": 500
+            }
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:34",
+      "text": "耕读文化·古典大/双床房",
+      "box": {
+        "x": 83,
+        "y": 322,
+        "width": 286,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "耕读文化·古典大/双床房",
+          "start": 0,
+          "end": 12,
+          "fontSize": 26,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.2980392277240753,
+                "b": 0.26274511218070984
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:41",
+      "text": "精致下午茶+欢迎水果1份",
+      "box": {
+        "x": 137,
+        "y": 644.75,
+        "width": 241,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "精致下午茶+欢迎水果1份",
+          "start": 0,
+          "end": 12,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:42",
+      "text": "双人营养早餐",
+      "box": {
+        "x": 137,
+        "y": 608.75,
+        "width": 130,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "双人营养早餐",
+          "start": 0,
+          "end": 6,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:43",
+      "text": "「食」",
+      "box": {
+        "x": 54,
+        "y": 603.75,
+        "width": 73,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "「",
+          "start": 0,
+          "end": 1,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "食",
+          "start": 1,
+          "end": 2,
+          "fontSize": 26,
+          "fontName": {
+            "family": "FZJunHeiS-B-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "」",
+          "start": 2,
+          "end": 3,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:44",
+      "text": "通用权益：",
+      "box": {
+        "x": 68,
+        "y": 558.75,
+        "width": 128,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "通用权益：",
+          "start": 0,
+          "end": 5,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:47",
+      "text": "贴心管家服务",
+      "box": {
+        "x": 487,
+        "y": 680.75,
+        "width": 130,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "贴心管家服务",
+          "start": 0,
+          "end": 6,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:48",
+      "text": "免费停车场",
+      "box": {
+        "x": 487,
+        "y": 644.75,
+        "width": 109,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "免费停车场",
+          "start": 0,
+          "end": 5,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:49",
+      "text": "咖啡馆8折优惠券",
+      "box": {
+        "x": 487,
+        "y": 608.75,
+        "width": 164,
+        "height": 31
+      },
+      "segments": [
+        {
+          "characters": "咖啡馆8折优惠券",
+          "start": 0,
+          "end": 8,
+          "fontSize": 22,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "45 Light"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:50",
+      "text": "「享」",
+      "box": {
+        "x": 404,
+        "y": 603.75,
+        "width": 73,
+        "height": 36
+      },
+      "segments": [
+        {
+          "characters": "「",
+          "start": 0,
+          "end": 1,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "享",
+          "start": 1,
+          "end": 2,
+          "fontSize": 26,
+          "fontName": {
+            "family": "FZJunHeiS-B-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "characters": "」",
+          "start": 2,
+          "end": 3,
+          "fontSize": 26,
+          "fontName": {
+            "family": "Alibaba PuHuiTi 3.0",
+            "style": "75 SemiBold"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5607843399047852,
+                "g": 0.7960784435272217,
+                "b": 0.2705882489681244
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:53",
+      "text": "可使用日期：",
+      "box": {
+        "x": 49.5,
+        "y": 766.25,
+        "width": 124,
+        "height": 29
+      },
+      "segments": [
+        {
+          "characters": "可使用日期：",
+          "start": 0,
+          "end": 6,
+          "fontSize": 25,
+          "fontName": {
+            "family": "FZJunHeiS-B-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:54",
+      "text": "即日起-2026/12/31",
+      "box": {
+        "x": 173.5,
+        "y": 763.25,
+        "width": 226,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "即日起-2026/12/31",
+          "start": 0,
+          "end": 14,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:56",
+      "text": "加价政策：",
+      "box": {
+        "x": 49.5,
+        "y": 815.5,
+        "width": 104,
+        "height": 29
+      },
+      "segments": [
+        {
+          "characters": "加价政策：",
+          "start": 0,
+          "end": 5,
+          "fontSize": 25,
+          "fontName": {
+            "family": "FZJunHeiS-B-GB",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:57",
+      "text": "周五周六不加价，",
+      "box": {
+        "x": 157.5,
+        "y": 812.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "周五周六不加价，",
+          "start": 0,
+          "end": 8,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:58",
+      "text": "明训堂/在山野:法定节假日、油菜花旺季(3/15-4/6)、",
+      "box": {
+        "x": 157.5,
+        "y": 848.5,
+        "width": 583,
+        "height": 70
+      },
+      "segments": [
+        {
+          "characters": "明训堂/在山野:法定节假日、油菜花旺季(3/15-4/6)、",
+          "start": 0,
+          "end": 30,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Medium"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:59",
+      "text": "晒秋旺季(10/8-11/20)补差200元/间夜，",
+      "box": {
+        "x": 157.5,
+        "y": 919.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "晒秋旺季(10/8-11/20)补差200元/间夜，",
+          "start": 0,
+          "end": 26,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:60",
+      "text": "云水谣:法定节假日、油菜花旺季(3/15-4/6)、",
+      "box": {
+        "x": 157.5,
+        "y": 955.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "云水谣:法定节假日、油菜花旺季(3/15-4/6)、",
+          "start": 0,
+          "end": 26,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Medium"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:61",
+      "text": "晒秋旺季(10/8-11/20)补差300元/间夜，",
+      "box": {
+        "x": 157.5,
+        "y": 991.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "晒秋旺季(10/8-11/20)补差300元/间夜，",
+          "start": 0,
+          "end": 26,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:62",
+      "text": "法定节假日:清明(2026/4/4-4/6)、五一",
+      "box": {
+        "x": 157.5,
+        "y": 1027.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "法定节假日:清明(2026/4/4-4/6)、五一",
+          "start": 0,
+          "end": 25,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Medium"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:63",
+      "text": "(2026/5/1-5/4)、端午(2026/6/18-6/20)、国庆",
+      "box": {
+        "x": 157.5,
+        "y": 1063.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "(2026/5/1-5/4)、端午(2026/6/18-6/20)、国庆",
+          "start": 0,
+          "end": 36,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3:64",
+      "text": "(2026/10/1-10/6)",
+      "box": {
+        "x": 157.5,
+        "y": 1099.5,
+        "width": 583,
+        "height": 35
+      },
+      "segments": [
+        {
+          "characters": "(2026/10/1-10/6)",
+          "start": 0,
+          "end": 16,
+          "fontSize": 25,
+          "fontName": {
+            "family": "PingFang SC",
+            "style": "Regular"
+          },
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.00963805615901947,
+                "g": 0.17273887991905212,
+                "b": 0.07576002180576324
+              },
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shapes": [
+    {
+      "id": "3:10",
+      "paths": [
+        {
+          "windingRule": "EVENODD",
+          "data": "M 12 0 L 698 0 C 704.6274170875549 0 710 5.372582912445068 710 12 L 710 93 C 710 99.62741708755493 704.6274170875549 105 698 105 L 12 105 C 5.372582912445068 105 0 99.62741708755493 0 93 L 0 12 C 0 5.372582912445068 5.372582912445068 0 12 0 Z"
+        }
+      ],
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.16862745583057404,
+                "g": 0.25882354378700256,
+                "b": 0.2823529541492462,
+                "a": 1
+              },
+              "position": 0.3956463634967804,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.16862745583057404,
+                "g": 0.25882354378700256,
+                "b": 0.2823529541492462,
+                "a": 0.6499999761581421
+              },
+              "position": 1,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              0.9712722301483154,
+              -2.9040485294284935e-12,
+              9.203992235029546e-9
+            ],
+            [
+              -4.644354176991437e-16,
+              0.9712722301483154,
+              0.014363884925842285
+            ]
+          ]
+        }
+      ],
+      "box": {
+        "x": 40,
+        "y": 217,
+        "width": 710,
+        "height": 105
+      }
+    },
+    {
+      "id": "3:11",
+      "paths": [
+        {
+          "windingRule": "EVENODD",
+          "data": "M 708.5 202.25 C 708.5 208.46320295333862 703.4632029533386 213.5 697.25 213.5 L 11.25 213.5 C 5.036796569824219 213.5 0 208.46320295333862 0 202.25 L 6.556510925292969e-7 0 L 708.5 0 L 708.5 202.25 Z"
+        }
+      ],
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 0.9843137264251709,
+            "b": 0.9490196108818054
+          },
+          "boundVariables": {}
+        }
+      ],
+      "box": {
+        "x": 40.75,
+        "y": 295.75,
+        "width": 708.5,
+        "height": 213.5
+      }
+    },
+    {
+      "id": "3:38",
+      "paths": [
+        {
+          "windingRule": "EVENODD",
+          "data": "M 708 11.734177215189874 L 708 194.26582278481013 C 708 200.74642940955826 702.9667575031245 206 696.757939308398 206 L 11.242060691601976 206 C 5.033242020374801 206 0 200.74642940955826 0 194.26582278481013 L 0 11.734177215189874 C 0 5.253570093082477 5.033242020374801 0 11.242060691601976 0 L 696.757939308398 0 C 702.9667575031245 0 708 5.253570093082477 708 11.734177215189874 Z"
+        }
+      ],
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9981595277786255,
+            "g": 0.9844967722892761,
+            "b": 0.9503398537635803
+          },
+          "boundVariables": {}
+        }
+      ],
+      "box": {
+        "x": 41,
+        "y": 533.25,
+        "width": 708,
+        "height": 206
+      }
+    }
+  ]
+}

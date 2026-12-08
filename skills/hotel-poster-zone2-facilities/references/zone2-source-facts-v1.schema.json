@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "zone2-source-facts-v1.schema.json",
+  "title": "Zone2 section bindings",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "section_index", "source_group", "photo_count", "required_image_paths"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^z2-[1-9][0-9]*$"},
+      "section_index": {"type": "integer", "minimum": 1},
+      "source_group": {"type": "string", "pattern": "^s[1-9][0-9]*$"},
+      "photo_count": {"type": "integer", "minimum": 1},
+      "required_image_paths": {
+        "type": "array",
+        "minItems": 1,
+        "items": {"type": "string", "minLength": 1}
+      },
+      "item_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+      "body_ref": {"type": ["string", "null"]},
+      "mapping_status": {"enum": ["matched-by-order", "user-confirmed"]}
+    },
+    "additionalProperties": true
+  }
+}

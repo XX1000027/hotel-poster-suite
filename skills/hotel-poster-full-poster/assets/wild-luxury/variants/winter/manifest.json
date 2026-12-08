@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "wild-luxury-winter",
+  "parent_style": "wild-luxury",
+  "variant": "winter",
+  "name": "度假风·冬季",
+  "aliases": [
+    "度假风冬季版",
+    "冬季度假风",
+    "雪季度假风"
+  ],
+  "status": "user-approved-theme-overlay",
+  "selector": ".poster[data-style-variant=\"wild-luxury\"][data-season=\"winter\"]",
+  "stylesheet": "theme.css",
+  "guide": "../../../../references/wild-luxury-winter.md",
+  "palette_mapping": {
+    "#eaf1e6": "#f1f6fa",
+    "#dce5d8": "#e1eaf1",
+    "#fffbf2": "#ffffff",
+    "#344c43": "#344e61",
+    "#032c13": "#29475b",
+    "#133a20": "#29475b",
+    "#576f66": "#687f90",
+    "#8fcb45": "#7ca9c7",
+    "#2b4248": "#304e64",
+    "rgba(43,66,72,.65)": "rgba(48,78,100,.70)",
+    "rgba(52,76,67,.3)": "rgba(52,78,97,.3)",
+    "rgb(229.030491 239.325887 223.087078)": "#e8f0f6"
+  },
+  "reference": {
+    "path": "approved-reference.png",
+    "source": "用户确认的那拉提云杉隐宿完整海报",
+    "sha256": "933c273486dd1b1663208d6ac03ee13d5eb8084c7a1b47a25bfb5daf3479e981"
+  },
+  "confirmed_modules": {
+    "hero": "html-hero-08",
+    "package": "D complete family",
+    "zone1": [
+      "single-full",
+      "double-stack"
+    ],
+    "zone2": [
+      "single-full",
+      "f5-tall"
+    ],
+    "rooms": [
+      "main-plus-pair"
+    ],
+    "notice": "wild-luxury"
+  },
+  "validation_scope": "theme overlay colors and unchanged geometry; other families require project review",
+  "excluded_from_defaults": [
+    "hotel content",
+    "project photos",
+    "photo crop coordinates",
+    "20 percent zoom",
+    "AI seasonal editing authorization"
+  ],
+  "validation_report": "validation.json",
+  "regression": "test_winter_variant.cjs"
+}

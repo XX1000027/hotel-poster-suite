@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "default_mode": "html-photo",
+  "default_layout": "html-hero-01",
+  "active": [
+    {
+      "id": "html-hero-01",
+      "name": "大标题刻线式",
+      "asset": "assets/layout-01/hero-layout-01.html",
+      "runtime": "assets/layout-01/hero-layout-01.js",
+      "reference": "references/layout-01.md",
+      "status": "active",
+      "title_match": {
+        "han_count": 4,
+        "optional_middle_dot": "between-character-2-and-3",
+        "pattern": "^[㐀-鿿]{2}·?[㐀-鿿]{2}$",
+        "examples": [
+          "明训别院",
+          "目涯·孤原"
+        ]
+      },
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-01/hero-layout-01.html"
+    },
+    {
+      "id": "html-hero-02",
+      "name": "竖排分段标题式",
+      "asset": "assets/layout-02/hero-layout-02.html",
+      "runtime": "assets/layout-02/hero-layout-02.js",
+      "reference": "references/layout-02.md",
+      "status": "active",
+      "title_match": {
+        "han_count": [
+          2,
+          3
+        ],
+        "pattern": "^[㐀-鿿]{2,3}$"
+      },
+      "variants": {
+        "two-character": {
+          "title_count": 2,
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-02/hero-layout-02.html"
+        },
+        "three-character": {
+          "title_count": 3,
+          "preview": "assets/layout-02/hero-layout-02-three.html",
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-02/hero-layout-02-three.html"
+        }
+      },
+      "optional_slot": "middle_text",
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-02/hero-layout-02.html"
+    },
+    {
+      "id": "html-hero-03",
+      "name": "两侧错落大字式",
+      "asset": "assets/layout-03/hero-layout-03.html",
+      "runtime": "assets/layout-03/hero-layout-03.js",
+      "reference": "references/layout-03.md",
+      "status": "active",
+      "title_match": {
+        "han_count": [
+          4,
+          5
+        ],
+        "pattern": "^[㐀-鿿]{4,5}$"
+      },
+      "variants": {
+        "four-character": {
+          "title_count": 4,
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-03/hero-layout-03.html"
+        },
+        "five-character": {
+          "title_count": 5,
+          "asset": "assets/layout-03/hero-layout-03-five.html",
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-03/hero-layout-03-five.html"
+        }
+      },
+      "automatic_selection": "four-character-photo-comparison-with-layout01; five-character-or-explicit-layout03",
+      "store_modes": {
+        "multi": "offer scope above rule; location top-right; logo bottom-right",
+        "single": "location above rule; logo top-right; highlights unchanged"
+      },
+      "single_store_preview": "assets/layout-03/hero-layout-03-single.html",
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-03/hero-layout-03.html"
+    },
+    {
+      "id": "html-hero-04",
+      "name": "顶部横排大字双侧信息式",
+      "asset": "assets/layout-04/hero-layout-04.html",
+      "reference": "references/layout-04.md",
+      "status": "active",
+      "automatic_selection": "explicit-layout04; three-character-default-remains-layout02",
+      "title_match": {
+        "han_count": 3,
+        "pattern": "^[㐀-鿿]{3}$"
+      },
+      "scope": "仅三字民宿名称",
+      "runtime": "assets/layout-04/hero-layout-04.js",
+      "validation_scope": "runtime-and-render-validator; per-poster photo review and PNG delivery remain required",
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-04/hero-layout-04.html"
+    },
+    {
+      "id": "html-hero-05",
+      "name": "横排粗体标题主题色曲线式",
+      "asset": "assets/layout-05/hero-layout-05.html",
+      "reference": "references/layout-05.md",
+      "status": "active",
+      "automatic_selection": "explicit-layout05; existing default routes unchanged",
+      "reference_title": "未迟·山下四时",
+      "title_scope": "名称汉字超过4字，中点不计数",
+      "runtime": "assets/layout-05/hero-layout-05.js",
+      "title_match": {
+        "min_han_count": 5,
+        "pattern": "^(?=(?:[^㐀-鿿]*[㐀-鿿]){5})[㐀-鿿]+(?:·[㐀-鿿]+)*$"
+      },
+      "decoration_color": "poster-theme-dependent",
+      "integration_status": "render-validator-and-module-isolation-validated; actual-poster-PNG-validation-required",
+      "variants": {
+        "mixed-single-line": {
+          "asset": "assets/layout-05/hero-layout-05.html",
+          "reference": "references/title-and-contrast.md",
+          "automatic_selection": "explicit-layout05-and-confirmed-or-measured-single-line-mixed-title",
+          "requires_scope_title": false,
+          "title_match": {
+            "pattern": "(?=.{2,60}$)(?=.*[A-Za-z㐀-鿿])[A-Za-z0-9㐀-鿿]+(?:[ ·&・-][A-Za-z0-9㐀-鿿]+)*"
+          },
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-05/hero-layout-05.html"
+        },
+        "tongdui-two-line": {
+          "asset": "assets/layout-05/hero-layout-05-tongdui.html",
+          "reference": "references/layout-05-two-line.md",
+          "title_match": {
+            "pattern": "(?=.{2,60}$)(?=.*[A-Za-z㐀-鿿])[A-Za-z0-9㐀-鿿]+(?:[ ·&・-][A-Za-z0-9㐀-鿿]+)*"
+          },
+          "requires_scope_title": true,
+          "automatic_selection": "explicit-layout05-and-two-line-exchange-title",
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-05/hero-layout-05-tongdui.html"
+        },
+        "long-name-two-line": {
+          "asset": "assets/layout-05/hero-layout-05-long-name.html",
+          "reference": "references/title-and-contrast.md",
+          "automatic_selection": "semantic-two-line-confirmed-or-measured-single-line-unreadable",
+          "requires_title_lines": true,
+          "title_match": {
+            "pattern": "(?=.{2,60}$)(?=.*[A-Za-z㐀-鿿])[A-Za-z0-9㐀-鿿]+(?:[ ·&・-][A-Za-z0-9㐀-鿿]+)*"
+          },
+          "photo_review_reference": "references/photo-aware-spacing.md",
+          "visual_reference_asset": "assets/layout-05/hero-layout-05-long-name.html"
+        }
+      },
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-05/hero-layout-05.html"
+    },
+    {
+      "id": "html-hero-06",
+      "name": "现代日式双行标题式",
+      "asset": "assets/layout-06/hero-layout-06.html",
+      "reference": "references/layout-06.md",
+      "status": "active",
+      "automatic_selection": "two-line titles only; determine line count before selecting layout; single-line titles must not use06",
+      "style_scope": [
+        "现代都市",
+        "日式设计"
+      ],
+      "validation_scope": "route selection, shared render-validator, paired browser regressions, 790px assembly, 375px viewport and consistency audit validated; production full-poster freeze/export require project content",
+      "title_match": {
+        "pattern": "(?=.{1,100}$)[^\\r\\n]+",
+        "scope": "two title lines only; follow references/title-and-contrast.md before selection; browser validates actual width"
+      },
+      "integration_status": "module-integration-validated",
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-06/hero-layout-06.html"
+    },
+    {
+      "id": "html-hero-07",
+      "name": "四字左侧错落式",
+      "asset": "assets/layout-07/hero-layout-07.html",
+      "runtime": "assets/layout-07/hero-layout-07.js",
+      "reference": "references/layout-07.md",
+      "status": "active",
+      "automatic_selection": false,
+      "title_match": {
+        "han_count": 4,
+        "pattern": "^[㐀-鿿]{4}$"
+      },
+      "optional_slot": "exchange_tag",
+      "validation_scope": "preflight and render assertions integrated; route and badge-mode regressions passed; browser visual verification not run in this finalization",
+      "reference_preview": "assets/layout-07/reference/hero-layout-07.html",
+      "single_preview": "assets/layout-07/hero-layout-07-single.html",
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-07/reference/hero-layout-07.html"
+    },
+    {
+      "id": "html-hero-08",
+      "name": "长宋体标题与地点价格联排式",
+      "asset": "assets/layout-08/hero-layout-08.html",
+      "css": "assets/layout-08/hero-layout-08.css",
+      "runtime": "assets/layout-08/hero-layout-08.js",
+      "reference": "references/layout-08.md",
+      "status": "active",
+      "automatic_selection": "long-title-photo-and-style-comparison-with-layout05; explicit-layout08",
+      "title_match": {
+        "pattern": "[^\\r\\n]{1,14}",
+        "scope": "one or two authored semantic lines, max 7 graphemes per line; measured width <=650px"
+      },
+      "photo_review_reference": "references/photo-aware-spacing.md",
+      "visual_reference_asset": "assets/layout-08/hero-layout-08.html",
+      "validation_scope": "HERO-HTML-LAYOUT08-019 runtime and full-poster render assertion; semantic break and architecture require visual review"
+    }
+  ],
+  "historical": [
+    {
+      "id": "hero-A-yuemushan",
+      "asset": "assets/hero-A-yuemushan.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-B-conglaiman",
+      "asset": "assets/hero-B-conglaiman.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-C-weichi",
+      "asset": "assets/hero-C-weichi.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-E-fuju",
+      "asset": "assets/hero-E-fuju.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-F-shanxuepan",
+      "asset": "assets/hero-F-shanxuepan.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-G-sanya-shenmidao",
+      "asset": "assets/hero-G-sanya-shenmidao.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-H-hidden",
+      "asset": "assets/hero-H-hidden.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-I-skew-grid",
+      "asset": "assets/hero-I-skew-grid.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-J-line-frame",
+      "asset": "assets/hero-J-line-frame.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    },
+    {
+      "id": "hero-K-anya",
+      "asset": "assets/hero-K-anya.html",
+      "status": "historical-reference",
+      "automatic_selection": false
+    }
+  ],
+  "ai_generation": "explicit-user-request-only",
+  "selection_policy": "semantic-title-slots-first-character-count-candidates-reference-photo-selection",
+  "drafts": [],
+  "composition_policy": {
+    "reference": "references/photo-aware-spacing.md",
+    "section": "参考对照与标题避让建筑（2026-11-05）",
+    "scope": "all active layouts and variants; historical only when explicitly requested",
+    "verification": "manual per-photo review; no automatic building detection",
+    "layout_exceptions": {
+      "html-hero-02": {
+        "title_architecture_overlap": "reference-led-overlap-allowed",
+        "review": "Check legibility, architecture recognition, whitespace and reference balance; overlap alone is not failure.",
+        "reference": "references/layout-02.md"
+      }
+    }
+  }
+}

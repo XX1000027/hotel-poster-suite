@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "policy": "Targets are zero-loss extractions. Source image paths remain in source order and protected CSS declarations remain equal; only wrapper tags and data-* identity attributes may be added.",
+  "mappings": [
+    {
+      "target": "assets/zone1-single-landscape.html",
+      "source": "assets/三亚神秘岛-zone1-demo.html",
+      "copy_anchor": "别墅院落·私密庭院",
+      "selectors": [
+        ".single-photo",
+        ".single-photo img",
+        ".sec-center",
+        ".sec-center .title",
+        ".sec-center .body"
+      ]
+    },
+    {
+      "target": "assets/zone1-double-landscape-stack.html",
+      "source": "assets/catalog/zone1-body-styles-demo.html",
+      "copy_source": "assets/text-center.html",
+      "copy_anchor": "自然之境·雪山的寂静之悦",
+      "selectors": [
+        ".layout-landscape-stack",
+        ".layout-landscape-stack .ph",
+        ".layout-landscape-stack .ph img"
+      ],
+      "copy_selectors": [
+        ".sec-center .title",
+        ".sec-center .body"
+      ],
+      "composition_overrides": [
+        ".sec-center margin-top:26px from Zone1 photo-to-copy rule"
+      ]
+    },
+    {
+      "target": "assets/zone1-four-landscape-1l2s1l.html",
+      "source": "assets/catalog/zone1-body-styles-demo.html",
+      "copy_source": "assets/text-center.html",
+      "copy_anchor": "自然之境·雪山的寂静之悦",
+      "selectors": [
+        ".layout-1l2s1l",
+        ".layout-1l2s1l .big",
+        ".layout-1l2s1l .pair",
+        ".layout-1l2s1l .pair .ph",
+        ".layout-1l2s1l img"
+      ],
+      "copy_selectors": [
+        ".sec-center .title",
+        ".sec-center .body"
+      ],
+      "composition_overrides": [
+        ".sec-center margin-top:26px from Zone1 photo-to-copy rule"
+      ]
+    },
+    {
+      "target": "assets/zone1-top1-bottom2.html",
+      "source": "assets/明训别院-zone1-demo.html",
+      "copy_anchor": "三百年清代徽宅",
+      "selectors": [
+        ".layout-1t2b",
+        ".layout-1t2b .top",
+        ".layout-1t2b .top img",
+        ".layout-1t2b .bottom",
+        ".layout-1t2b .bottom .ph",
+        ".layout-1t2b .bottom .ph img",
+        ".sec-center",
+        ".sec-center .title",
+        ".sec-center .body"
+      ]
+    },
+    {
+      "target": "assets/zone1-top2-bottom1.html",
+      "source": "assets/明训别院-zone1-demo.html",
+      "copy_anchor": "七八十年代旧发电站改造",
+      "selectors": [
+        ".layout-2t1b",
+        ".layout-2t1b .top",
+        ".layout-2t1b .top .ph",
+        ".layout-2t1b .top .ph img",
+        ".layout-2t1b .bottom",
+        ".layout-2t1b .bottom img",
+        ".sec-center",
+        ".sec-center .title",
+        ".sec-center .body"
+      ]
+    },
+    {
+      "target": "assets/zone1-split3.html",
+      "source": "assets/catalog/zone1-body-styles-demo.html",
+      "copy_anchor": "坐山望水，林山环绕",
+      "selectors": [
+        ".layout-split3",
+        ".layout-split3 .big",
+        ".layout-split3 .big img",
+        ".layout-split3 .split",
+        ".layout-split3 .split img",
+        ".layout-split3 .split::before",
+        ".layout-split3 .split::after",
+        ".body-center-540"
+      ]
+    },
+    {
+      "target": "assets/zone1-style5-embedded-copy.html",
+      "source": "assets/catalog/zone1-body-styles-demo.html",
+      "copy_anchor": "酒店由十栋闽南传统红砖宅邸改造而成",
+      "selectors": [
+        ".grp",
+        ".grp .left",
+        ".grp .left img",
+        ".grp .right",
+        ".grp .right .body",
+        ".grp .right .photo",
+        ".grp .right .photo img"
+      ]
+    },
+    {
+      "target": "assets/zone1-style5-embedded-copy-mirror.html",
+      "source": "assets/catalog/zone1-body-styles-demo.html",
+      "copy_anchor": "七八十年代旧发电站改造，坐山望水",
+      "selectors": [
+        ".grp-mirror",
+        ".grp-mirror .left",
+        ".grp-mirror .left .photo",
+        ".grp-mirror .left .photo img",
+        ".grp-mirror .left .body",
+        ".grp-mirror .right",
+        ".grp-mirror .right img"
+      ]
+    },
+    {
+      "target": "assets/zone1-overlap-two-plus-three.html",
+      "source": "assets/zone1-2plus3-approved-source.html",
+      "copy_anchor": "融合现代美学设计理念的独特体验。",
+      "selectors": [
+        ".z1",
+        ".main-photo",
+        ".overlap-row",
+        ".copy",
+        ".copy h4",
+        ".copy p",
+        ".side-photo",
+        ".triple-stack",
+        ".triple-stack img"
+      ]
+    }
+  ]
+}

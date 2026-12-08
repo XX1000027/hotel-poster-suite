@@ -1,0 +1,22 @@
+{
+  "canvas": [
+    750,
+    1000
+  ],
+  "photo": {
+    "x": -205,
+    "y": 180,
+    "width": 1000,
+    "height": 750
+  },
+  "top": "#ECEDE7",
+  "bottom": "#202820",
+  "copy": "unchanged sample; not verified for supplied photo",
+  "registration": "pending-user-review",
+  "gradient_revision": {
+    "top_fades_out": "46%",
+    "bottom_begins": "78%",
+    "text_positions": "unchanged"
+  },
+  "visible_source_width_percent": 75
+}

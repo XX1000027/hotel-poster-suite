@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>三亚神秘岛·hero demo (Layout H — 草书英文叠中文标题 + 底部贴口号价格 + 暖棕图包 + 3 圆括号 tag)</title>
+<style>
+  /* ============================================================
+     Hero Layout H (hidden 草书叠中文式)
+     来源: Figma FVeGQSPiEWcSaenaawgsuq node 91:25 (Frame 84)
+
+     与 G 三亚神秘岛式同源 (全幅 bg 沉浸 + 底部贴口号价格 + 3 横向 tags), 关键差异:
+     - 主标题: 大号草书英文在上 + 中文品牌名在下, flex column 居中 + margin-top:-120px 层叠
+       (G 是 SVG 美术字 <img>; H 是纯文本, 英文/中文均可替换)
+     - 英文: 240px Bickham Script Pro 橙 #f3804b, letter-spacing:24px
+     - 中文: 96px Source Han Serif SC SemiBold 白
+     - 英文草书笔画自然延伸穿过中文区域 (中文 z-index 更高在前)
+     - 其余元素 (overlay / logo / loc / price / tags) 与 G 完全一致
+
+     真实 token:
+     - 容器: 790×1086
+     - bg image: 全幅 cover + 上下双暖棕渐变 overlay (顶/底各 925 高, 30% → 0)
+     - 顶左 logo: 39px 高, top:31 left:56
+     - 顶右地点: PingFang Medium 28px 白, top:36 right:56
+     - 主标题: flex column align-items:center, top:100 居中
+       · EN: 240px Bickham Script Pro #f3804b, letter-spacing:24px
+       · CN: 96px Source Han Serif SC SemiBold 白, margin-top:-120px (固定层叠间距)
+       · CN z-index:1 在 EN 之上 (草书笔画穿过中文但不遮挡)
+     - 价格 / tags: 与 G 完全一致 (底部贴口号变体)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1086px;
+    background:#1a1410;
+    overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:1086px;
+    background-image:url('img/sanya-bg.jpg');
+    background-size:cover;
+    background-position:center;
+  }
+  .hero__overlay{
+    position:absolute;left:0;top:0;
+    width:790px;height:925px;
+    background:linear-gradient(180deg,rgba(58,40,24,0.30) 0%,rgba(58,40,24,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+  .hero__overlay-bottom{
+    position:absolute;left:0;bottom:0;
+    width:790px;height:925px;
+    background:linear-gradient(0deg,rgba(58,40,24,0.30) 0%,rgba(58,40,24,0) 72.1%);
+    z-index:1;pointer-events:none;
+  }
+
+  .hero__logo{
+    position:absolute;top:31px;left:56px;
+    height:39px;width:auto;
+    z-index:2;
+  }
+
+  .hero__loc{
+    position:absolute;top:36px;right:56px;
+    color:#fff;
+    font:500 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* 主标题 — 草书英文叠中文 (cite Figma Frame 84)
+     flex column 居中: 英文/中文内容均可变, 水平自动居中, 纵向层叠间距恒定
+     margin-top:-120px: 中文顶距英文顶 120px (英文 240px line-height:1 → 底部 120px 与中文重叠)
+     中文 z-index:1 + position:relative: 确保中文在英文草书笔画之上 */
+  .hero__title{
+    position:absolute;
+    top:100px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    z-index:2;
+  }
+  .hero__title .en{
+    font:400 240px/1 "Bickham Script Pro","Snell Roundhand","Apple Chancery",cursive;
+    color:#f3804b;
+    white-space:nowrap;
+    letter-spacing:24px;
+    padding-left:24px;
+    text-shadow:0 3.2px 3.2px rgba(0,0,0,0.25);
+  }
+  .hero__title .cn{
+    margin-top:-120px;
+    position:relative;
+    font:600 96px/1.4 "Source Han Serif SC","Source Han Serif SC VF","Noto Serif CJK SC","Songti SC","STSongti-SC-Regular",serif;
+    color:#fff;
+    white-space:nowrap;
+    text-shadow:0 3.2px 3.2px rgba(0,0,0,0.3);
+    z-index:1;
+  }
+
+  /* 价格条 — 底部贴口号变体 (与 G 完全一致) */
+  .hero__price{
+    position:absolute;
+    bottom:140px;
+    left:70px;
+    display:flex;
+    align-items:baseline;
+    gap:6px;
+    z-index:2;
+  }
+  .hero__price .lab{
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold",serif;
+    color:#fff;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+    transform:translateY(-3px);
+  }
+  .hero__price .num{
+    font:700 50px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#fed671;
+    letter-spacing:0.02em;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+  }
+
+  /* 3 tags 底部 — 与 G 完全一致 */
+  .hero__tags{
+    position:absolute;
+    bottom:60px;
+    left:0;right:0;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+    color:#fff;
+    z-index:2;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+  }
+  .hero__tag{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    text-align:center;
+  }
+  .hero__tag .cn{
+    font:700 32px/1 "Songti SC","STSongti-SC-Bold",serif;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .hero__tag .en{
+    font:400 14px/1 "Helvetica Neue","Arial",sans-serif;
+    color:#fff;
+    opacity:0.7;
+    letter-spacing:0.05em;
+    white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout H hidden 草书叠中文式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__overlay-bottom"></div>
+
+    <img class="hero__logo" src="img/sanya-logo.png" alt="">
+    <div class="hero__loc">海南</div>
+
+    <!-- 主标题: 英文草书在上 + 中文品牌名在下, 内容均可替换 -->
+    <div class="hero__title">
+      <span class="en">hidden</span>
+      <span class="cn">三亚神秘岛</span>
+    </div>
+
+    <!-- 价格 底部贴口号变体 (无 bar) -->
+    <div class="hero__price">
+      <span class="lab">2晚</span>
+      <span class="num">1898</span>
+      <span class="lab">元起</span>
+    </div>
+
+    <!-- 3 tags 底部 space-evenly -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="cn">（别墅院落）</div>
+        <div class="en">PRIVATE VILLA</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（椰林环抱）</div>
+        <div class="en">COCONUT GROVES</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（海棠湾畔）</div>
+        <div class="en">HAITANG BAY</div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "A",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "现在这个样式不错，登记为变体",
+  "base_asset": "../package-A-yuemushan.html",
+  "complete_family": [
+    "price-room",
+    "benefits",
+    "rules"
+  ],
+  "asset_sha256": "80f6d8ba7761a4d25f96c9f057d1220ddf5f6f5361bcaf4462ac71a36059ec54",
+  "css_sha256": "8c2eda9d6fd38a18efc0227a0c7746968b112afb889bd0646338d957fd885437",
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "fit": "ready",
+    "roomSize": "32",
+    "headerHeight": 79,
+    "overflow": [],
+    "fonts": [
+      {
+        "family": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "family": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "family": "WildChill",
+        "status": "loaded"
+      },
+      {
+        "family": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "family": "WildSemi",
+        "status": "loaded"
+      }
+    ],
+    "errors": [],
+    "status": "render-verified"
+  },
+  "scope": "Template authoring with original A sample copy; render checks are not source-PDF validation.",
+  "approved_geometry": {
+    "columns": "42/58",
+    "benefits_left_padding": 24,
+    "benefits_right_padding": 40,
+    "category_gap": 32,
+    "item_gap": 12,
+    "label_content_gap": 12,
+    "header_height": 79,
+    "rules_left_padding": 12
+  },
+  "typography": "Natural-width26px category; green WildSemi corner brackets and dark WildJun word; no fixed-width or absolute-position compression.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

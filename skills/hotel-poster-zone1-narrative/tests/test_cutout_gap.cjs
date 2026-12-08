@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {validate}=require('../assets/modern/zone1-cutout-gap.js');
+const b={opener:{top:20,bottom:220},gap:111,nodes:['point','photo','ground','copy','photos'].map((key,i)=>({key,top:331+i*100,left:0,width:790,height:80})),anchors:{'photo-top':340,'copy-top':870,'fade-start':740,'fade-end':866,'ground-end':1340}};
+const a=structuredClone(b);a.gap=80;a.nodes.forEach(n=>n.top-=31);Object.keys(a.anchors).forEach(k=>a.anchors[k]-=31);
+assert.equal(validate(b,a).status,'passed');
+const only=structuredClone(b);only.gap=80;only.nodes[0].top-=31;assert.equal(validate(b,only).status,'failed');
+const stretched=structuredClone(a);stretched.nodes[1].height+=31;assert.equal(validate(b,stretched).status,'failed');
+const stale=structuredClone(a);stale.anchors['fade-end']+=31;assert.equal(validate(b,stale).status,'failed');
+assert.equal(validate(b,{...a,gap:79-2}).status,'failed');
+assert.equal(validate(b,{...a,gap:null}).status,'not-applicable');
+console.log('6 cases passed, including isolated text move, stretched photo, stale fade negatives');

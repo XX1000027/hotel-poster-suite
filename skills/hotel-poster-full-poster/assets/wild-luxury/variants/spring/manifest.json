@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "wild-luxury-spring",
+  "parent_style": "wild-luxury",
+  "variant": "spring",
+  "name": "度假风·春季",
+  "status": "existing-default-theme-renamed",
+  "default": true,
+  "stylesheet": "../../theme.css",
+  "module_assets": "../../manifest.json",
+  "aliases": [
+    "度假风春季版",
+    "春季度假风",
+    "春季度假",
+    "度假风",
+    "度假风格"
+  ],
+  "usage": "保留原有度假风完整模块资产；可标记data-season=spring，不加载winter/theme.css。无season标记继续等同春季。",
+  "visual_changes": "none"
+}

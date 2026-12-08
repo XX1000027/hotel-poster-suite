@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "style": "modern",
+  "source": {
+    "fileKey": "i62NbHF2d8yW8LfHbr9kth",
+    "frame": "1:139",
+    "node": "1:193"
+  },
+  "asset": "zone1-modern-top1-bottom2.html",
+  "status": "geometry-updated-source-verified",
+  "scope": "Frame108 reference combination; other layouts use existing content routing and require adaptation",
+  "shared_theme": "../../../hotel-poster-full-poster/assets/modern/theme.css",
+  "module_title_owner": "hotel-poster-full-poster",
+  "validation_report": "../../../hotel-poster-full-poster/assets/modern/registration-browser-report.json",
+  "render_verified_combinations": [
+    "top1-bottom2"
+  ],
+  "v2": {
+    "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/modern/zone1-modern-top1-bottom2-v2.html",
+    "theme": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/theme-v2.css",
+    "status": "updated-user-approved-style",
+    "source_node": "46:1345"
+  },
+  "large_landscape_geometry": {
+    "width": 710,
+    "height": 380,
+    "exception": "2+3组合横图保留专用几何",
+    "rule": "ZONE1-LARGE-LANDSCAPE-029",
+    "source": "user-confirmed",
+    "validation": "source-regression; prior browser report predates this geometry change"
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "version": 2,
+  "skill": "hotel-poster-zone2-facilities",
+  "consistency_audit": {
+    "required_rule_ids": [
+      "ZONE2-VERTICAL-FIRST-021",
+      "ZONE2-FIVE-MOSAIC-2L3P-019",
+      "ZONE2-F1-ODD-FEATURE-020"
+    ]
+  },
+  "rules": [
+    {
+      "id": "ZONE2-ASSET-001",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "Selected Zone2 facility frame DOM and protected geometry are frozen."
+    },
+    {
+      "id": "ZONE2-TITLE-DOM-002",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Full-poster Zone2 output contains exactly one semantic module title.",
+      "assert": {
+        "type": "dom-count",
+        "selector": "[data-module-title=\"zone2\"]",
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "id": "ZONE2-TITLE-STYLE-003",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Zone2 Chinese title computes to 44px.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-module-title=\"zone2\"] > h2",
+        "styles": {
+          "font-size": "44px"
+        }
+      }
+    },
+    {
+      "id": "ZONE2-CROP-004",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "regression_cases": [
+        "zone2-crop-pass",
+        "zone2-crop-fail"
+      ],
+      "description": "Zone2 cover frames keep vertical crop at or below 20 percent; image nodes carry frozen data-source-width/data-source-height when local decoding is not deterministic.",
+      "assert": {
+        "type": "image-crop-budget",
+        "selector": ".zone2 img",
+        "max_vertical_crop": 0.2
+      }
+    },
+    {
+      "id": "ZONE2-SEMANTICS-005",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "regression_cases": [
+        "zone2-variable-facility-labels-pass",
+        "zone2-group-grid-no-labels-pass",
+        "zone2-group-grid-hidden-label-fail",
+        "zone2-distinct-facility-missing-label-fail"
+      ],
+      "description": "Per-image labels are semantic, not geometric: a variable-count F1 labels only distinct one-photo facility_item entries; a multi-photo section_group renders a pure grid and forbids label nodes, including hidden shims.",
+      "assert": {
+        "type": "zone2-item-semantics",
+        "selector": ".zone2"
+      }
+    },
+    {
+      "id": "ZONE2-CONTENT-LAYOUT-006",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-unplanned-copy-fail",
+        "zone2-body-contract-pass",
+        "zone2-body-contract-fail",
+        "zone2-labeled-body-contract-pass",
+        "zone2-labeled-body-missing-label-fail"
+      ],
+      "description": "Zone2 layout is closed: body-bearing F1 renders title then grid then sourced body with Zone1 typography; the labeled body-bearing variant preserves exact S1 facility labels, the grouped variant forbids labels, and body-less F1 forbids ad-hoc copy.",
+      "assert": {
+        "type": "zone2-content-layout",
+        "selector": ".zone2"
+      }
+    },
+    {
+      "id": "ZONE2-TITLE-FONT-007",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "module-validator"
+      ],
+      "description": "Full-poster Zone2 module titles and facility labels use Songti SC; ChillDINGothic/寒蝉德黑体 is forbidden."
+    },
+    {
+      "id": "ZONE2-THEME-TITLE-FONT-009",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-default-title-font-pass",
+        "zone2-oriental-title-font-pass",
+        "zone2-theme-title-font-fail"
+      ],
+      "supersedes": [
+        "ZONE2-TITLE-FONT-007"
+      ],
+      "description": "Zone2 standard module titles follow the full-poster theme split: non-Oriental uses FliggyFont and Oriental uses Songti. Facility labels remain an independent role and may use ChillDINGothic as defined by the selected Zone2 asset."
+    },
+    {
+      "id": "ZONE2-SINGLE-STORE-TITLE-FONT-010",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-single-store-title-font-pass",
+        "zone2-single-store-title-font-fail"
+      ],
+      "supersedes": [
+        "ZONE2-THEME-TITLE-FONT-009"
+      ],
+      "description": "In every single-store full poster, the Zone2 standard module title uses the canonical Songti family; an Oriental theme may add the canonical accent and brackets but does not change the title font family. Facility labels remain an independent role and may use ChillDINGothic as defined by the selected Zone2 asset. FliggyFont is reserved for Tongdui poster title systems."
+    },
+    {
+      "id": "ZONE2-LAYOUT-PADDING-008",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-layout-padding-pass",
+        "zone2-layout-padding-fail",
+        "zone2-layout-marker-fail"
+      ],
+      "description": "Every selected Zone2 layout root is explicitly marked data-zone2-layout; facility wrappers and marked roots have zero computed padding on all four sides, while section-transition spacing stays outside the layout root.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".zone2 .facility, .zone2 [data-zone2-layout]",
+        "styles": {
+          "padding-top": "0px",
+          "padding-right": "0px",
+          "padding-bottom": "0px",
+          "padding-left": "0px"
+        }
+      }
+    },
+    {
+      "id": "ZONE2-ORIENTAL-BODY-TYPOGRAPHY-011",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-oriental-body-typography-pass",
+        "zone2-oriental-body-typography-fail"
+      ],
+      "description": "Every sourced Oriental Zone2 section body uses the same 540px, 24px/1.6 Sky Heart body role and Oriental heading color as Oriental Zone1; changing facility layout cannot change the paragraph typography or color.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-style-variant=\"oriental\"] .zone2-copy",
+        "required": false,
+        "styles": {
+          "width": "540px",
+          "font-size": "24px",
+          "line-height": "38.4px",
+          "color": "rgb(93, 69, 62)"
+        }
+      }
+    },
+    {
+      "id": "ZONE2-F1-S1-CHILL-LABEL-012",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "asset-harness"
+      ],
+      "description": "The registered F1 S1 Chill asset applies ChillDINGothic Medium 22px only to in-image facility labels; the Zone2 module title remains governed independently by the module-title contract. The shared visual roles probe verifies the selected family and loaded Medium font face, rejecting silent fallback.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-zone2-label-style=\"s1-chill\"] .label",
+        "required": false,
+        "styles": {
+          "font-size": "22px",
+          "font-weight": "500",
+          "white-space": "nowrap",
+          "line-height": "22px",
+          "letter-spacing": "4px"
+        }
+      }
+    },
+    {
+      "id": "ZONE2-SOURCED-BODY-ROUTING-013",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-source-body-parser-pass",
+        "zone2-source-body-parser-false-positive-fail",
+        "zone2-unplanned-copy-fail"
+      ],
+      "description": "A sourced Zone2 paragraph is extracted separately from facility item names and routed only to a registered layout whose text-slot contract includes body; F1 uses its semantic body variant, while other registered body-bearing families such as Style 5 remain eligible when their photo signature matches. A layout without a registered body slot must fail closed instead of receiving ad-hoc copy."
+    },
+    {
+      "id": "ZONE2-COMPOSER-BODY-014",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-source-body-parser-pass",
+        "zone2-source-body-parser-false-positive-fail",
+        "zone2-body-contract-pass",
+        "zone2-body-contract-fail",
+        "zone2-body-position-fail",
+        "zone2-unplanned-copy-fail"
+      ],
+      "supersedes": [
+        "ZONE2-CONTENT-LAYOUT-006",
+        "ZONE2-SOURCED-BODY-ROUTING-013"
+      ],
+      "description": "Zone2 ordinary image assets are geometry-only and need no body slot. When content-contract.json supplies zone2.body, the full-poster composer renders exactly one external .zone2-copy immediately after the final complete image-layout carrier, regardless of the selected ordinary F1-F9 or shared-registry asset. Registered embedded-copy layouts such as Style 5 may instead carry the exact body internally, but external and embedded modes are mutually exclusive. With no sourced zone2.body, both modes are forbidden.",
+      "assert": {
+        "type": "zone2-content-layout",
+        "selector": ".zone2"
+      }
+    },
+    {
+      "id": "ZONE2-SN-SECTION-BINDING-015",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-sn-natural-order-pass",
+        "zone2-sn-count-mismatch-fail",
+        "zone2-sn-html-binding-fail"
+      ],
+      "description": "Zone2 sN folders are ordered section evidence. PDF section N, image group sN, and HTML section N must have equal counts, stable natural order, matching image counts, and explicit data-zone2-item-id/data-zone2-source-group bindings; sN is never rendered as facility copy.",
+      "assert": {
+        "type": "zone2-item-semantics",
+        "selector": ".zone2"
+      }
+    },
+    {
+      "id": "ZONE2-SECTION-COPY-OWNERSHIP-016",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-section-copy-ownership-layout-aware-pass",
+        "zone2-section-copy-ownership-swapped-fail"
+      ],
+      "description": "Every sourced Zone2 item body is referenced by exactly one zone2.sections entry and rendered inside that same z2-N HTML section. The selected layout controls whether its text carrier is above, below, beside, or embedded with the images; no universal below-image position is imposed. Cross-section merging, swapping, duplication, or detachment is forbidden.",
+      "assert": {
+        "type": "zone2-section-copy-ownership",
+        "selector": ".zone2"
+      }
+    },
+    {
+      "id": "ZONE2-SHARED-2L1P-017",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "shared-landscape-plus-style5-v2-pass",
+        "adhoc-unnamespaced-style5-fail"
+      ],
+      "description": "Exact 2-landscape plus 1-portrait uses one independent full-width landscape above one unchanged, namespaced Style 5 atom. Zone2 copy remains in the Style 5 right column.",
+      "assert": {
+        "type": "closed-layout-atom",
+        "selector": "[data-zone2-layout=\"shared-landscape-plus-style5-2l1p-v2\"] > .pa-landscape-plus-style5",
+        "plan_token": "shared-landscape-plus-style5-2l1p-v2",
+        "photo_roles": [
+          "landscape",
+          "portrait",
+          "landscape"
+        ],
+        "cell_count": 3,
+        "direct_children": [
+          ".pa-landscape-plus-style5__top",
+          ".pa-style5[data-layout-atom=\"style5-1p1l-embedded-copy\"]"
+        ],
+        "image_gap_px": 16,
+        "embedded_body_selector": ":scope > .pa-style5 > .pa-style5__right > .pa-style5__body[data-zone2-body]"
+      }
+    },
+    {
+      "id": "ZONE2-THREE-PHOTO-ROUTING-018",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-three-photo-primary-3b-pass",
+        "zone2-three-photo-primary-3a-fail",
+        "zone2-three-photo-3a-crop-fail"
+      ],
+      "description": "Every three-photo Zone2 section compares all orientation-compatible 3A/3B/3C candidates. A filename or contract primary-image signal requires 3B with that image in the large slot. Without a primary signal, 3A remains eligible only when every frozen horizontal crop is at most 25 percent and its assessment explicitly explains why 3B was rejected.",
+      "status": "superseded",
+      "superseded_by": "ZONE2-VERTICAL-FIRST-021"
+    },
+    {
+      "id": "ZONE2-FIVE-MOSAIC-2L3P-019",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-five-mosaic-2l3p-pass",
+        "zone2-five-mosaic-f6-fail"
+      ],
+      "description": "An exact 2-landscape plus 3-portrait Zone2 section uses the shared layout-5mosaic-3p2l geometry regardless of whether sourced body copy exists. F6 is not the default for this exact orientation signature.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "精确 `2横+3竖`",
+              "layout-5mosaic-3p2l",
+              "不再按“Zone2 五图”自动回退 F6"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "preflight",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "def validate_zone2_layout_decisions(",
+              "exact 2-landscape plus 3-portrait Zone2 signature requires",
+              "layout-5mosaic-3p2l"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "zone2-five-mosaic-2l3p-pass",
+            "zone2-five-mosaic-f6-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-5mosaic-mixed-orientation.html",
+            "contains": [
+              "layout-5mosaic-3p2l"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE2-F1-ODD-FEATURE-020",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "asset-harness",
+        "regression",
+        "human-visual"
+      ],
+      "description": "Named one-photo facility lists with odd count >=3 may promote one source-bound key item to a710x400 first visual row spanning both columns; remaining351x240 cells preserve source order and8px gaps. Exactly one selected item, every image, and every exact overlay label are retained. Even lists and unnamed section groups cannot use this variant; the existing crop budget remains active.",
+      "regression_cases": [
+        "odd-feature-three-pass",
+        "odd-feature-five-pass",
+        "odd-feature-even-fail",
+        "odd-feature-wrong-main-fail",
+        "odd-feature-short-main-fail",
+        "odd-feature-group-fail"
+      ],
+      "assert": {
+        "type": "zone2-odd-feature",
+        "selector": ".zone2 .facility-grid--odd-feature, .zone2 [data-zone2-featured-item]",
+        "required": false
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "ZONE2-F1-ODD-FEATURE-020",
+              "1+2",
+              "跨两列"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "zone2-odd-feature",
+              "validateZone2OddFeature"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_odd_feature.cjs",
+          "cases": [
+            "odd-feature-three-pass",
+            "odd-feature-five-pass",
+            "odd-feature-even-fail",
+            "odd-feature-wrong-main-fail",
+            "odd-feature-short-main-fail",
+            "odd-feature-group-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/f1-odd-feature-s1-overlay.html",
+            "contains": [
+              "facility-grid--odd-feature",
+              "cell--featured",
+              "height:400px"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ZONE2-VERTICAL-FIRST-021",
+      "supersedes": [
+        "ZONE2-THREE-PHOTO-ROUTING-018"
+      ],
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone2-vertical-default-pass",
+        "zone2-horizontal-unjustified-fail",
+        "zone2-horizontal-user-pass",
+        "zone2-primary-missing-fail"
+      ],
+      "description": "Two landscape photos default to double-stack; three landscape photos default to 3-C. Primary signals bind the large slot without forcing horizontal composition. Horizontal alternatives require explicit user selection or image-specific crop/subject conflict evidence. Compare all 3A/3B/3C candidates and retain crop limits; visual variety does not override content clarity. Mixed-orientation and item-list routes are unchanged.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "ZONE2-VERTICAL-FIRST-021",
+              "vertical_layout_conflict"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "preflight",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "vertical-first requires",
+              "3-A horizontal crop"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_three_photo_routing.py",
+          "cases": [
+            "zone2-vertical-default-pass",
+            "zone2-horizontal-unjustified-fail",
+            "zone2-horizontal-user-pass",
+            "zone2-primary-missing-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/f5-tall.html",
+            "contains": [
+              ".f3c .top{height:400px}",
+              ".f3c .bottom{height:240px}"
+            ]
+          },
+          {
+            "path": "../hotel-poster-zone1-narrative/assets/zone1-double-landscape-stack.html",
+            "contains": [
+              "layout-landscape-stack",
+              "double-stack"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

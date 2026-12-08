@@ -1,0 +1,1165 @@
+{
+  "version": 1,
+  "name": "hotel-poster-full-poster cross-module contract",
+  "consistency_audit": {
+    "required_rule_ids": [
+      "FP-ZONE1-OPENER-SPACING-028",
+      "FP-VISIBLE-PARENTHESES-029",
+      "FP-DEFAULT-BODY-FONT-ISOLATION-030",
+      "FP-PACKAGE-ROUTE-SELECTION-032",
+      "FP-HERO-COMPOSITION-033",
+      "FP-PUBLIC-PORTRAIT-STACK-034",
+      "FP-FINAL-VISUAL-REVIEW-035"
+    ]
+  },
+  "module_titles": {
+    "allowed_states": [
+      "standard",
+      "none"
+    ],
+    "defaults": {
+      "hero": "none",
+      "package": "standard",
+      "zone1": "none",
+      "zone2": "standard",
+      "rooms": "standard",
+      "notice": "standard"
+    },
+    "standard_content": {
+      "package": {
+        "cn": "套餐详情",
+        "en": "PACKAGE DETAILS"
+      },
+      "rooms": {
+        "cn": "房型介绍",
+        "en": "ROOM SELECTION"
+      },
+      "notice": {
+        "cn": "购买须知",
+        "en": "RESERVATION TERMS"
+      }
+    },
+    "standard_style": {
+      "container_selector": ".section-title",
+      "cn_selector": "h2",
+      "en_selector": ".section-title__en",
+      "container_text_align": "center",
+      "container_margin_bottom_px": 48,
+      "cn_font_size_px": 44,
+      "cn_line_height_px": 44,
+      "cn_font_weight": "700",
+      "cn_font_family_any": [
+        "Songti SC",
+        "STSong",
+        "SimSun"
+      ],
+      "cn_letter_spacing_px": 0.88,
+      "cn_white_space": "nowrap",
+      "en_margin_top_px": 12,
+      "en_font_size_px": 22,
+      "en_line_height_px": 22,
+      "en_font_weight": "400",
+      "en_letter_spacing_px": 2.2,
+      "en_text_transform": "uppercase",
+      "en_text_align": "center",
+      "en_color_rgb": [
+        218,
+        211,
+        209
+      ],
+      "en_font_family_any": [
+        "Helvetica Neue",
+        "Arial"
+      ]
+    },
+    "oriental_style": {
+      "container_text_align": "center",
+      "container_margin_bottom_px": 48,
+      "cn_font_size_px": 44,
+      "cn_line_height_px": 67,
+      "cn_font_weight": "700",
+      "cn_font_family_any": [
+        "Songti SC",
+        "STSong",
+        "SimSun"
+      ],
+      "cn_letter_spacing_px": 0.88,
+      "cn_white_space": "nowrap",
+      "en_margin_top_px": 12,
+      "en_font_size_px": 22,
+      "en_line_height_px": 22,
+      "en_font_weight": "400",
+      "en_letter_spacing_px": 2.2,
+      "en_text_transform": "uppercase",
+      "en_text_align": "center",
+      "en_color_rgb": [
+        218,
+        211,
+        209
+      ],
+      "en_font_family_any": [
+        "Helvetica Neue",
+        "Arial"
+      ]
+    },
+    "oriental_accent": {
+      "style_id": "oriental",
+      "component": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/oriental-module-title-accent.css",
+      "target_modules": [
+        "package",
+        "zone2",
+        "rooms",
+        "notice"
+      ],
+      "excluded_modules": [
+        "zone1"
+      ],
+      "selector": ":scope > .oriental-title-accent",
+      "width_px": 26,
+      "height_px": 30,
+      "top_px": 3,
+      "center_tolerance_px": 0.25,
+      "solid_rgb": [
+        255,
+        127,
+        53
+      ],
+      "gradient_angle_deg": 180
+    },
+    "oriental_theme": {
+      "component": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/oriental-theme.css",
+      "hero_style_reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/oriental-hero-style.md",
+      "root_selector": ".poster[data-style-variant=\"oriental\"]",
+      "required_variables": {
+        "--oriental-ink": "#25150a",
+        "--oriental-heading": "#5d453e",
+        "--oriental-body": "#88716a",
+        "--oriental-accent": "#ff7f35",
+        "--oriental-line": "#946d59",
+        "--oriental-paper": "#e8e0d9"
+      }
+    },
+    "oriental_semantic_coverage": {
+      "required_validator": "oriental-semantic",
+      "required_modules": [
+        "package",
+        "zone1",
+        "zone2",
+        "rooms",
+        "notice"
+      ],
+      "architecture": "module-specific-assets-with-semantic-theme",
+      "dedicated_asset_policy": "package-requires-registered-complete-family; other-modules-require-dedicated-assets-for-structural-differences",
+      "style_only_modules": [
+        "zone2",
+        "rooms",
+        "notice"
+      ],
+      "structural_exception_modules": [
+        "zone1-s1"
+      ],
+      "validation_basis": "browser-computed-semantic-roles"
+    }
+  },
+  "hero_topbar": {
+    "scope": "unregistered-layout-fallback-only",
+    "container_selector": ".hero__top",
+    "address_selector": ".hero__addr",
+    "address_pattern": "^「[^「」]+·[^「」]+」$",
+    "address_patterns_by_layout": {
+      "modern-design__subject-center__adaptive-color-editorial-band": "^\\([^()]+·[^()]+\\)$",
+      "natural-retreat__subject-center__ruled-title-editorial": "^[^「」()]+·[^「」()]+$"
+    },
+    "font_size_px": 28,
+    "line_height_px": 28,
+    "font_weight": "400",
+    "color_rgb": [
+      255,
+      255,
+      255
+    ],
+    "color_rgb_by_layout": {
+      "natural-retreat__subject-center__ruled-title-editorial": [
+        2,
+        44,
+        32
+      ]
+    },
+    "opacity": 1,
+    "text_shadow": "none",
+    "filter": "none"
+  },
+  "hero_composition": {
+    "registry": "/__HOTEL_POSTER_SUITE__/agent/skills/touring-hero/prompts/overlay-slots.json",
+    "preflight_key": "hero_overlay",
+    "registered_module_id": "hero-overlay",
+    "generic_fallback_module_id": "hero-topbar",
+    "root_selector": ".hero",
+    "layout_id_attribute": "data-hero-layout-id",
+    "composition_mode_attribute": "data-hero-composition-mode",
+    "ownership_authority": "touring-hero-overlay-registry"
+  },
+  "zone1_opener": {
+    "selector": ".opener__name[data-opener-title-mode]",
+    "canonical_class": "opener__name",
+    "max_width_px": 710,
+    "center_tolerance_px": 2,
+    "default_font_size_px": 44,
+    "semantic_two_line_height_ratio": 1.2,
+    "font_weight": "700",
+    "address_selector": ".heading__addr",
+    "address_font_size_px": 24,
+    "title_address_gap_px": 16,
+    "opener_content_gap_px": 48,
+    "allowed_modes": [
+      "single",
+      "semantic-two-line"
+    ],
+    "semantic_break_min_chars": 17,
+    "step_down_min_chars": 31,
+    "allowed_step_down_px": [
+      40,
+      38,
+      36
+    ],
+    "opener_content_gap_by_style": {
+      "modern": 160
+    }
+  },
+  "hero_soft_fade": {
+    "selector": ".hero::after",
+    "allowed_states": [
+      "enabled",
+      "disabled"
+    ],
+    "curve": "smoothstep-v1",
+    "height_min_px": 220,
+    "height_max_px": 280,
+    "alpha_stops": [
+      [
+        0,
+        0
+      ],
+      [
+        12.5,
+        0.043
+      ],
+      [
+        25,
+        0.156
+      ],
+      [
+        37.5,
+        0.316
+      ],
+      [
+        50,
+        0.5
+      ],
+      [
+        62.5,
+        0.684
+      ],
+      [
+        75,
+        0.844
+      ],
+      [
+        87.5,
+        0.957
+      ],
+      [
+        100,
+        1
+      ]
+    ]
+  },
+  "export_preview": {
+    "provenance": {
+      "version": 1,
+      "sidecar_suffix": ".provenance.json",
+      "producer": "scripts/export_poster.cjs",
+      "checker": "scripts/export_provenance.py",
+      "regression": "tests/test_export_provenance.py",
+      "required": true
+    },
+    "target_selector": ".poster",
+    "width_px": 790,
+    "forbid_targets": [
+      "body",
+      "html",
+      "fullPage"
+    ]
+  },
+  "module_boundaries": {
+    "required_ids": [
+      "hero-package",
+      "package-public",
+      "public-rooms",
+      "rooms-notice"
+    ],
+    "target_gap_px": 100,
+    "tolerance_px": 0.5
+  },
+  "content_provenance": {
+    "selector": ".poster",
+    "allowed_literals": [
+      "PUBLIC FACILITIES",
+      "住",
+      "食",
+      "享",
+      "行"
+    ]
+  },
+  "default_body_font_isolation": {
+    "selector": ".benefit__content,.rules,.body-center-540,.zone2-copy,.pa-style5__body,.room__meta,.notice-list .content",
+    "forbidden_font_family_fragments": [
+      "Sky Heart Clear Serif SC",
+      "Sky_Heart_Clear_Serif_SC"
+    ],
+    "allowed_poster_style": "default"
+  },
+  "rules": [
+    {
+      "id": "FP-TITLE-STATE-001",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator"
+      ],
+      "description": "Every rendered module declares standard or none title state before HTML."
+    },
+    {
+      "id": "FP-TITLE-DOM-002",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Standard module titles use the canonical CN and EN DOM and copy. The asset harness checks the actual DOM before browser rendering, so a Chrome failure cannot hide a missing component."
+    },
+    {
+      "id": "FP-TITLE-STYLE-003",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Canonical module-title typography and spacing are checked from browser computed styles."
+    },
+    {
+      "id": "FP-ZONE1-NO-EN-004",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Zone1 opener has no generic English module subtitle."
+    },
+    {
+      "id": "FP-PACKAGE-N-NO-TITLE-005",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "poster-validator"
+      ],
+      "description": "Package Layout N suppresses both CN and EN module title."
+    },
+    {
+      "id": "FP-ASSET-FAMILY-006",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-family-semantic-role-pass",
+        "package-family-class-only-fail",
+        "tests/test_modern_registration.py"
+      ],
+      "description": "Package price, benefits and rules use one source asset family whose capabilities are declared by explicit data-package-role markers; layout names and CSS class names cannot imply missing roles."
+    },
+    {
+      "id": "FP-VISUAL-CROP-007",
+      "level": "visual",
+      "checker": [
+        "human-visual"
+      ],
+      "description": "Human visual review covers image crop quality, overall color harmony, and cross-module transitions/whitespace/rhythm. An explicit user request to export or deliver the PNG constitutes approval; no separate per-item confirmation is required."
+    },
+    {
+      "id": "FP-HERO-TOPBAR-008",
+      "status": "superseded",
+      "superseded_by": "FP-HERO-COMPOSITION-033",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Legacy unregistered-layout fallback only: Hero topbar address copy and computed typography match the locked contract. HTML Layout06 may explicitly declare preflight.hero_topbar.mode=logo-only with an empty address, matching its registered logo-only asset; the rendered topbar must contain the logo and no address. Other layouts retain address checks."
+    },
+    {
+      "id": "FP-ZONE1-OPENER-009",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "zone1-opener-content-model-pass",
+        "zone1-opener-content-model-fail",
+        "test_public_opener_rules_are_retired_and_replaced",
+        "test_shared_opener_preflight_pass_and_missing_evidence_fail",
+        "test_public_opener_browser_pass_and_invalid_title_fail_both_styles",
+        "tests/test_modern_registration.py"
+      ],
+      "supersedes": [
+        "ZONE1-OPENER-ORIENTAL-BRACKET-014",
+        "PUBLIC-OPENER-DOM-001",
+        "PUBLIC-OPENER-TITLE-002",
+        "PUBLIC-OPENER-PARENTHETICAL-008",
+        "PUBLIC-OPENER-ADDRESS-003"
+      ],
+      "description": "Full-poster owns the Zone1 opener for both atomic Zone1 and bundled Public Area assets. Its title element must expose the canonical `opener__name` role and a canonical text-only content model: single-line titles contain no child elements, semantic two-line titles contain only one source-preserving br, and both reproduce data-opener-title-source without spacer nodes or invisible-character compensation. The component uses 44px by default, preserves semantic wrapping, remains actually centered inside 710px, and restricts 40/38/36px step-down to recorded measured overflow. Rendered opener addresses retain the canonical 24px size. Oriental source names containing a complete ASCII or Chinese parenthetical group anywhere omit decorative square brackets and data-oriental-title; names without a parenthetical group retain both. Computed pseudo-element content is checked after theme composition. In semantic-two-line mode the computed line-height is 1.2 times the actual font size (44px yields 52.8px); smaller approved font sizes retain the same ratio.",
+      "assert": {
+        "type": "zone1-opener-canonical-content",
+        "selector": ".opener__name",
+        "content_model": "canonical-text-v1"
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/SKILL.md",
+            "contains": [
+              "Opener 组件接口",
+              "canonical-text-v1"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "scripts/poster_render_validator.py",
+            "contains": [
+              "canonical text-only content model",
+              "spacer or decorative child elements",
+              "component box is not centered"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/run_regression_tests.py",
+          "cases": [
+            "zone1-opener-content-model-pass",
+            "zone1-opener-content-model-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-oriental-s1-double-landscape.html",
+            "contains": [
+              "data-opener-content-model=\"canonical-text-v1\""
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "FP-HERO-FADE-010",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "description": "Hero soft fade uses the approved smoothstep curve, allowed height range, and the exact poster ground endpoint."
+    },
+    {
+      "id": "FP-PNG-EXPORT-011",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "description": "Final PNG is captured from the .poster element and is exactly 790px wide; browser viewport gutters are forbidden."
+    },
+    {
+      "id": "FP-MODULE-SPACING-012",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Each real Package/Public/Rooms/Notice entry owns exactly 100px computed top padding and cannot be an empty spacer."
+    },
+    {
+      "id": "FP-TOURING-RUN-BINDING-013",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "regression"
+      ],
+      "description": "A Touring-generated Hero is bound to one independently validated version 2 run, selected result ID, frozen output hash, and the exact local file referenced by final HTML."
+    },
+    {
+      "id": "FP-MODULE-BOUNDARY-GAP-014",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Every adjacent full-poster module boundary renders exactly one 100px gap; tail padding or margin cannot stack with the next module entry spacing."
+    },
+    {
+      "id": "FP-ASSET-GRADIENT-STRUCTURE-015",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "description": "Theme adaptation may recolor gradients but cannot replace an asset gradient with a flat fill or a different gradient function/layer structure without a frozen property-level override."
+    },
+    {
+      "id": "FP-CONTENT-PROVENANCE-016",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "content-provenance-pass",
+        "content-provenance-extra-copy-fail",
+        "content-provenance-cross-module-fail"
+      ],
+      "description": "Every visible poster text node must derive from the corresponding module's frozen effective source literals (PDF baseline reconciled with subsequent explicit user messages in the same task), canonical module copy, preflight topbar/opener copy, or that module's explicit structural literal allowlist. Before final validation the agent reviews those user messages and updates existing field records with traceable instructions; unchanged fields retain the PDF baseline and the latest explicit instruction controls each amended field. Existing HTML, page content and assistant completion claims are not amendment authorization. A phrase occurring elsewhere in the PDF is not valid provenance; unauthorized cross-module reuse, summaries and invented copy are forbidden. Every rendered module has one unique data-copy-module root checked against integrity_contract.module_copy_contract."
+    },
+    {
+      "id": "FP-HERO-BITMAP-OCR-017",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "A finished Hero bitmap must pass OCR exact-match and position-band checks for its visible title, price and every visible highlight; hidden or overlaid HTML text is not evidence for baked bitmap content. Before freezing, reconcile hero_bitmap_ocr title/price/highlights with the PDF baseline and subsequent explicit user changes in the same task; the latest explicit field update wins. Do not infer authorization from the bitmap or assistant completion claims. Exact text inside its band but below the confidence threshold requires review, not a claim of wrong price or an automatic pass. Only this low-confidence case may use a field-specific human_reviews entry with confirmed:true, reviewer:user, scope:visible-text, exact text, current image_sha256, task_id, message_ref and user_quote; the agent verifies the actual same-task user message, not a generic export approval. Record accepted evidence separately as manual_matches. Changed image or field text invalidates the review. Wrong text, wrong position, empty OCR and execution failures remain blocking; other fields remain checked. Tests: tests/test_hero_final_price_review.py."
+    },
+    {
+      "id": "FP-INTEGRITY-CONTRACT-018",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "v2 plans bind source precedence, structured titles, static Zone2 layout markers and padding, field-scoped numeric edits, image ownership/uniqueness and narrowly scoped CSS overrides from source HTML before runtime code executes."
+    },
+    {
+      "id": "FP-VALIDATOR-EXECUTION-019",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "validator-execution-pass",
+        "validator-execution-missing-flag-fail",
+        "validator-execution-package-omitted-fail"
+      ],
+      "description": "Final harness validation must run with --run-validators; plans containing package assets must execute the package validator, and the browser render validator may not be skipped."
+    },
+    {
+      "id": "FP-ORIENTAL-TITLE-ACCENT-020",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "oriental-title-accent-pass.html",
+        "oriental-title-accent-fail.html"
+      ],
+      "description": "Oriental posters freeze one canonical 26×30 orange top-to-transparent title accent; every visible Package, Zone2, Rooms and Notice module title uses it centered behind the Chinese title, while Zone1 must not use it."
+    },
+    {
+      "id": "FP-ORIENTAL-TITLE-BRACKETS-021",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "oriental-title-accent-pass.html",
+        "oriental-title-brackets-fail.html",
+        "test_oriental_bracket_geometry.cjs"
+      ],
+      "description": "Oriental Package, Zone2, Rooms and Notice module titles render ASCII square brackets through the canonical theme while preserving canonical unbracketed source text; Zone1 narrative copy titles remain unbracketed. In single-store and exchange posters, every decorated opener and standard module title uses relative pseudo-elements offset upward by 0.06em with zero left/right margins; source-parenthesis and narrative-title exclusions remain unchanged."
+    },
+    {
+      "id": "FP-ORIENTAL-THEME-022",
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "oriental-title-accent-pass.html",
+        "oriental-theme-token-fail.html"
+      ],
+      "description": "Oriental posters freeze the canonical shared theme and Hero reference, declare the Oriental root variant, and expose the locked ink, heading, body, accent, line and paper tokens without changing non-Oriental posters."
+    },
+    {
+      "id": "FP-ORIENTAL-TITLE-FONT-023",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "oriental-title-accent-pass.html",
+        "oriental-title-font-fail.html"
+      ],
+      "description": "Every visible standard module title in an Oriental poster uses the canonical Songti family. Package Layout N and Zone1 remain governed by their no-standard-title states; the rule does not create missing titles."
+    },
+    {
+      "id": "FP-STANDARD-TITLE-FONT-024",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "standard-title-font-pass.html",
+        "standard-title-font-fail.html"
+      ],
+      "description": "Every visible standard module title in a non-Oriental poster uses the canonical Fliggy font family. Oriental posters remain governed by FP-ORIENTAL-TITLE-FONT-023."
+    },
+    {
+      "id": "FP-SINGLE-STORE-TITLE-FONT-025",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "single-store-title-font-pass.html",
+        "single-store-title-font-fail.html"
+      ],
+      "supersedes": [
+        "FP-STANDARD-TITLE-FONT-024",
+        "FP-ORIENTAL-TITLE-FONT-023"
+      ],
+      "description": "Every visible Package, Zone2, Rooms and Notice standard module title in a single-store full poster uses the canonical Songti family. An Oriental theme may add the canonical accent and brackets but does not change the title font family. Layouts with a contractually absent standard title remain absent. FliggyFont is reserved for Tongdui poster title systems."
+    },
+    {
+      "id": "FP-ORIENTAL-MODULE-COVERAGE-026",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "oriental-module-coverage-pass",
+        "oriental-module-coverage-section-fail",
+        "test_browser_optional_missing_and_default_cases"
+      ],
+      "description": "An Oriental full poster must pass complete rendered coverage for the modules required by the frozen modules[].id and integrity_contract.module_copy_contract. Each planned Package, Zone1, Zone2, Rooms or Notice module requires passed == total > 0. An unplanned and absent module is not-applicable, not a missing-module error; all actually rendered units still require canonical Oriental typography, color and geometry. Module presence is not inferred from output DOM or title visibility. Root declarations or a single Oriental opener are insufficient."
+    },
+    {
+      "id": "FP-ORIENTAL-SEMANTIC-VALIDATOR-027",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "oriental-semantic-validator-executed-pass",
+        "oriental-semantic-validator-missing-plan-fail",
+        "oriental-semantic-validator-incomplete-report-fail",
+        "test_report_scope_uses_plan_not_five_mandatory_modules",
+        "test_unplanned_rendered_bad_style_is_not_ignored"
+      ],
+      "description": "Oriental Package requires the selected layout's registered complete Oriental family, never a temporary base-asset-plus-components fallback. Zone2, Rooms and Notice use base assets with their Oriental semantic theme unless structure requires a dedicated asset; Zone1 S1 uses its registered Oriental structural asset. Every Oriental full-poster plan declares oriental-semantic. Harness and browser share the planned module scope from FP-ORIENTAL-MODULE-COVERAGE-026: require positive complete coverage for planned modules, allow absent unplanned modules, and reject incomplete coverage for any rendered module. The Harness records a separate executed result backed by a successful current browser run. This branch does not run for default-style plans."
+    },
+    {
+      "id": "FP-ZONE1-OPENER-SPACING-028",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "hardening-pass.html",
+        "hardening-fail-opener-spacing.html"
+      ],
+      "description": "Full-poster owns Zone1 opener spacing: title-to-address is 16px; address-to-first-content is 160px for the modern style and 48px otherwise. Preserve explicit user-approved project overrides.",
+      "assert": {
+        "type": "zone1-opener-spacing",
+        "selector": ".zone1-opener,.heading"
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "title-to-address",
+              "address-to-first-content"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "scripts/poster_render_validator.py",
+            "contains": [
+              "title-to-address gap",
+              "address-to-first-content gap"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/run_regression_tests.py",
+          "cases": [
+            "hardening-pass.html",
+            "hardening-fail-opener-spacing.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-VISIBLE-PARENTHESES-029",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "visible-parentheses-pass",
+        "visible-fullwidth-parentheses-fail",
+        "test_aria_hidden_parentheses_pass_and_fail",
+        "test_visible_entity_parentheses_fail",
+        "test_split_unpaired_and_duplicate_parentheses_fail"
+      ],
+      "description": "Visible full-poster copy uses paired ASCII parentheses `()` in both styles; fullwidth, duplicated and unpaired parentheses are forbidden. Join inline text fragments within their copy-module owner for pairing. The hidden attribute excludes source-evidence nodes, but aria-hidden alone never exempts visible parentheses.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "半角括号",
+              "隐藏"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "可见文案必须统一使用半角括号"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_generic_hardening.py",
+          "cases": [
+            "visible-parentheses-pass",
+            "visible-fullwidth-parentheses-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-DEFAULT-BODY-FONT-ISOLATION-030",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "default-body-font-isolation-pass",
+        "default-body-font-isolation-fail"
+      ],
+      "description": "A non-Oriental full poster must not compute any registered body-copy role with an Oriental-only font family. Shared geometry assets may not leak style-specific body typography into `poster_style.id=default`.",
+      "assert": {
+        "type": "default-body-font-isolation",
+        "selector_ref": "default_body_font_isolation.selector"
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "通用风格字体隔离",
+              "东方专用正文font-family"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "scripts/poster_render_validator.py",
+            "contains": [
+              "default body font isolation"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/run_regression_tests.py",
+          "cases": [
+            "default-body-font-isolation-pass",
+            "default-body-font-isolation-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-PACKAGE-ROUTE-RANK-031",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-ranked-candidates-pass",
+        "package-ranked-candidates-model-mismatch-fail",
+        "package-route-source-facts-missing-fail",
+        "package-assessment-object-format-fail",
+        "package-eligible-layouts-retired-fail",
+        "package-recommended-layout-retired-fail",
+        "package-assessment-status-retired-fail"
+      ],
+      "description": "Full Poster accepts source_facts_v2 as the sole Package route input and calls the Package v2 model during freeze to generate relation_signature, ranked_candidates, candidate_assessment and selected_layout. Legacy source_facts, price_room_binding, benefit_scope, container_relationship, eligible_layouts, recommended_layout, assessment status/priority and manually conflicting derived values are rejected.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "Package 路由只认一个来源",
+              "自动生成",
+              "status/priority",
+              "source_facts_v2"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "scripts/poster_asset_harness.py",
+            "contains": [
+              "materialize_package_routes",
+              "source_facts_v2 is required",
+              "priority is retired",
+              "package_route.selected_layout must equal package_family.layout"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/run_regression_tests.py",
+          "cases": [
+            "package-ranked-candidates-pass",
+            "package-ranked-candidates-model-mismatch-fail",
+            "package-route-source-facts-missing-fail",
+            "package-assessment-object-format-fail",
+            "package-eligible-layouts-retired-fail",
+            "package-recommended-layout-retired-fail",
+            "package-assessment-status-retired-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-PACKAGE-ROUTE-SELECTION-032",
+      "supersedes": [
+        "FP-PACKAGE-ROUTE-RANK-031"
+      ],
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-route-recorded-override-pass",
+        "package-route-unrecorded-override-fail",
+        "package-assessment-source-aware-pass"
+      ],
+      "description": "Full Poster delegates Package candidate derivation, source-aware assessment and selection to the shared Package v2 model. The first candidate is the default; selecting another compatible candidate requires a frozen selection_override with an allowed authority source, reason and quote. Package family layout must equal the resolved selection.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "selection_override",
+              "第一候选是默认",
+              "user-current-turn|full-poster-contract"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "scripts/poster_asset_harness.py",
+            "contains": [
+              "candidate_assessment_v2",
+              "selected_layout_v2",
+              "selection_override"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/run_regression_tests.py",
+          "cases": [
+            "package-route-recorded-override-pass",
+            "package-route-unrecorded-override-fail",
+            "package-assessment-source-aware-pass"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-HERO-COMPOSITION-033",
+      "supersedes": [
+        "FP-HERO-TOPBAR-008"
+      ],
+      "level": "hard",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "registered-hero-composition-pass",
+        "registered-hero-generic-topbar-fail",
+        "registered-hero-required-element-missing-fail",
+        "registered-hero-forbidden-element-present-fail",
+        "registered-hero-location-authorization-fail"
+      ],
+      "description": "Every registered Touring Hero layout resolves HTML element ownership from the canonical overlay registry. The frozen plan declares layout_id, composition_mode and optional variant; the final .hero root repeats the registered attributes and contains exactly the required HTML overlays while excluding forbidden generic or duplicated elements. The generic hero-topbar remains available only to unregistered fallback layouts.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "Hero 元素归属",
+              "hero-overlay",
+              "data-hero-layout-id"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "scripts/poster_asset_harness.py",
+            "contains": [
+              "hero_overlay_contract_errors",
+              "HERO_OVERLAY_REGISTRY",
+              "data-hero-composition-mode"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_hero_overlay_composition.py",
+          "cases": [
+            "registered-hero-composition-pass",
+            "registered-hero-generic-topbar-fail",
+            "registered-hero-required-element-missing-fail",
+            "registered-hero-forbidden-element-present-fail",
+            "registered-hero-location-authorization-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "FP-PUBLIC-PORTRAIT-STACK-034",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "The shared portrait-stack-1p2l atom preserves a 325x536 portrait, two 377x264 landscapes, 8px gaps and 710x536 bounds; its top-landscape composition adds a 710x400 image and an 8px gap. Optional image labels do not overflow.",
+      "regression_cases": [
+        "portrait-stack-pass",
+        "portrait-stack-gap-fail",
+        "portrait-stack-orientation-fail",
+        "top-portrait-stack-pass",
+        "top-portrait-stack-height-fail",
+        "portrait-stack-label-overflow-fail"
+      ],
+      "assert": {
+        "type": "public-portrait-stack",
+        "atom_selector": "[data-public-area-layout=\"portrait-stack-1p2l\"]",
+        "composition_selector": "[data-public-area-layout=\"top-landscape-portrait-stack-3l1p\"]",
+        "width": 710,
+        "portrait_width": 325,
+        "height": 536,
+        "landscape_width": 377,
+        "landscape_height": 264,
+        "gap": 8,
+        "top_height": 400
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "FP-PUBLIC-PORTRAIT-STACK-034",
+              "portrait-stack-1p2l"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "scripts/poster_render_validator.py",
+            "contains": [
+              "FP-PUBLIC-PORTRAIT-STACK-034",
+              "portrait stack geometry"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_portrait_stack.py",
+          "cases": [
+            "portrait-stack-pass",
+            "portrait-stack-gap-fail",
+            "portrait-stack-orientation-fail",
+            "top-portrait-stack-pass",
+            "top-portrait-stack-height-fail",
+            "portrait-stack-label-overflow-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/shared-portrait-stack-1p2l.html",
+            "contains": [
+              "portrait-stack-1p2l"
+            ]
+          },
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/shared-top-landscape-portrait-stack.html",
+            "contains": [
+              "top-landscape-portrait-stack-3l1p"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "FP-CONFIRMED-CHOICES-037",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Check each confirmed project style and each paragraph in its contracted section; never replace confirmed mapping from paragraph counts.",
+      "regression_cases": [
+        "scripts/tests/test_visual_roles.cjs"
+      ]
+    },
+    {
+      "id": "HERO-PHOTO-FIT-016",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Opt-in inset photo carriers cover the Hero width and reach its bottom, independently from guide decoration.",
+      "regression_cases": [
+        "scripts/tests/test_visual_roles.cjs"
+      ]
+    },
+    {
+      "id": "PACKAGE-L-GRADIENT-043",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout L gradient geometry stays canonical while project color tokens remain independent; keep 34px internal padding without negative margin compensation.",
+      "regression_cases": [
+        "scripts/tests/test_visual_roles.cjs"
+      ]
+    },
+    {
+      "id": "FP-FINAL-VISUAL-REVIEW-035",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "human-visual",
+        "regression"
+      ],
+      "description": "Final composed HTML requires current human visual review evidence for Hero height and subject relations, Zone1 crop/copy/component flow, and Modern Package C content-block centering and wrapping. Module changes invalidate related evidence; machine checks do not certify visual correctness and do not change PNG export policy.",
+      "regression_cases": [
+        "current-pass",
+        "missing-fail",
+        "module-change-fail",
+        "unrelated-change-pass",
+        "image-change-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/final-visual-review.md",
+            "contains": [
+              "FP-FINAL-VISUAL-REVIEW-035"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "scripts/final_visual_review.py",
+            "contains": [
+              "FP-FINAL-VISUAL-REVIEW-035",
+              "validate_final"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_final_visual_review.py",
+          "cases": [
+            "current-pass",
+            "missing-fail",
+            "module-change-fail",
+            "unrelated-change-pass",
+            "image-change-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "../hotel-poster-package/assets/modern/package-C-modern.html",
+            "contains": [
+              "max-content",
+              "justify-content:center",
+              "text-align:left"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "modern_style": {
+    "source": "https://www.figma.com/design/i62NbHF2d8yW8LfHbr9kth?node-id=1-139",
+    "zone1_opener": {
+      "default_font_size_px": 64,
+      "allowed_step_down_px": [
+        60,
+        56,
+        52,
+        48,
+        44,
+        40,
+        38,
+        36
+      ]
+    }
+  }
+}

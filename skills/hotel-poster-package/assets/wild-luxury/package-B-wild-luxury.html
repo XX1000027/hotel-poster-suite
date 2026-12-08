@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout B · 多行价房表 / 独立权益与规则</title>
+<style>
+  
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+
+
+  
+  .table{
+    margin:0 35px;
+    width:720px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .row{ display:flex; gap:8px; }
+
+  
+
+  
+  .row--head{ height:65px; }
+  .cell--price-head, .cell--room-head{
+    background:rgba(255,208,139,0.3);
+    border-radius:10px;
+    width:356px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .cell--price-head h3, .cell--room-head h3{
+    font:700 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    color:#130808;
+  }
+
+  
+  .row--data{ height:77px; }
+  
+  .cell--price, .cell--room{
+    background:#fff8ed;
+    border-radius:10px;
+    width:356px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  
+  .cell--price p{
+    display:inline-flex;
+    align-items:flex-end;
+    gap:6px;
+    font:400 24px/1 "PingFang SC",sans-serif;
+    color:#130808;
+    text-align:center;
+  }
+  .cell--price .lab{
+    display:block;
+    line-height:1;
+  }
+  .cell--price .num{
+    display:block;
+    font:700 35px/.88 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#a8754a;  
+    letter-spacing:0.7px;
+    transform:translateY(1px);
+  }
+
+  
+  .cell--room p{
+    font:400 24px/1.4 "PingFang SC",sans-serif;
+    color:#130808;
+    text-align:center;
+  }
+
+  
+  .combined-block{
+    margin:24px 35px 0;
+    width:720px;
+    background:linear-gradient(180deg,
+      rgba(252,235,210,0.2)  0%,
+      rgba(255,241,220,0)   100%);
+    border-radius:10px;
+    padding:36px 0 0;        
+  }
+
+  
+  .benefits-header{
+    text-align:center;
+    margin-bottom:32px;
+    padding:0 50px;          
+  }
+  .benefits-header h3{
+    font:700 32px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#130808;
+  }
+
+  
+  .benefits{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+    padding:0 50px;          
+  }
+  .benefit{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+    color:#130808;
+    
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    
+    font-weight:600;
+    flex-shrink:0;
+  }
+  .benefit__content{
+    flex:1;
+    min-width:0;
+  }
+  .benefit__content > div + div{
+    margin-top:12px;
+  }
+
+  
+  .rules{
+    margin-top:36px;
+    background:#fff8ed;
+    border-radius:10px;
+    padding:26px 50px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    color:#130808;
+    
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  
+  .rule{
+    display:flex;
+    align-items:baseline;
+  }
+  .rule__bullet{
+    flex-shrink:0;
+    margin-right:6px;
+  }
+  .rule__key{
+    flex-shrink:0;
+  }
+  .rule__value{
+    flex:1;
+    min-width:0;
+  }
+</style>
+<style>
+.poster[data-style-variant="wild-luxury"] .package-section .cell--price-head,.poster[data-style-variant="wild-luxury"] .package-section .cell--room-head{background:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65))}
+.poster[data-style-variant="wild-luxury"] .package-section .cell--price-head h3,.poster[data-style-variant="wild-luxury"] .package-section .cell--room-head h3{color:#fff}
+.poster[data-style-variant="wild-luxury"] .package-section .cell--price,.poster[data-style-variant="wild-luxury"] .package-section .cell--room,.poster[data-style-variant="wild-luxury"] .package-section .rules{background:#fffbf2}
+.poster[data-style-variant="wild-luxury"] .package-section .combined-block{background:linear-gradient(180deg,rgba(255,251,242,.8),rgba(255,251,242,0))}
+.poster[data-style-variant="wild-luxury"] .package-section :is(.cell--price p,.cell--room p,.benefit,.rules,.benefits-header h3){color:#344c43}
+.poster[data-style-variant="wild-luxury"] .package-section .cell--price .num{color:#8fcb45}
+.poster[data-style-variant="wild-luxury"] .package-section .benefit__tag{color:#8fcb45}
+.poster[data-style-variant="wild-luxury"] .package-section .benefit__word{color:#133a20}
+.poster[data-style-variant="wild-luxury"] .package-section .benefits-header h3{font-family:WildFliggy,'PingFang SC',sans-serif;color:#133a20}
+.poster[data-style-variant="wild-luxury"] .package-section .rule__key{font-size:27px;font-weight:600;color:#133a20}
+.poster[data-style-variant="wild-luxury"] .package-section .rule__value,.poster[data-style-variant="wild-luxury"] .package-section .rule__value *{font-weight:400}
+
+
+.poster[data-style-variant="wild-luxury"] .package-section .table{gap:0;border:1.5px solid #344c43;border-radius:12px;overflow:hidden}
+.poster[data-style-variant="wild-luxury"] .package-section .table .row{gap:0}
+.poster[data-style-variant="wild-luxury"] .package-section .table .row>div{width:50%;border-radius:0}
+.poster[data-style-variant="wild-luxury"] .package-section .table .row--head{background:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65))}
+.poster[data-style-variant="wild-luxury"] .package-section .table .row--head>div{background:transparent}
+.poster[data-style-variant="wild-luxury"] .package-section .table .row--data+.row--data{border-top:1px solid rgba(52,76,67,.3)}
+.poster[data-style-variant="wild-luxury"] .package-section .table .cell--room{border-left:1px solid rgba(52,76,67,.3)}
+
+@font-face{font-family:WildPackageJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+.poster[data-style-variant="wild-luxury"] .package-section .table .row--head{height:79px}
+.poster[data-style-variant="wild-luxury"] .package-section .combined-block{background:none;padding:0}
+.poster[data-style-variant="wild-luxury"] .package-section .benefits-section{border:1.5px solid #344c43;border-radius:12px;background:#fffbf2;padding:36px 0}
+.poster[data-style-variant="wild-luxury"] .package-section .rules{border:1.5px solid #344c43;border-radius:12px;background:#fffbf2;margin-top:24px;font:400 25px/35px 'PingFang SC',sans-serif;gap:14.25px;color:#032c13}
+.poster[data-style-variant="wild-luxury"] .package-section .rule{align-items:flex-start}
+.poster[data-style-variant="wild-luxury"] .package-section .rule__key{font:27px/35px WildPackageJun,sans-serif;color:#032c13}
+.poster[data-style-variant="wild-luxury"] .package-section .rule__value{font:400 25px/35px 'PingFang SC',sans-serif;color:#032c13}
+.poster[data-style-variant="wild-luxury"] .package-section .rule__bullet{display:none}
+
+
+.poster[data-style-variant="wild-luxury"] .package-section>.rules{background:transparent;border:0;border-radius:0;width:720px;margin:24px 35px 0;padding:0 50px}
+
+.poster[data-style-variant="wild-luxury"] .package-section>.rules{padding-left:12px}
+</style><link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury"><section class="package-section" data-benefits-state="present" data-package-family="B-wild-luxury" data-package-group="main" data-package-style="wild-luxury" data-rules-state="present">
+<!-- 章节标题 -->
+
+<!-- 表格区 -->
+<section class="table" data-package-role="price-room">
+<div class="row row--head">
+<div class="cell--price-head"><h3>价格</h3></div>
+<div class="cell--room-head"><h3>房型</h3></div>
+</div>
+<div class="row row--data">
+<div class="cell--price"><p><span class="lab">1晚</span><span class="num">688</span><span class="lab">元起</span></p></div>
+<div class="cell--room"><p>田园景观大床房、庭院双床房</p></div>
+</div>
+<div class="row row--data">
+<div class="cell--price"><p><span class="lab">2晚</span><span class="num">1888</span><span class="lab">元起</span></p></div>
+<div class="cell--room"><p>庭院榻榻米双床房</p></div>
+</div>
+<div class="row row--data">
+<div class="cell--price"><p><span class="lab">2晚</span><span class="num">2998</span><span class="lab">元起</span></p></div>
+<div class="cell--room"><p>山行轻奢榻榻米双床房</p></div>
+</div>
+</section>
+<!-- 权益 + 规则 联合模块 -->
+<section class="combined-block"><div class="benefits-section"><header class="benefits-header">
+<h3>共享权益</h3>
+</header><div class="benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">住</span>」</span>
+<div class="benefit__content">根据购买套餐选择指定房型入住1间1-2晚</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">食</span>」</span>
+<div class="benefit__content">
+<div>早餐2份/天</div>
+<div>离店伴手礼（仅2晚套餐享受）</div>
+<div>双人下午茶与指定小吃一份（仅2998套餐享受）</div>
+</div>
+</div>
+</div></div>
+
+
+
+</section><div class="rules" data-package-role="rules">
+<div class="rule">
+<span class="rule__bullet">●</span>
+<span class="rule__key">有效使用日期：</span>
+<span class="rule__value">即日起 - 2026/12/31</span>
+</div>
+<div class="rule">
+<span class="rule__bullet">●</span>
+<span class="rule__key">加价政策：</span>
+<span class="rule__value">周末清明端午中秋不加价！</span>
+</div>
+<div class="rule">
+<span class="rule__bullet">●</span>
+<span class="rule__key">不可用日期：</span>
+<span class="rule__value">五一 2026/5/1-5/4、国庆 2026/10/1-10/6</span>
+</div>
+</div>
+</section></div>
+</body>
+</html>

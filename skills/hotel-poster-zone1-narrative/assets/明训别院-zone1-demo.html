@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>明训别院·zone1 demo (居中式文段 + 多layout)</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+.poster{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18);overflow:hidden}
+.gongqu{padding:0 40px}
+
+/* zone1 section */
+.z1-sec{position:relative;margin-bottom:64px}
+.z1-sec:last-child{margin-bottom:0}
+
+/* ============================================================
+   居中式文段 (cite Frame 71, figma 570:61)
+   标题: Songti SC Medium 32px, 居中, white-space:nowrap
+   body: PingFang SC Regular 24px/1.6, 居中, 固定宽 540px
+   间距: 标题→body 16px, 图→文 26px
+   ============================================================ */
+.sec-center{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.sec-center .title{font:500 32px/1 "Songti SC","STSongti-SC-Black",serif;color:#3a2818;white-space:nowrap}
+.sec-center .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;width:540px}
+
+/* ============================================================
+   图片 Layout: 上1下2 (Frame 4)
+   上排全宽 710×380 + 下排 2 等分 349×220, gap:12
+   ============================================================ */
+.layout-1t2b{display:flex;flex-direction:column;gap:12px}
+.layout-1t2b .top{width:710px;height:380px;overflow:hidden}
+.layout-1t2b .top img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-1t2b .bottom{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.layout-1t2b .bottom .ph{height:220px;overflow:hidden}
+.layout-1t2b .bottom .ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ============================================================
+   图片 Layout: 上2下1 (Frame 3)
+   上排 2 图 349×250, gap:12 + 下排全宽 710×380
+   ============================================================ */
+.layout-2t1b{display:flex;flex-direction:column;gap:12px}
+.layout-2t1b .top{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.layout-2t1b .top .ph{height:250px;overflow:hidden}
+.layout-2t1b .top .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-2t1b .bottom{width:710px;height:380px;overflow:hidden}
+.layout-2t1b .bottom img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ============================================================
+   图片 Layout: 五图拼贴 (Frame 2)
+   左列(221w: 248h+140h) + 中竖(244w: 400h) + 右列(221w: 140h+248h)
+   gap:12, 总高400
+   用 3 列 CSS grid + 子项绝对定位高度控制
+   ============================================================ */
+.layout-5mosaic{position:relative;width:710px;height:400px}
+.layout-5mosaic .ph{position:absolute;overflow:hidden}
+.layout-5mosaic .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-5mosaic .ph-lt{left:0;top:0;width:221px;height:248px}
+.layout-5mosaic .ph-lb{left:0;top:260px;width:221px;height:140px}
+.layout-5mosaic .ph-center{left:233px;top:0;width:244px;height:400px}
+.layout-5mosaic .ph-rt{left:489px;top:0;width:221px;height:140px}
+.layout-5mosaic .ph-rb{left:489px;top:152px;width:221px;height:248px}
+
+/* ============================================================
+   图片 Layout: triple 竖图横排
+   3列等分×350, gap:16（710 宽内由 grid 均分）
+   ============================================================ */
+.layout-triple{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.layout-triple .ph{height:350px;overflow:hidden}
+.layout-triple .ph img{width:100%;height:100%;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <section class="gongqu">
+
+    <!-- Section 1: 三百年清代徽宅 — 3张横图 → 上1下2 layout -->
+    <div class="z1-sec">
+      <div class="layout-1t2b">
+        <div class="top"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC02728.png" alt=""></div>
+        <div class="bottom">
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC03118.png" alt=""></div>
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC04784-编辑.png" alt=""></div>
+        </div>
+      </div>
+      <div class="sec-center">
+        <div class="title">三百年清代徽宅</div>
+        <div class="body">淋漓尽致展现中式美学<br>枕山面水，门口几棵百年老树，恬静雅淡</div>
+      </div>
+    </div>
+
+    <!-- Section 2: 汉服体验写真 — 5张混合 → 五图拼贴 layout -->
+    <div class="z1-sec">
+      <div class="layout-5mosaic">
+        <div class="ph ph-lt"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/南门/DSC03303.png" alt=""></div>
+        <div class="ph ph-lb"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/南门/DSC03519-HDR-编辑-编辑.png" alt=""></div>
+        <div class="ph ph-center"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/南门/DSC03312.png" alt=""></div>
+        <div class="ph ph-rt"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/南门/DSC04281-编辑.png" alt=""></div>
+        <div class="ph ph-rb"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/南门/DSC03378.png" alt=""></div>
+      </div>
+      <div class="sec-center">
+        <div class="title">汉服体验写真</div>
+        <div class="body">感受穿越时代的对望<br>梦里梦外，水云一方，轻拥小村庄</div>
+      </div>
+    </div>
+
+    <!-- Section 3: 七八十年代旧发电站改造 — 3张横图 → 上2下1 layout -->
+    <div class="z1-sec">
+      <div class="layout-2t1b">
+        <div class="top">
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/源/DSC02550-编辑.png" alt=""></div>
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/源/DSCF1222-编辑.png" alt=""></div>
+        </div>
+        <div class="bottom"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/源/DSCF1241-HDR-编辑.png" alt=""></div>
+      </div>
+      <div class="sec-center">
+        <div class="title">七八十年代旧发电站改造</div>
+        <div class="body">坐山望水，林山环绕<br>山川河流、春桐秋桕，四季景色各有不同</div>
+      </div>
+    </div>
+
+    <!-- Section 4: 黑松露精品民宿奖 — 3张竖图 → triple横排 layout -->
+    <div class="z1-sec">
+      <div class="layout-triple">
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/归/DSC02171-编辑.png" alt=""></div>
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/归/DSC02197-编辑.png" alt=""></div>
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/归/DSC02692-编辑.png" alt=""></div>
+      </div>
+      <div class="sec-center">
+        <div class="title">黑松露精品民宿奖</div>
+        <div class="body">日式原木极简风，大片留白，以森系原木点缀<br>旨在让每位住客感受大自然的风景本身</div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+</body>
+</html>

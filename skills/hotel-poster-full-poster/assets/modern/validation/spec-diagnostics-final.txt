@@ -1,0 +1,25 @@
+[FAIL] zone1-modern: output adds unplanned selector .f3c .top for reused asset classes; declare an exact property-level override or restore the asset selector closure
+[FAIL] zone1-modern: output adds unplanned selector .f3c .bottom for reused asset classes; declare an exact property-level override or restore the asset selector closure
+[FAIL] zone2-modern: output adds unplanned selector .layout-1t2b .top for reused asset classes; declare an exact property-level override or restore the asset selector closure
+[FAIL] zone2-modern: output adds unplanned selector .layout-1t2b .bottom for reused asset classes; declare an exact property-level override or restore the asset selector closure
+[FAIL] zone2-modern: output adds unplanned selector .layout-1t2b .bottom .ph for reused asset classes; declare an exact property-level override or restore the asset selector closure
+[FAIL] module validator failed: zone2: === zone2 | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===
+❌ zone2 缺板块标题；完整输出必须有 `.z2__title` / `.pub__facility-title` 等标题结构，纯几何 asset 除外。
+[FAIL] module validator failed: rooms: === rooms | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===
+❌ rooms 使用了 `<img>`；按规则必须用 `div + background-image`。
+[FAIL] module validator failed: full-poster: === full-poster | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===
+❌ full-poster `notice-section` 未检测到 100px 顶部模块间距；Rooms→Notice / Notice 模块入口 应由该模块入口 padding-top 承载。
+❌ full-poster 检测到 zone2/设施内容但缺 zone2 板块标题；完整海报中 zone2 不能裸露设施图。
+[FAIL] poster validator failed or did not complete: ⚠️⚠️⚠️ hotel-poster validator 发现 8 处违规 (file: /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html):
+
+⚠️ section title "民宿介绍" 不在标准化集合 ({'套餐详情', '购买须知', '公区介绍', '房型介绍'}) (cite [[full-poster SKILL § 5]])
+⚠️ hero→pkg 100 间距未验证（pattern 没找到，可能不合规）
+⚠️ pkg→公区 100 间距未验证（pattern 没找到，可能不合规）
+⚠️ 公区→rooms 100 间距未验证（pattern 没找到，可能不合规）
+⚠️ 模块顺序不对 (got ['pkg-section', 'gongqu-section', 'rooms-section', 'notice-section'], expected ['hero', 'pkg-section', 'gongqu-section', 'rooms-section', 'notice-section']) — hero prompt-only 时允许从 pkg 开始，否则必须 hero→pkg→公区→rooms→notice
+⚠️ section title "房型介绍" 缺 EN 副标 "ROOM SELECTION" — 必须紧跟 `<div class="section-title__en">ROOM SELECTION</div>` (cite full-poster § 5, 2026-05-22 用户规定)
+⚠️ section title "购买须知" 缺 EN 副标 "RESERVATION TERMS" — 必须紧跟 `<div class="section-title__en">RESERVATION TERMS</div>` (cite full-poster § 5, 2026-05-22 用户规定)
+❌ 缺失 DECISION LOG 注释: ['hero', 'package', 'gongqu', 'rooms'] — 每个 module 必须在 HTML 写 `<!-- DECISION: {module} = Layout {X} | signal: {wireframe特征} | cite: {SKILL § N} -->` 证明走了决策表 (anti-inertia bias, cite full-poster § 0 Step 4)
+
+请立即修复违规再交付。cite [[feedback-must-reread-before-generating]] / [[feedback-must-audit-after-generating]]。
+[FAIL] render validator failed: [FAIL:environment] probe-report: Chrome completed without producing the embedded render report

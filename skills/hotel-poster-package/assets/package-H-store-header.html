@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Package Layout H-STORE-HEADER — 门店名 header + 房型|价格二栏</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#ebe8e1}
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  padding:24px 0;
+  font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+.poster{
+  --pkg-heading:#5b4134;
+  --pkg-accent:#c67a2e;
+  --pkg-stroke:#5b4134;
+  --pkg-inner-stroke:rgba(91,65,52,.22);
+  --pkg-soft:rgba(91,65,52,.06);
+  width:790px;
+  background:#faf8f3;
+  color:var(--pkg-heading);
+  box-shadow:0 12px 48px rgba(43,31,24,.16);
+  padding:52px 0 64px;
+}
+.section-title{
+  text-align:center;
+  margin-bottom:48px;
+}
+.section-title__en{
+  font:400 20px/1 Helvetica,Arial,sans-serif;
+  color:rgba(91,65,52,.24);
+  letter-spacing:.08em;
+}
+.section-title h2{
+  margin-top:14px;
+  font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+  color:var(--pkg-heading);
+}
+
+.pkg-section{padding:0 40px}
+.pkg-group+.pkg-group{margin-top:28px}
+
+.pkg-card{
+  width:710px;
+  border:1px solid var(--pkg-stroke);
+  border-radius:12px;
+  overflow:hidden;
+  background:#fff;
+}
+.pkg-card__head{
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px 24px;
+  background:var(--pkg-heading);
+}
+.pkg-card__head-title{
+  max-width:100%;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  font:700 31px/1.2 "Songti SC","STSong",serif;
+  color:#fff;
+  text-align:center;
+}
+.pkg-card__head-title--long{
+  font-size:26px;
+}
+
+.pkg-card__price-text{
+  display:inline-flex;
+  align-items:flex-end;
+  color:var(--pkg-heading);
+  white-space:nowrap;
+}
+.pkg-card__price-lab,
+.pkg-card__price-unit{
+  display:block;
+  font:400 28px/1 "PingFang SC",sans-serif;
+}
+.pkg-card__price-lab{
+  margin-right:6px;
+  transform:translateY(-7px);
+}
+.pkg-card__price-unit{margin-left:6px}
+.pkg-card__price-num{
+  display:block;
+  font:700 48px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+  color:var(--pkg-accent);
+  transform:translateY(-7px);
+}
+.pkg-card__price-unit{transform:translateY(-7px)}
+
+.pkg-card__row{
+  display:flex;
+  height:112px;
+  border-top:1px solid var(--pkg-inner-stroke);
+}
+.pkg-card__room-col{
+  width:371px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px 22px;
+  border-right:1px solid var(--pkg-inner-stroke);
+  background:#fff;
+}
+.pkg-card__room{
+  font:400 28px/1.32 "PingFang SC",sans-serif;
+  text-align:center;
+}
+.pkg-card__room .room-part{white-space:nowrap}
+.pkg-card__price-col{
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px 20px;
+  background:#fff;
+}
+
+.pkg-benefits{
+  border-top:1px solid var(--pkg-inner-stroke);
+  padding:22px 24px 24px;
+}
+.benefits{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+.benefit{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  color:var(--pkg-heading);
+  font:400 24px/1.5 "PingFang SC",sans-serif;
+}
+.benefit__tag{
+  flex-shrink:0;
+  font-weight:600;
+  color:var(--pkg-accent);
+}
+.benefit__items{
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.benefit__paren,
+.rule__paren{
+  color:inherit;
+  font-size:inherit;
+  font-weight:500;
+}
+
+.combined-block{
+  margin:36px 40px 0;
+  padding:30px 28px 28px;
+  background:#fff;
+  border:1px solid var(--pkg-stroke);
+  border-radius:12px;
+}
+.combined-title{
+  margin-bottom:24px;
+  font:700 28px/1 "Songti SC","STSong",serif;
+  color:var(--pkg-heading);
+  text-align:center;
+}
+.rules{
+  margin:32px 40px 0;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  color:var(--pkg-heading);
+  font:400 24px/1.5 "PingFang SC",sans-serif;
+}
+.rule{
+  display:flex;
+  align-items:flex-start;
+}
+.rule__key{
+  flex-shrink:0;
+  font-weight:600;
+}
+.rule__value{
+  flex:1;
+  min-width:0;
+}
+
+.decision-log{
+  margin:30px 40px 0;
+  color:rgba(91,65,52,.56);
+  font:400 18px/1.5 "PingFang SC",sans-serif;
+}
+</style>
+</head>
+<body>
+<main class="poster">
+  <header class="section-title">
+    <div class="section-title__en">PACKAGE DEMO</div>
+    <h2>套餐详情</h2>
+  </header>
+
+  <!-- ASSET-SOURCE: /__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-H-store-header.html | reused: H-STORE-HEADER 门店名header、二栏房型|价格、卡内专属权益、卡外通用权益/规则结构 | adapted: canonical asset sample for 门店header型线框 -->
+  <section class="pkg-section">
+    <article class="pkg-group">
+      <div class="pkg-card" data-package-role="price-room">
+        <div class="pkg-card__head">
+          <div class="pkg-card__head-title">明训别院·婺源明训堂</div>
+        </div>
+        <div class="pkg-card__row">
+          <div class="pkg-card__room-col">
+            <div class="pkg-card__room"><span class="room-part">耕读文化·古典大/</span><wbr><span class="room-part">双床房</span></div>
+          </div>
+          <div class="pkg-card__price-col">
+            <div class="pkg-card__price-text">
+              <span class="pkg-card__price-lab">3天2晚</span>
+              <span class="pkg-card__price-num">598</span>
+              <span class="pkg-card__price-unit">元</span>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-benefits" data-package-role="benefits">
+          <div class="benefits">
+            <div class="benefit">
+              <span class="benefit__tag">[食]</span>
+              <div class="benefit__items">
+                <div>非遗米酒</div>
+              </div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[享]</span>
+              <div class="benefit__items">
+                <div>思溪延村景区门票2张</div>
+                <div>店内旗袍汉服体验</div>
+                <div>婺源站接站服务1次</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="pkg-group">
+      <div class="pkg-card">
+        <div class="pkg-card__head">
+          <div class="pkg-card__head-title pkg-card__head-title--long">明训别院·婺源在山野Villa轻奢度假空间</div>
+        </div>
+        <div class="pkg-card__row">
+          <div class="pkg-card__room-col">
+            <div class="pkg-card__room"><span class="room-part">时树双床/</span><wbr><span class="room-part">竹隐大床</span></div>
+          </div>
+          <div class="pkg-card__price-col">
+            <div class="pkg-card__price-text">
+              <span class="pkg-card__price-lab">3天2晚</span>
+              <span class="pkg-card__price-num">798</span>
+              <span class="pkg-card__price-unit">元</span>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-benefits">
+          <div class="benefits">
+            <div class="benefit">
+              <span class="benefit__tag">[食]</span>
+              <div class="benefit__items">
+                <div>婺源特色粉蒸鱼</div>
+              </div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[享]</span>
+              <div class="benefit__items">
+                <div>营地天幕、夜晚篝火、露天电影体验</div>
+                <div>百年徽派官宅云水谣参观、汉服体验</div>
+                <div>店内时令活动<span class="benefit__paren">(夏溯溪玩水、秋徒步赏秋等)</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="pkg-group">
+      <div class="pkg-card">
+        <div class="pkg-card__head">
+          <div class="pkg-card__head-title">明训别院·婺源云水谣</div>
+        </div>
+        <div class="pkg-card__row">
+          <div class="pkg-card__room-col">
+            <div class="pkg-card__room"><span class="room-part">诗礼文化·全景大床房/</span><wbr><span class="room-part">古典贵宾大床房</span></div>
+          </div>
+          <div class="pkg-card__price-col">
+            <div class="pkg-card__price-text">
+              <span class="pkg-card__price-lab">3天2晚</span>
+              <span class="pkg-card__price-num">1588</span>
+              <span class="pkg-card__price-unit">元</span>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-benefits">
+          <div class="benefits">
+            <div class="benefit">
+              <span class="benefit__tag">[食]</span>
+              <div class="benefit__items">
+                <div>特色酒糟鱼菜品+非遗米酒</div>
+                <div>双人营养手作早餐</div>
+                <div>客房甄选挂耳咖啡+婺源茶叶</div>
+              </div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[享]</span>
+              <div class="benefit__items">
+                <div>夜晚篝火、露天电影体验</div>
+                <div>古宅汉服跟拍写真</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="combined-block">
+    <div class="combined-title">通用权益</div>
+    <div class="benefits">
+      <div class="benefit">
+        <span class="benefit__tag">[食]</span>
+        <div class="benefit__items">
+          <div>双人营养早餐</div>
+          <div>精致下午茶+欢迎水果1份</div>
+        </div>
+      </div>
+      <div class="benefit">
+        <span class="benefit__tag">[享]</span>
+        <div class="benefit__items">
+          <div>咖啡馆8折优惠券</div>
+          <div>免费停车场</div>
+          <div>贴心管家服务</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="rules" data-package-role="rules">
+    <div class="rule">
+      <span class="rule__key">可使用日期：</span>
+      <span class="rule__value">即日起-2025/12/31</span>
+    </div>
+    <div class="rule">
+      <span class="rule__key">加价政策：</span>
+      <span class="rule__value">周五周六不加价；明训堂/在山野：法定节假日、油菜花旺季<span class="rule__paren">(3.15-4.6)</span>、晒秋旺季<span class="rule__paren">(10.8-11.20)</span>加价200元/间夜；云水谣：法定节假日、油菜花旺季<span class="rule__paren">(3.15-4.6)</span>、晒秋旺季<span class="rule__paren">(10.8-11.20)</span>加价300元/间夜；法定节假日：清明<span class="rule__paren">(2026/4/4-4/6)</span>、五一<span class="rule__paren">(2026/5/1-5/4)</span>、端午<span class="rule__paren">(2026/6/18-6/20)</span>、国庆<span class="rule__paren">(2026/10/1-10/6)</span>。</span>
+    </div>
+  </section>
+
+  <div class="decision-log">DECISION LOG：按参考结构收齐：header 只放完整门店名；第二层左侧直接放房型名，右侧直接放价格组，中间只保留结构分隔线，不新增任何线框外文字。</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,13 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+@font-face{font-family:ChillDINGothic;src:url('authoring-reference/fonts/ChillDINGothicVF.ttf')}
+html,body{background:#dce5d8}.poster{box-shadow:none;--pkg-stroke:#344c43;--pkg-head-bg:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65) 100%);--pkg-head-text:#fff;--pkg-heading:#344c43;--pkg-accent:#8fcb45}
+.compact-card,.compact-card__prices{background:#fffbf2}.compact-card__title{font-family:ChillDINGothic,sans-serif;font-weight:400}
+.shared-benefit-block{background:linear-gradient(180deg,#fffbf2 35.99%,rgba(255,251,242,.1) 101.72%)}
+.shared-benefit__tag{font:400 26px/36px WildSemi,sans-serif;color:#8fcb45}.shared-benefit__tag .accent{font:400 26px/36px WildJun,sans-serif;color:#032c13}
+.shared-rules{border-color:rgba(52,76,67,.3);font:400 25px/35px 'PingFang SC',sans-serif;color:#032c13}.shared-rule__key{font:27px/35px WildJun,sans-serif}.shared-rule__value{font-weight:400}
+
+/* User-approved left alignment: category above copy, visible opening bracket aligned with rules. */
+.shared-benefit{flex-direction:column;align-items:flex-start;gap:12px}
+.shared-benefit__content{width:100%}
+.shared-benefit__tag{margin-left:-.61em}

@@ -1,0 +1,633 @@
+{
+  "schemaVersion": "2026-06-22",
+  "source": {
+    "figmaFileKey": "FVeGQSPiEWcSaenaawgsuq",
+    "figmaPage": "独立模版",
+    "figmaFrames": {
+      "p1": "226:372",
+      "p2": "226:373",
+      "p3": "226:374",
+      "p4": "226:375",
+      "p5": "226:133",
+      "p6": "226:376",
+      "p7": "226:377",
+      "p8": "226:378",
+      "p9": "226:344",
+      "p10": "237:20",
+      "p11": "259:2"
+    }
+  },
+  "assetStrategy": {
+    "styleSource": "poster_style",
+    "structureSource": "html",
+    "routingContract": "json",
+    "rule": "先用文案结构匹配 category/layout，再通过 baseFamilyAssets 读取该 layout 唯一对应的 HTML asset 复刻结构和设计手法。layout 不按视觉变体分类；字体、颜色、明暗、品牌气质由所属完整海报风格统一决定。A/B/C/D/E/F/G/H/H-STORE-HEADER/I/I-destination/J/K/L/M/N 每个 layout 的 section/card/block/row 都可按线框渲染 1-N 个，asset 示例数量不是使用门槛。HTML 不承载最终视觉风格，JSON 不承载精确排版。"
+  },
+  "baseFamilyAssets": {
+    "A": "package-A-yuemushan.html",
+    "B": "package-B-qiuye.html",
+    "C": "package-C-feizhu.html",
+    "D": "package-D-changxing.html",
+    "E": "package-E-shanxuepan.html",
+    "F": "package-F-wangshanxue.html",
+    "G": "package-G-conglaiman.html",
+    "H": "package-H-heikuang.html",
+    "H-STORE-HEADER": "package-H-store-header.html",
+    "I": "package-I-region.html",
+    "I-DESTINATION": "package-I-destination.html",
+    "J": "package-J-compact-price.html",
+    "K": "package-K-store-benefits-split.html",
+    "L": "package-L-p10-single-price-roomlist.html",
+    "M": "package-M-p11-side-benefits.html",
+    "N": "package-N-dense-exchange-split.html",
+    "O": "package-O-room-benefits-table.html"
+  },
+  "layoutStyleRestrictions": {"O": ["modern"]},
+  "styleVariants": {
+    "wild-luxury": {
+      "triggers": [
+        "野奢套餐",
+        "野奢风格套餐",
+        "野奢海报"
+      ],
+      "reference": "../references/wild-luxury-package-style.md",
+      "approvedFamilyAssets": {
+        "H-STORE-HEADER": "wild-luxury/package-H-store-header-wild-luxury.html",
+        "B": "wild-luxury/package-B-wild-luxury.html",
+        "A": "wild-luxury/package-A-wild-luxury.html",
+        "C": "wild-luxury/package-C-wild-luxury.html",
+        "D": "wild-luxury/package-D-wild-luxury.html",
+        "E": "wild-luxury/package-E-wild-luxury.html",
+        "F": "wild-luxury/package-F-wild-luxury.html",
+        "G": "wild-luxury/package-G-wild-luxury.html",
+        "H": "wild-luxury/package-H-wild-luxury.html",
+        "J": "wild-luxury/package-J-wild-luxury.html",
+        "L": "wild-luxury/package-L-wild-luxury.html",
+        "M": "wild-luxury/package-M-wild-luxury.html",
+        "N": "wild-luxury/package-N-wild-luxury.html",
+        "K": "wild-luxury/package-K-wild-luxury.html"
+      },
+      "appliesAfterLayoutRouting": true,
+      "standaloneBenefitsAsset": false,
+      "rule": "先按文案结构选layout，再复用同layout完整野奢family；缺少时在实际任务内适配、验证并登记，不强制套H，也不预先铺满所有layout。",
+      "approvedFamilyBranches": {
+        "H": {
+          "single-store": "wild-luxury/package-H-wild-luxury.html",
+          "multi-store": "wild-luxury/package-H-multi-store-wild-luxury.html"
+        },
+        "N": {
+          "single-store": "wild-luxury/package-N-wild-luxury.html",
+          "multi-store": "wild-luxury/package-N-multi-store-wild-luxury.html"
+        }
+      },
+      "branchSelectionRule": "H/N 多店使用 approvedFamilyBranches[layout][multi-store]；单店仍使用原 approvedFamilyAssets。价格房型、权益、规则取同一分支asset。"
+    },
+    "oriental": {
+      "triggers": [
+        "东方套餐",
+        "东方风格套餐",
+        "中式东方套餐"
+      ],
+      "reference": "../references/oriental-package-style.md",
+      "approvedFamilyAssets": {
+        "A": "oriental/package-A-oriental.html",
+        "B": "oriental/package-B-oriental.html",
+        "E": "oriental/package-E-oriental.html",
+        "L": "oriental/package-L-oriental.html",
+        "N": "oriental/package-N-oriental.html"
+      },
+      "appliesAfterLayoutRouting": true,
+      "standaloneBenefitsAsset": false,
+      "rule": "先选择 A-N 结构家族，再选择同 layout 的完整东方 family HTML；当前 A/B/E/L/N 已注册。匹配 family 不存在时 fail closed，禁止从其他东方资产抽取权益 DOM 与当前 package asset 混搭。"
+    },
+    "modern": {
+      "label": "现代",
+      "reference": "../references/modern-package-style.md",
+      "approvedFamilyAssets": {
+        "F": "modern/package-F-modern.html",
+        "C": "modern/package-C-modern.html",
+        "M": "modern/package-M-modern.html",
+        "O": "modern/../package-O-room-benefits-table.html"
+      },
+      "preferredLayout": "C",
+      "selectionPreference": "Prefer C for concise room/price options with genuinely shared benefits and compatible rules. Assess actual wrapping in the 303px left column and balance across groups. Multiple prices plus long room lists or large density differences favor A with shared benefits below; different benefit/rule ownership requires a compatible complete family. Counts are examples, not hard thresholds.",
+      "capacityReference": "../references/modern-package-style.md"
+    }
+  },
+  "benefitStrategy": {
+    "rule": "每个 package_group 固定确认 price-room、benefits、rules 三类状态。权益和规则按线框作用范围判断；present 时必须使用当前已选 package asset 自带的对应 layout，explicit-none 时可省略空白区块，字段缺失或未知时按 unresolved fail closed。同一作用范围内先将住/食/游/娱/礼/赠/玩/行等来源标签归并为住/食/享等展示大类，再把同类项目合并到一个类别 carrier；项目原文和归属关系保持不变。禁止 standalone shared asset 和跨 package 混搭。",
+    "scopes": [
+      {
+        "id": "none",
+        "signal": "来源明确写无权益",
+        "output": "声明 data-benefits-state=explicit-none，可省略空白权益区块；字段缺失不能使用 explicit-none"
+      },
+      {
+        "id": "shared_group",
+        "signal": "权益适用于整组价格/房型/门店",
+        "output": "当 price/room core 不承载权益时，使用当前已选 package asset 自带的共享权益/卡外权益结构"
+      },
+      {
+        "id": "per_card",
+        "signal": "权益只适用于某个套餐卡/package group",
+        "output": "紧跟对应 card/package 后输出卡外权益块"
+      },
+      {
+        "id": "per_room_or_tier",
+        "signal": "每个房型或 tier 有自己的权益",
+        "output": "使用 per-block 内嵌权益，或在每个 room/tier section 后输出独立权益块"
+      },
+      {
+        "id": "side_column",
+        "signal": "权益与门店/房型并列表达，且对左侧信息贯通",
+        "output": "使用 C/K 类右侧权益列，或追加 side-column"
+      },
+      {
+        "id": "table_column",
+        "signal": "权益本身是套餐内容表格列",
+        "output": "使用 I-destination 类 grouped benefits 表格列，不重复输出共享权益块"
+      },
+      {
+        "id": "rules_only",
+        "signal": "来源明确只有规则、没有权益",
+        "output": "price/room 后输出 rules block，同时声明 data-benefits-state=explicit-none，可省略空白权益区块"
+      }
+    ]
+  },
+  "antiBiasRules": {
+    "H": {
+      "neverDefault": true,
+      "requiredEvidence": [
+        "价格主导 header 下确实需要门店|房型 rows，或存在独立门店/套餐 header + 房型|价格 row 语义",
+        "选择 H 不会重复完全相同的库存、权益或规则"
+      ],
+      "machineDisqualifiers": [
+        "全组权益和规则共享 + 单展示 SKU + 单库存 + 多价格 => A",
+        "全组权益和规则共享 + 多展示 SKU/tier + 每 SKU 单库存 + 至少一个多价格 => E",
+        "H 会重复完全相同的房型/库存 => reject"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "title_price_only",
+      "name": "只有标题和价格",
+      "layouts": [
+        "J"
+      ],
+      "assets": [
+        "package-J-compact-price.html"
+      ],
+      "figmaFrames": [
+        "p2",
+        "p8"
+      ],
+      "signals": [
+        "只有房型或套餐标题",
+        "只有 1-N 个价格",
+        "该 price/room section 本身不承载权益",
+        "该 price/room section 本身不承载规则",
+        "若线框另有共享权益，复用 J asset 已附带的卡外 shared-benefit-block",
+        "若线框另有规则，在共享权益后按作用范围下挂",
+        "整体高度很短"
+      ]
+    },
+    {
+      "id": "same_room_group_multi_prices",
+      "name": "一组房型多个价格",
+      "layouts": [
+        "A"
+      ],
+      "assets": [
+        "package-A-yuemushan.html"
+      ],
+      "figmaFrames": [
+        "p5"
+      ],
+      "signals": [
+        "同一组房型共享 2 个及以上价格档",
+        "价格档是主变量，房型组不变",
+        "权益若存在则作为共享权益放在下方"
+      ]
+    },
+    {
+      "id": "one_price_multi_room_groups",
+      "name": "多个房型对应一个价格",
+      "layouts": [
+        "L"
+      ],
+      "assets": [
+        "package-L-p10-single-price-roomlist.html"
+      ],
+      "figmaFrames": [
+        "p10"
+      ],
+      "signals": [
+        "1 个共享价格档",
+        "右侧是较长的房型组清单，包含 2 个及以上房型/床型表达",
+        "price slab 在左，room list 在右",
+        "主体不加表头、不加中线，权益和规则外挂"
+      ],
+      "roomTextFitContract": {
+        "mode": "edge-balanced",
+        "textWidthPx": 464,
+        "sideGapPx": 22,
+        "fontStepsPx": [
+          32,
+          30,
+          28,
+          26,
+          24
+        ],
+        "lineHeightByFontPx": {
+          "32": 46,
+          "30": 44,
+          "28": 42,
+          "26": 40,
+          "24": 38
+        },
+        "maxPositiveLetterSpacingPx": 0.3,
+        "selection": "先确定每行完整房型数量，再选择最长一行不溢出464px的最大字号，并使视觉右边距尽量接近22px"
+      }
+    },
+    {
+      "id": "same_room_group_single_price",
+      "name": "一组房型一个价格",
+      "layouts": [
+        "B",
+        "C"
+      ],
+      "assets": [
+        "package-B-qiuye.html",
+        "package-C-feizhu.html"
+      ],
+      "figmaFrames": [
+        "p3",
+        "p4"
+      ],
+      "signals": [
+        "先看到一组房型，再看到这组房型对应的一个价格或一小组价格",
+        "B = 一组房型一个价格 + 共享权益下挂",
+        "C = 一组房型一个价格 + 右侧共享权益贯通",
+        "这一类先看价房关系，再看权益是下挂还是右列贯通"
+      ]
+    },
+    {
+      "id": "same_room_group_multi_prices_independent_blocks",
+      "name": "一组房型多个价格 + 独立权益 block",
+      "layouts": [
+        "D"
+      ],
+      "assets": [
+        "package-D-changxing.html"
+      ],
+      "figmaFrames": [],
+      "signals": [
+        "价格关系上接近 A：同一组房型下面挂多个价格档",
+        "但每个大 block 都有自己的权益，不能合并成一个共享权益区",
+        "每个 block 自己闭合成一个套餐单元",
+        "若多个 block 的 header/房型组完全相同，只是不同价格组对应不同权益，则不要用 D，改用 M 合并成同一 card 的多个 pair block",
+        "这类不要并回 A，必须保留独立 block 结构"
+      ]
+    },
+    {
+      "id": "same_room_group_multi_prices_side_benefits",
+      "name": "一组房型多个价格 + 左价右益同卡",
+      "layouts": [
+        "M"
+      ],
+      "assets": [
+        "package-M-p11-side-benefits.html"
+      ],
+      "figmaFrames": [
+        "p11"
+      ],
+      "signals": [
+        "同一组房型位于 card header",
+        "同一房型组/header 重复出现，只是不同价格组对应不同权益时，优先合并为 M",
+        "body 左列承载 1-N 个价格档，纵向排列",
+        "body 右列承载该房型组权益，按类别分组",
+        "价格和权益在同一个 card 内并列承载，需要用分隔线区分区域",
+        "不适合并回 D，因为 D 是 header→price→权益纵向堆叠；不适合并回 C/K，因为右列权益不是跨多个左侧房型段贯通"
+      ]
+    },
+    {
+      "id": "tier_or_category_price_room",
+      "name": "类别 / tier 下挂价房",
+      "layouts": [
+        "E",
+        "F"
+      ],
+      "assets": [
+        "package-E-shanxuepan.html",
+        "package-F-wangshanxue.html"
+      ],
+      "figmaFrames": [
+        "p6"
+      ],
+      "signals": [
+        "有 1-N 个房型类别/tier section，例如山景房型、雪景房型、亲子房型等",
+        "通兑中门店原名也可以作为 tier label：每店有 1-N 个价格档和一组固定房型，所有门店共享卡外权益/规则",
+        "类别下是房型列表",
+        "header 中可出现 1-N 个价格列",
+        "共享权益通常在 tier cards 外部",
+        "section 数量按线框决定，单个 tier 也可以使用 E/F"
+      ]
+    },
+    {
+      "id": "mixed_integrated_card",
+      "name": "混合型单卡",
+      "layouts": [
+        "G"
+      ],
+      "assets": [
+        "package-G-conglaiman.html"
+      ],
+      "figmaFrames": [
+        "p7"
+      ],
+      "signals": [
+        "单卡内同时容纳 price-room 绑定和权益/规则",
+        "既可表达 一组房型对应一个价格，也可表达 一个房型对应一组价格，或一房型对应多价格",
+        "价格、房型、权益、规则都在同一张卡内闭合",
+        "适合轻量但信息关系比较混合的线框"
+      ]
+    },
+    {
+      "id": "store_region_exchange",
+      "name": "门店 / 区域 / 通兑型",
+      "layouts": [
+        "H",
+        "H-STORE-HEADER",
+        "I",
+        "I-destination",
+        "K",
+        "N"
+      ],
+      "assets": [
+        "package-H-heikuang.html",
+        "package-H-store-header.html",
+        "package-I-region.html",
+        "package-I-destination.html",
+        "package-K-store-benefits-split.html",
+        "package-N-dense-exchange-split.html"
+      ],
+      "figmaFrames": [
+        "p1",
+        "p9"
+      ],
+      "signals": [
+        "出现多个门店、区域或目的地",
+        "门店和房型需要表格化对齐",
+        "1-N 个门店|房型 card/rows 且 header 是价格时用 H",
+        "门店名必须进 header、第二层是房型|价格二栏、且每卡有专属权益时用 H-STORE-HEADER",
+        "区域|门店|房型三列表且区域跨行时用 I",
+        "门店|套餐内容|加价规则三列表时用 I-destination",
+        "左侧门店地址房型、右侧套餐权益时用 K",
+        "单个SKU同时含多门店/多房型长清单和长权益清单，价格摘要需卡外展示、卡内左门店房型右权益时用N",
+        "多个高密度SKU各自拥有权益时按SKU重复N group，不合并成一个超长block"
+      ]
+    }
+  ],
+  "layoutChecklists": {
+    "A": [
+      "同组房型共享多价",
+      "价格/房型 header 与 body 同步使用 42/58 列宽",
+      "room-text 使用 24px/1.5 与 18px 左右内边距",
+      "room-text 整块居中、内部左对齐",
+      "多房型按完整房型组用 block span 分成 1-2 行，不使用 br",
+      "房型序号括号默认使用半角 ()",
+      "price block 独立白底",
+      "权益共享下挂"
+    ],
+    "B": [
+      "1:1 价房映射",
+      "独立 cells 而不是单卡",
+      "cell 内容居中",
+      "权益共享下挂"
+    ],
+    "C": [
+      "左列多房型+各自价格",
+      "右列权益贯通",
+      "header/body 列宽同步"
+    ],
+    "D": [
+      "每房型独立权益",
+      "描边范围按权益作用范围判断",
+      "price 到权益只用 spacing"
+    ],
+    "E": [
+      "有 tier/类别名",
+      "权益 vertical 排",
+      "共享权益在 cards 外",
+      "权益区渐变最重色与 Package block 填充色 --tier-body-bg 完全相同",
+      "权益类别名使用32px SemiBold",
+      "tier cards 到权益无隔断线",
+      "权益完整模块包含权益内容+使用规则",
+      "所有权益隔断线统一为710px容器左右各缩进24px后的662px内容宽度",
+      "权益渐变实色至少保持到50%，建议52%，之后分段缓慢淡出",
+      "使用规则透明无背景填充"
+    ],
+    "F": [
+      "类别｜房型结构",
+      "body 行 group 居中",
+      "权益 horizontal 排",
+      "header 高度 78px"
+    ],
+    "G": [
+      "混合绑定单卡：可是一组房型对应一个价格，也可是一房型对应一组价格",
+      "price→benefits divider",
+      "benefits→rules divider",
+      "房型名与价格组视觉中线对齐"
+    ],
+    "H": [
+      "header 价格主导",
+      "单门店时去掉左门店列",
+      "权益规则卡外"
+    ],
+    "H-STORE-HEADER": [
+      "header 是来源中的门店或套餐名，不包含价格",
+      "第二层固定为左房型、右价格二栏",
+      "每张卡可在内部绑定该门店或套餐组专属权益",
+      "共享规则仍在卡组外下挂"
+    ],
+    "I": [
+      "区域｜门店｜房型三列表",
+      "区域、门店跨行",
+      "列宽 158/342/209"
+    ],
+    "I-destination": [
+      "门店｜套餐内容｜加价规则三列表",
+      "grouped benefits 列",
+      "zebra",
+      "无圆角无外描边"
+    ],
+    "J": [
+      "只有标题+1-N 个价格",
+      "价格列垂直居中",
+      "价格档之间无中线",
+      "padding-block 16px",
+      "asset 自带卡外权益内容+使用规则完整示例",
+      "权益规则外挂"
+    ],
+    "K": [
+      "左门店地址房型，右权益",
+      "右侧权益贯通"
+    ],
+    "L": [
+      "单个共享价格档",
+      "左 price slab，右 multiline room list",
+      "多组房型对应一个价格档",
+      "主体无表头无中线",
+      "权益规则外挂"
+    ],
+    "M": [
+      "header 是一组房型名",
+      "body 可由 1-N 个 price+benefits pair block 组成",
+      "每个 pair 左列是 1-N 个价格档纵向排列",
+      "每个 pair 右列是与该价格组绑定的权益类别",
+      "同房型组出现差异权益时优先追加 pair block，不重复拆 header",
+      "权益文案按 PDF/线框原文展示，不为凸显差异额外改写或补充说明",
+      "header 外主体 block 填充 #FFFFFF",
+      "左侧价格档作为一组居中，组内按同一左边线对齐",
+      "header/body 之间有横向分隔线",
+      "price/benefits 之间有纵向分隔线",
+      "多价格档之间不用中间线"
+    ],
+    "N": [
+      "整个Package模块不显示套餐详情、PACKAGE DETAILS或section-title",
+      "价格摘要位于card外并与card间距24px",
+      "相邻价格档维持gap18px，价格组与2店可选、包栋等summary使用gap24px",
+      "价格摘要中的门店数/范围summary与晚数价格保持同字号",
+      "card宽730px",
+      "head与body统一使用370px 360px列宽",
+      "左列按门店分组纵向列房型",
+      "右列贯通展示当前SKU权益",
+      "多个SKU各自闭合并保持64px组间距",
+      "asset完整示范权益内容+使用规则footer",
+      "来源明确使用政策为无时声明data-rules-state=explicit-none，可省略空rules footer"
+    ]
+  },
+  "validatorAutomated": [
+    {
+      "priority": "P0",
+      "check": "J 禁止 border-left/right 分隔价格档"
+    },
+    {
+      "priority": "P0",
+      "check": "J prices row padding-block 必须为 16px"
+    },
+    {
+      "priority": "P0",
+      "check": "J compact-price 必须 align-items:center"
+    },
+    {
+      "priority": "P0",
+      "check": "G 必须存在 price→benefits divider 与 benefits→rules divider"
+    },
+    {
+      "priority": "P0",
+      "check": "G room row 必须有统一 min-height 和中线对齐策略"
+    },
+    {
+      "priority": "P1",
+      "check": "H 结构 token：外描边/圆角/header 居中/价格组贴底/标准多门店行宽高"
+    },
+    {
+      "priority": "P1",
+      "check": "H 单门店语义：header 已含店名时禁止再渲染左侧门店列"
+    },
+    {
+      "priority": "P1",
+      "check": "L 必须是左价块右房型清单，禁止回退成 A 的表头表格结构"
+    },
+    {
+      "priority": "P1",
+      "check": "L 必须使用完整海报统一几何：710x155 外框、202px 左 price slab、22px gap、486px room list、20px 圆角"
+    },
+    {
+      "priority": "P2",
+      "check": "L price slab 内价格不要用 flex 居中近似，晚数字 top≈32、价格组 top≈78 并水平居中，数字与元起底部贴齐"
+    },
+    {
+      "priority": "P2",
+      "check": "L 外层主体必须是一整块白色填充，左侧 price slab 叠在白底上且不能被覆盖"
+    },
+    {
+      "priority": "P1",
+      "check": "M 必须是 header + 左价右益同卡结构，body 内有纵向分隔线，价格档之间无中线"
+    },
+    {
+      "priority": "P1",
+      "check": "A 的 room-text 必须 inline-block + left align"
+    },
+    {
+      "priority": "P1",
+      "check": "I 列宽与表头/正文比例必须命中 154/334/205 + 158/342/209"
+    },
+    {
+      "priority": "P1",
+      "check": "I-destination 必须用 .pkg-body 包裹 body rows，zebra 必须挂在 .pkg-body .pkg-row:nth-child(even)"
+    },
+    {
+      "priority": "P2",
+      "check": "E/F 的权益方向必须按 layout 校验，避免 vertical / horizontal 串用"
+    },
+    {
+      "priority": "P1",
+      "check": "N 必须保持卡外价格摘要、730px card、370/360 head-body同列、左门店房型右权益结构；rules为present时必须输出role，来源明确为无时使用explicit-none状态并可省略空footer"
+    },
+    {
+      "priority": "P2",
+      "check": "package spacing 审计允许日期区间/补差金额/店数通用文案，减少 legacy asset 误报"
+    }
+  ],
+  "validatorBacklog": [
+    {
+      "priority": "P1",
+      "check": "H 权益和规则作用范围是否卡外/卡内仍需语义校验"
+    }
+  ],
+  "figmaFrameToLayout": {
+    "p1": "K",
+    "p2": "J",
+    "p3": "C",
+    "p4": "B",
+    "p5": "A",
+    "p6": "E",
+    "p7": "G",
+    "p8": "J",
+    "p9": "H",
+    "p10": "L",
+    "p11": "M"
+  },
+  "benefitsVisualDiscovery": {
+    "reference": "../references/benefits-style-selection.md",
+    "searchAliases": [
+      "共同权益",
+      "共享权益",
+      "benefits-header",
+      "benefits-section"
+    ],
+    "scope": "advisory discovery only; content-based routing unchanged",
+    "candidates": {
+      "B-wild-luxury": {
+        "asset": "wild-luxury/package-B-wild-luxury.html",
+        "title": "共享权益",
+        "appearance": "standalone-bordered-rounded-panel"
+      },
+      "H-multi-store-wild-luxury": {
+        "asset": "wild-luxury/package-H-multi-store-wild-luxury.html",
+        "appearance": "unboxed-category-list"
+      },
+      "K": {
+        "asset": "package-K-store-benefits-split.html",
+        "appearance": "store-benefits-shared-frame"
+      },
+      "M": {
+        "asset": "package-M-p11-side-benefits.html",
+        "appearance": "price-benefits-shared-frame"
+      }
+    }
+  }
+}

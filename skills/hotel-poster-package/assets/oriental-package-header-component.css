@@ -1,0 +1,52 @@
+@font-face{
+  font-family:"Sky Heart Clear Serif SC";
+  src:url("SkyHeartClearSerifSC-Regular.ttf") format("truetype");
+  font-weight:400 500;
+  font-style:normal;
+  font-display:swap;
+}
+
+.oriental-header-shape,
+.package-b-header__shape{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  background:var(--oriental-ink,#25150a);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 710 74' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M14 12C14 5.3726 19.3726 0 26 0H680C687.732 0 694 6.268 694 14C702.837 14 710 21.1634 710 30V74H0V26C0 18.268 6.268 12 14 12Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 710 74' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M14 12C14 5.3726 19.3726 0 26 0H680C687.732 0 694 6.268 694 14C702.837 14 710 21.1634 710 30V74H0V26C0 18.268 6.268 12 14 12Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+}
+
+/* Layout-independent Oriental header contract. The selected package layout
+   owns only its column tracks; this component owns shape and copy placement. */
+.package-b-header--oriental{
+  position:relative;
+  display:flex;
+  width:100%;
+  height:74px;
+  overflow:visible;
+  color:#fff;
+  background:transparent;
+}
+.package-b-header--oriental > div{
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:74px;
+  padding:0;
+  color:#fff;
+  background:transparent;
+  text-align:center;
+  font:500 26px/1 var(--oriental-header-font,"PingFang SC",sans-serif);
+  letter-spacing:0;
+}
+.oriental-header-copy{
+  font-family:"Sky Heart Clear Serif SC","Songti SC",serif !important;
+  font-size:26px !important;
+  line-height:1 !important;
+  font-weight:500 !important;
+}

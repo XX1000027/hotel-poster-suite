@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout E · 多档套餐（样式预览）</title>
+<style>
+  
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  :root{--tier-body-bg:#f8faf7;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+
+
+  
+  .tiers{
+    margin:0 40px;
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+  }
+
+  
+  .tier{
+    width:710px;
+    border-radius:8px;
+    overflow:hidden;
+  }
+
+  
+  .tier__header{
+    height:78px;
+    background:linear-gradient(to right, #2071A3 0%, #275E89 100%);
+    display:flex;
+  }
+  .tier__price{
+    flex:1 1 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .tier__price-inner{
+    display:inline-flex;
+    align-items:flex-end;
+    gap:8px;
+  }
+  .tier__price + .tier__price{
+    
+  }
+  .tier__price .lab{
+    display:block;
+    font:500 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+  }
+  .tier__price .num{
+    display:block;
+    font:700 40px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#f6cca1;                      
+    transform:translateY(1px);
+  }
+
+  
+  .tier__body{
+    background:var(--tier-body-bg);      
+    padding:24px 16px 24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+  }
+  
+  .tier__name-line{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#1d0d07;
+  }
+  .tier__name-line::before,
+  .tier__name-line::after{
+    content:"";
+    width:40px;height:2px;
+  }
+  
+  .tier__name-line::before{
+    background:linear-gradient(to right,
+      rgba(22,136,191,0) 0%,
+      #1688BF 100%);
+  }
+  
+  .tier__name-line::after{
+    background:linear-gradient(to right,
+      #1688BF 0%,
+      rgba(22,136,191,0) 100%);
+  }
+  .tier__name{
+    font:500 26px/1 "PingFang SC",sans-serif;
+    color:#1d0d07;
+  }
+  .tier__rooms{
+    font:400 26px/1.5 "PingFang SC",sans-serif;
+    color:#2e6890;                       
+    text-align:center;
+  }
+
+  
+  .benefits{
+    margin:32px 40px 0;
+    width:710px;
+    padding:32px 24px;
+    background:linear-gradient(180deg,
+      var(--tier-body-bg) 0%,
+      var(--tier-body-bg) 72%,
+      rgba(249,250,244,0) 100%);
+  }
+  
+  .benefit{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    color:#264e5f;
+    font:400 26px/1.5 "PingFang SC",sans-serif;
+  }
+  
+  .benefit + .benefit{
+    margin-top:24px;
+    padding-top:24px;
+    border-top:1px solid rgba(46,104,144,0.2);
+  }
+  .benefit__tag{
+    font:600 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    color:#0c3f53;
+  }
+  .benefit__items{
+    width:100%;
+  }
+  
+  .benefit__items--list > div + div{
+    margin-top:8px;
+  }
+  
+  .benefit__paren{
+    display:inline-block;
+    white-space:nowrap;
+    color:inherit;
+    font-weight:500;
+  }
+  
+  .benefit__note{
+    color:#1d0d07;
+    font-weight:500;
+  }
+
+  
+  .tier-rules{
+    width:710px;
+    margin:0 40px;
+    padding:32px 24px 0;
+    border-top:0;
+    background:transparent;
+    color:#264e5f;
+    position:relative;
+  }
+  .tier-rules::before{content:"";position:absolute;top:0;left:24px;right:24px;height:1px;background:rgba(46,104,144,0.2)}
+  .shared-rules{display:flex;flex-direction:column;gap:12px;font:400 24px/1.5 "PingFang SC",sans-serif}
+  .shared-rule{display:flex;align-items:flex-start;gap:8px}
+  .shared-rule__key{flex:0 0 auto;font-weight:600;white-space:nowrap}
+  .shared-rule__value{flex:1;min-width:0}
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-E-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury"><section class="package-section" data-benefits-state="present" data-layout="E" data-package-family="E-wild-luxury" data-package-group="sample-E" data-package-style="wild-luxury" data-rules-state="present">
+
+<div class="tiers" data-package-role="price-room">
+<!-- Tier 1: 山景房型 -->
+<div class="tier">
+<div class="tier__header">
+<div class="tier__price">
+<span class="tier__price-inner">
+<span class="lab">2晚</span>
+<span class="num">798</span>
+<span class="lab">元</span>
+</span>
+</div>
+<div class="tier__price">
+<span class="tier__price-inner">
+<span class="lab">3晚</span>
+<span class="num">1086</span>
+<span class="lab">元</span>
+</span>
+</div>
+</div>
+<div class="tier__body">
+<div class="tier__name-line">
+<span class="tier__name">山景房型</span>
+</div>
+<div class="tier__rooms">雪坞.田园大床房/望云.田园双床房/枕月.树影大床房</div>
+</div>
+</div>
+<!-- Tier 2: 雪景房型 -->
+<div class="tier">
+<div class="tier__header">
+<div class="tier__price">
+<span class="tier__price-inner">
+<span class="lab">2晚</span>
+<span class="num">798</span>
+<span class="lab">元</span>
+</span>
+</div>
+<div class="tier__price">
+<span class="tier__price-inner">
+<span class="lab">3晚</span>
+<span class="num">1086</span>
+<span class="lab">元</span>
+</span>
+</div>
+</div>
+<div class="tier__body">
+<div class="tier__name-line">
+<span class="tier__name">雪景房型</span>
+</div>
+<div class="tier__rooms">雪野.雪山观景大床房/山语.雪山全景浴缸大床房/<br/>山岚.日照金山浴缸大床房/见山.观日照金山全景浴缸套房</div>
+</div>
+</div>
+<!-- Tier 3: 亲子房型 -->
+<div class="tier">
+<div class="tier__header">
+<div class="tier__price">
+<span class="tier__price-inner">
+<span class="lab">2晚</span>
+<span class="num">798</span>
+<span class="lab">元</span>
+</span>
+</div>
+<div class="tier__price">
+<span class="tier__price-inner">
+<span class="lab">3晚</span>
+<span class="num">1086</span>
+<span class="lab">元</span>
+</span>
+</div>
+</div>
+<div class="tier__body">
+<div class="tier__name-line">
+<span class="tier__name">亲子房型</span>
+</div>
+<div class="tier__rooms">听风.塌塌米浴缸家庭房/青野.田园山景双卧浴缸套房/<br/>听雪.雪山塌塌米浴缸家庭房</div>
+</div>
+</div>
+</div>
+<!-- ASSET-SOURCE: package-E-shanxuepan.html | reused: tiers,tier,tier__header,tier__body,tier-benefits-module,benefits,benefit,tier-rules,shared-rules | adapted: asset demo text and tier count -->
+<!-- 权益完整模块 = 权益内容 + 使用规则 -->
+<section class="tier-benefits-module">
+<div class="benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">食</span>」</span>
+<div class="benefit__items benefit__items--list">
+<div>精致双人早餐</div>
+<div>入住欢迎水果</div>
+<div>雪山观景双人下午茶</div>
+<div>助眠晚安甜汤</div>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">享</span>」</span>
+<div class="benefit__items benefit__items--list">
+<div>非遗东巴文字体验<span class="benefit__paren">（12:00-16:00，入住期间可享一次）</span></div>
+<div>免费接机/接站/送机/送站4选1<span class="benefit__paren benefit__note">（仅雪景房/亲子房套餐可享）</span></div>
+<div>入住贴心礼包：睡眠眼罩、睡眠耳塞、一次性洗脸巾、发圈<span class="benefit__paren">（14:00-22:00，入住首日可享）</span></div>
+<div>白沙古镇接送<span class="benefit__paren">（10:00-20:30，每日可享）</span></div>
+<div>每日畅饮迷你吧<span class="benefit__paren">（14:00-22:00，每日可享）</span></div>
+<div>儿童入住专享礼包：儿童洗护套装、儿童拖鞋<span class="benefit__paren">（14:00-22:00，入住首日可享）</span></div>
+<div>24小时管家服务 / 免费停车</div>
+</div>
+</div>
+</div>
+<!-- Layout E rules: transparent carrier; no fill. -->
+<div class="tier-rules" data-package-role="rules">
+<div class="shared-rules">
+<div class="shared-rule"><span class="shared-rule__key">可使用日期：</span><span class="shared-rule__value">即日起-2026/12/31</span></div>
+<div class="shared-rule"><span class="shared-rule__key">加价规则：</span><span class="shared-rule__value">周末不加价；指定节假日按线框规则在线补差</span></div>
+</div>
+</div>
+</section>
+</section></div>
+</body>
+</html>

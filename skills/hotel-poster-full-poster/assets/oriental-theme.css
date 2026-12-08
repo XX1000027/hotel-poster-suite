@@ -1,0 +1,49 @@
+/* Canonical Oriental poster theme. Enabled only by .poster[data-style-variant="oriental"]. */
+@font-face {
+  font-family: "Songti SC";
+  src: url("./SourceHanSerifSC-VF.otf") format("opentype");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: block;
+}
+.poster[data-style-variant="oriental"] {
+  --oriental-ink: #25150a;
+  --oriental-heading: #5d453e;
+  --oriental-body: #88716a;
+  --oriental-accent: #ff7f35;
+  --oriental-line: #946d59;
+  --oriental-paper: #e8e0d9;
+  --oriental-paper-alt: #e9e1dc;
+  --oriental-display-font: "Sky Heart Clear Serif SC", "Songti SC", serif;
+  --oriental-body-font: "PingFang SC", sans-serif;
+  color: var(--oriental-heading);
+  background: var(--oriental-paper);
+}
+
+.poster[data-style-variant="oriental"] .section-title[data-module-title] > h2::before { content: "["; }
+.poster[data-style-variant="oriental"] .section-title[data-module-title] > h2::after { content: "]"; }
+.poster[data-style-variant="oriental"] .section-title[data-module-title] > h2 {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+}
+.poster[data-style-variant="oriental"] [data-zone1-copy-title]::before,
+.poster[data-style-variant="oriental"] [data-zone1-copy-title]::after { content: none; }
+
+/* Fixed Oriental Notice palette. */
+.poster[data-style-variant="oriental"] .notice-list .tag { color: #88716a; }
+.poster[data-style-variant="oriental"] .notice-list .content { color: #5d453e; }
+
+/* Shared bracket geometry for single-store and exchange Oriental posters. */
+.poster[data-style-variant="oriental"] .opener__name[data-oriental-title]::before { content:"["; }
+.poster[data-style-variant="oriental"] .opener__name[data-oriental-title]::after { content:"]"; }
+.poster[data-style-variant="oriental"] .opener__name[data-oriental-title]::before,
+.poster[data-style-variant="oriental"] .opener__name[data-oriental-title]::after,
+.poster[data-style-variant="oriental"] .section-title[data-module-title] > h2::before,
+.poster[data-style-variant="oriental"] .section-title[data-module-title] > h2::after {
+  position:relative; top:-0.06em; margin-left:0; margin-right:0;
+}
+
+/* Notice owns its font role; do not inherit narrative Sky Heart. */
+.poster[data-style-variant="oriental"] .notice-list .tag,
+.poster[data-style-variant="oriental"] .notice-list .content {
+  font-family:"PingFang SC",sans-serif;
+}

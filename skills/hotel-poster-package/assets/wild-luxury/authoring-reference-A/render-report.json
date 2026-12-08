@@ -1,0 +1,35 @@
+{
+  "roles": [
+    "price-room",
+    "benefits",
+    "rules"
+  ],
+  "fit": "ready",
+  "roomSize": "32",
+  "headerHeight": 79,
+  "overflow": [],
+  "fonts": [
+    {
+      "family": "WildFliggy",
+      "status": "loaded"
+    },
+    {
+      "family": "WildScript",
+      "status": "loaded"
+    },
+    {
+      "family": "WildChill",
+      "status": "loaded"
+    },
+    {
+      "family": "WildJun",
+      "status": "loaded"
+    },
+    {
+      "family": "WildSemi",
+      "status": "loaded"
+    }
+  ],
+  "errors": [],
+  "status": "render-verified"
+}

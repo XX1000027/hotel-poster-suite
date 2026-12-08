@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "style": "modern",
+  "source": {
+    "fileKey": "i62NbHF2d8yW8LfHbr9kth",
+    "frame": "1:139",
+    "node": "1:140"
+  },
+  "asset": "package-F-modern.html",
+  "status": "registered families; validation scope is per version",
+  "scope": "Frame108 reference combination; other layouts use existing content routing and require adaptation",
+  "shared_theme": "../../../hotel-poster-full-poster/assets/modern/theme.css",
+  "module_title_owner": "hotel-poster-full-poster",
+  "verified_variants": {
+    "F": "package-F-modern.html",
+    "C": "package-C-modern.html",
+    "M": "package-M-modern.html",
+    "O": "../package-O-room-benefits-table.html"
+  },
+  "validation": {
+    "scope": "Complete-family roles structurally checked; browser registration report to follow."
+  },
+  "validation_report": "../../../hotel-poster-full-poster/assets/modern/registration-browser-report.json",
+  "render_verified_combinations": [
+    "F"
+  ],
+  "v2": {
+    "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/modern/package-F-modern-v2.html",
+    "theme": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/modern/theme-v2.css",
+    "status": "updated-user-approved-style",
+    "source_node": "46:1345"
+  },
+  "preferred_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/modern/package-C-modern.html",
+  "C_status": "standalone browser checked; scope and limitations in latest_sync_validation",
+  "package_selection_guidance": {
+    "conditional": true,
+    "reference": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/modern-package-style.md",
+    "capacity_counterexample": "宽隅：3档价格+4个长房型名对比1档价格+1房型，优先A",
+    "conditional_candidate": "C",
+    "default": "content-first"
+  },
+  "layout_selection": "content-first; single group: compact family such as J; multiple independent groups with shared benefits: consider C; no global C priority",
+  "current_visual_preferences": {
+    "price_color": "#E99A50",
+    "price_number_size_px": 40,
+    "price_auxiliary_size_px": 24,
+    "F_tier_gap_px": 24,
+    "package_title_width_px": 710,
+    "body_font": "ModernPuHui3",
+    "body_size_px": 24,
+    "body_line_height_px": 34,
+    "opener_font": "ModernChill",
+    "opener_weight": 600,
+    "opener_size_px": 64,
+    "opener_line_height_px": 75,
+    "F_price_number_translate_y_px": 3
+  },
+  "latest_sync_validation": {
+    "date": "2026-11-02",
+    "report": "/__HOTEL_POSTER_SUITE__/home/Downloads/modern-validation-20261102/browser-assets.json",
+    "scope": "F-v2 and C canonical standalone: price font loading/color/size, F gap, width, overflow and three content roles",
+    "status": "passed",
+    "not_covered": [
+      "all full-poster combinations",
+      "Zone1 cutout standalone asset registration",
+      "all title and cross-module spacing checks",
+      "F-v2 subsequent user-approved price digit translateY(3px): source checked, standalone browser not rerun"
+    ]
+  },
+  "preferred_asset_role": "conditional C reference, not global default",
+  "registered_variants": {
+    "F": "package-F-modern-v2.html",
+    "C": "package-C-modern.html",
+    "M": "package-M-modern.html"
+  },
+  "M_shared_benefits": {
+    "asset": "package-M-modern.html",
+    "selector": ".shared-benefit",
+    "optional": true,
+    "scope": "shared_all",
+    "placement": "after all applicable cards, before rules",
+    "layout": "bordered vertical centered",
+    "source_required": true
+  }
+}

@@ -1,0 +1,13 @@
+/* Shared Wild Luxury module titles. Zone1 opener is deliberately outside this selector. */
+@font-face{font-family:WildFliggy;src:url('./fonts/FliggyFont-Bold.ttf');font-display:block}
+@font-face{font-family:WildScript;src:url('./fonts/Bickham Script Pro Semibold.ttf');font-display:block}
+.poster[data-style-variant="wild-luxury"] .section-title[data-module-title]{height:89px;position:relative;text-align:center;isolation:isolate;margin-bottom:48px}
+.poster[data-style-variant="wild-luxury"] .section-title[data-module-title]>h2{display:inline-block;position:relative;margin:0;font:44px/61px WildFliggy,sans-serif;color:#133a20;isolation:isolate}
+.poster[data-style-variant="wild-luxury"] .wild-title-copy{position:relative;z-index:1}
+.poster[data-style-variant="wild-luxury"] .wild-title-copy::before{content:'['}
+.poster[data-style-variant="wild-luxury"] .wild-title-copy::after{content:']'}
+.poster[data-style-variant="wild-luxury"] .wild-title-accent{position:absolute;z-index:0;box-sizing:border-box;width:24.5px;height:24.5px;border:7px solid #8fcb45;border-radius:50%;right:-1.875px;top:.25px;opacity:.4;pointer-events:none}
+.poster[data-style-variant="wild-luxury"] .section-title[data-module-title]>.section-title__en{position:absolute;z-index:0;left:0;top:41px;width:100%;font:40px/48px WildScript,cursive;color:#576f66;opacity:.4}
+
+/* Figma Frame3:2: vertical full-poster gradient, opaque stops. */
+.poster[data-style-variant="wild-luxury"]{--wild-poster-background:linear-gradient(180deg,#eaf1e6 17.662221%,rgb(229.030491 239.325887 223.087078) 23.796344%,#eaf1e6 100%);background:var(--wild-poster-background)}

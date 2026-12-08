@@ -1,0 +1,72 @@
+{
+  "backup": "/__HOTEL_POSTER_SUITE__/home/Desktop/野奢资产标题修正备份/1790654517814487000",
+  "checks": [
+    {
+      "layout": "H-STORE-HEADER",
+      "asset": "package-H-store-header-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "B",
+      "asset": "package-B-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "A",
+      "asset": "package-A-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "C",
+      "asset": "package-C-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "D",
+      "asset": "package-D-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "E",
+      "asset": "package-E-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "F",
+      "asset": "package-F-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "G",
+      "asset": "package-G-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "H",
+      "asset": "package-H-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "J",
+      "asset": "package-J-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    },
+    {
+      "layout": "L",
+      "asset": "package-L-wild-luxury.html",
+      "module_title_count": 0,
+      "package_role_subtrees_unchanged": true
+    }
+  ],
+  "scope": "DOM title removal and unchanged package role subtrees; historical render reports retained"
+}

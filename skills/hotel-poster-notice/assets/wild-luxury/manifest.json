@@ -1,0 +1,10 @@
+{
+  "style": "wild-luxury",
+  "scope": "single-store",
+  "asset": "notice-wild-luxury.html",
+  "stylesheet": "notice-wild-luxury.css",
+  "base_asset": "../notice-yuemushan.html",
+  "structure": "unchanged flex hanging-indent; source example copy only",
+  "title": "full-poster shared theme",
+  "validation": "registration-report.json"
+}

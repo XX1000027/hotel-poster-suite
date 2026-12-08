@@ -1,0 +1,14 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+@font-face{font-family:ChillDINGothic;src:url('authoring-reference/fonts/ChillDINGothicVF.ttf')}
+html,body{background:#dce5d8}.poster{--pkg-heading:#344c43;--pkg-ink:#032c13;--pkg-body:#344c43;--pkg-fill:#fffbf2;--pkg-line:rgba(52,76,67,.3);--title:ChillDINGothic,sans-serif}
+.pkg-dense-head{background:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65) 100%)}.pkg-dense-head h3{font-size:32px;font-weight:400}
+.pkg-dense-price-text{font-weight:500;font-size:38px}.wild-price-number{color:inherit;font-family:inherit;font-weight:inherit}
+.pkg-dense-store-name{background:linear-gradient(90deg,rgba(191,198,200,.85),rgba(191,198,200,.5) 58%,rgba(191,198,200,0));color:#2b4248}
+.pkg-dense-benefit__tag{font:400 26px/33px WildSemi,sans-serif;color:#8fcb45;white-space:nowrap}.pkg-dense-benefit__tag .accent{font:400 26px/33px WildJun,sans-serif;color:#032c13}
+.pkg-dense-rules{background:linear-gradient(180deg,#fffbf2 0%,#fffbf2 55%,rgba(255,251,242,.18) 100%)}.pkg-dense-rule{font:400 25px/35px 'PingFang SC',sans-serif;color:#032c13}.pkg-dense-rule__key{font:27px/35px WildJun,sans-serif}
+
+/* Outer stroke is opaque; inner dividers retain 30% opacity. */
+.pkg-dense-card{outline:1.5px solid #344c43;outline-offset:-1.5px}
+
+.pkg-dense-head>div+div{border-left:0}

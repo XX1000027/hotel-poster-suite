@@ -1,0 +1,227 @@
+{
+  "status": "failed",
+  "validation_scope": "html-only",
+  "delivery_ready": false,
+  "plan": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/asset-plan.json",
+  "html": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html",
+  "preview": null,
+  "checks": [
+    "poster theme ownership and canonical module-title DOM checked statically",
+    "Rooms image usage: every frozen source path used exactly once in its room group",
+    "project content contract: exact Zone1 ids, titles and copy checked",
+    "package family: price-room, benefits and rules remain inside one frozen family root",
+    "package-modern: asset, classes, DOM and CSS checked",
+    "zone1-modern: asset, classes, DOM and CSS checked",
+    "zone2-modern: asset, classes, DOM and CSS checked",
+    "rooms-modern: asset, classes, DOM and CSS checked",
+    "notice-modern: asset, classes, DOM and CSS checked",
+    "package validator: atomic layout + oriental source rules checked"
+  ],
+  "errors": [
+    "module validator failed: zone2: === zone2 | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===\n❌ zone2 缺板块标题；完整输出必须有 `.z2__title` / `.pub__facility-title` 等标题结构，纯几何 asset 除外。",
+    "module validator failed: rooms: === rooms | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===\n❌ rooms 使用了 `<img>`；按规则必须用 `div + background-image`。",
+    "module validator failed: full-poster: === full-poster | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===\n❌ full-poster `notice-section` 未检测到 100px 顶部模块间距；Rooms→Notice / Notice 模块入口 应由该模块入口 padding-top 承载。\n❌ full-poster 检测到 zone2/设施内容但缺 zone2 板块标题；完整海报中 zone2 不能裸露设施图。",
+    "poster validator failed or did not complete: ⚠️⚠️⚠️ hotel-poster validator 发现 8 处违规 (file: /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html):\n\n⚠️ section title \"民宿介绍\" 不在标准化集合 ({'购买须知', '套餐详情', '房型介绍', '公区介绍'}) (cite [[full-poster SKILL § 5]])\n⚠️ hero→pkg 100 间距未验证（pattern 没找到，可能不合规）\n⚠️ pkg→公区 100 间距未验证（pattern 没找到，可能不合规）\n⚠️ 公区→rooms 100 间距未验证（pattern 没找到，可能不合规）\n⚠️ 模块顺序不对 (got ['pkg-section', 'gongqu-section', 'rooms-section', 'notice-section'], expected ['hero', 'pkg-section', 'gongqu-section', 'rooms-section', 'notice-section']) — hero prompt-only 时允许从 pkg 开始，否则必须 hero→pkg→公区→rooms→notice\n⚠️ section title \"房型介绍\" 缺 EN 副标 \"ROOM SELECTION\" — 必须紧跟 `<div class=\"section-title__en\">ROOM SELECTION</div>` (cite full-poster § 5, 2026-05-22 用户规定)\n⚠️ section title \"购买须知\" 缺 EN 副标 \"RESERVATION TERMS\" — 必须紧跟 `<div class=\"section-title__en\">RESERVATION TERMS</div>` (cite full-poster § 5, 2026-05-22 用户规定)\n❌ 缺失 DECISION LOG 注释: ['hero', 'package', 'gongqu', 'rooms'] — 每个 module 必须在 HTML 写 `<!-- DECISION: {module} = Layout {X} | signal: {wireframe特征} | cite: {SKILL § N} -->` 证明走了决策表 (anti-inertia bias, cite full-poster § 0 Step 4)\n\n请立即修复违规再交付。cite [[feedback-must-reread-before-generating]] / [[feedback-must-audit-after-generating]]。",
+    "render validator failed: [FAIL:environment] probe-report: Chrome completed without producing the embedded render report"
+  ],
+  "validator_results": [
+    {
+      "validator": "package",
+      "exit_code": 0,
+      "output": "[ok] package | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html"
+    },
+    {
+      "validator": "zone1",
+      "exit_code": 0,
+      "output": "[ok] zone1 | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html"
+    },
+    {
+      "validator": "zone2",
+      "exit_code": 1,
+      "output": "=== zone2 | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===\n❌ zone2 缺板块标题；完整输出必须有 `.z2__title` / `.pub__facility-title` 等标题结构，纯几何 asset 除外。"
+    },
+    {
+      "validator": "rooms",
+      "exit_code": 1,
+      "output": "=== rooms | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===\n❌ rooms 使用了 `<img>`；按规则必须用 `div + background-image`。"
+    },
+    {
+      "validator": "notice",
+      "exit_code": 0,
+      "output": "[ok] notice | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html"
+    },
+    {
+      "validator": "full-poster",
+      "exit_code": 1,
+      "output": "=== full-poster | /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html ===\n❌ full-poster `notice-section` 未检测到 100px 顶部模块间距；Rooms→Notice / Notice 模块入口 应由该模块入口 padding-top 承载。\n❌ full-poster 检测到 zone2/设施内容但缺 zone2 板块标题；完整海报中 zone2 不能裸露设施图。"
+    },
+    {
+      "validator": "poster-validator",
+      "exit_code": 2,
+      "status": "failed",
+      "output": "⚠️⚠️⚠️ hotel-poster validator 发现 8 处违规 (file: /__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html):\n\n⚠️ section title \"民宿介绍\" 不在标准化集合 ({'购买须知', '套餐详情', '房型介绍', '公区介绍'}) (cite [[full-poster SKILL § 5]])\n⚠️ hero→pkg 100 间距未验证（pattern 没找到，可能不合规）\n⚠️ pkg→公区 100 间距未验证（pattern 没找到，可能不合规）\n⚠️ 公区→rooms 100 间距未验证（pattern 没找到，可能不合规）\n⚠️ 模块顺序不对 (got ['pkg-section', 'gongqu-section', 'rooms-section', 'notice-section'], expected ['hero', 'pkg-section', 'gongqu-section', 'rooms-section', 'notice-section']) — hero prompt-only 时允许从 pkg 开始，否则必须 hero→pkg→公区→rooms→notice\n⚠️ section title \"房型介绍\" 缺 EN 副标 \"ROOM SELECTION\" — 必须紧跟 `<div class=\"section-title__en\">ROOM SELECTION</div>` (cite full-poster § 5, 2026-05-22 用户规定)\n⚠️ section title \"购买须知\" 缺 EN 副标 \"RESERVATION TERMS\" — 必须紧跟 `<div class=\"section-title__en\">RESERVATION TERMS</div>` (cite full-poster § 5, 2026-05-22 用户规定)\n❌ 缺失 DECISION LOG 注释: ['hero', 'package', 'gongqu', 'rooms'] — 每个 module 必须在 HTML 写 `<!-- DECISION: {module} = Layout {X} | signal: {wireframe特征} | cite: {SKILL § N} -->` 证明走了决策表 (anti-inertia bias, cite full-poster § 0 Step 4)\n\n请立即修复违规再交付。cite [[feedback-must-reread-before-generating]] / [[feedback-must-audit-after-generating]]。"
+    },
+    {
+      "validator": "render-validator",
+      "exit_code": 2,
+      "output": "[FAIL:environment] probe-report: Chrome completed without producing the embedded render report"
+    }
+  ],
+  "gate_coverage": {
+    "status": "covered",
+    "hard_rules": 100,
+    "machine_checked": 100,
+    "visual_rules": 3,
+    "skills": [
+      {
+        "skill": "hotel-poster-notice",
+        "hard_rules": 6,
+        "machine_checked": 6,
+        "visual_rules": 0,
+        "status": "covered",
+        "rule_ids": [
+          "NOTICE-ASSET-001",
+          "NOTICE-HANGING-INDENT-002",
+          "NOTICE-TAG-SHRINK-003",
+          "NOTICE-STRUCTURE-CLOSED-004",
+          "NOTICE-REQUIRED-REFUND-TAIL-005",
+          "NOTICE-ORIENTAL-REFERENCE-006"
+        ]
+      },
+      {
+        "skill": "hotel-poster-package",
+        "hard_rules": 42,
+        "machine_checked": 42,
+        "visual_rules": 1,
+        "status": "covered",
+        "rule_ids": [
+          "PACKAGE-N-RULE-SCOPE-042",
+          "PACKAGE-N-FLOW-041",
+          "PACKAGE-ASCII-PARENS-038",
+          "PACKAGE-GROUP-CANDIDATES-039",
+          "PACKAGE-ASSET-FAMILY-001",
+          "PACKAGE-SOURCE-COPY-025",
+          "PACKAGE-SOURCE-COMPLETENESS-034",
+          "PACKAGE-ASSET-STRUCTURE-035",
+          "PACKAGE-RULE-BULLET-002",
+          "PACKAGE-DENSITY-003",
+          "PACKAGE-L-GEOMETRY-004",
+          "PACKAGE-L-BREATHING-005",
+          "PACKAGE-L-ROOM-TYPE-006",
+          "PACKAGE-L-STACKED-RULE-007",
+          "PACKAGE-BENEFIT-TAG-SOURCE-008",
+          "PACKAGE-RULE-CONTINUATION-038",
+          "PACKAGE-L-SEMICOLON-LINES-009",
+          "PACKAGE-A-STATE-010",
+          "PACKAGE-ORIENTAL-STYLE-011",
+          "PACKAGE-ORIENTAL-STROKE-012",
+          "PACKAGE-ROUTE-INDEPENDENT-VALIDATOR-019",
+          "PACKAGE-SOURCE-FACTS-V2-020",
+          "PACKAGE-BENEFIT-OWNERSHIP-021",
+          "PACKAGE-RELATION-RECHECK-022",
+          "PACKAGE-ROUTE-SELECTION-036",
+          "PACKAGE-BASE-FAMILY-IDENTITY-037",
+          "PACKAGE-HTML-BENEFIT-BINDING-023",
+          "PACKAGE-RENDER-OVERFLOW-014",
+          "PACKAGE-CARRIER-WIDTH-ALIGNMENT-027",
+          "PACKAGE-RULE-HOTEL-ENTITY-015",
+          "PACKAGE-A-ROOM-ATOMIC-016",
+          "PACKAGE-ORIENTAL-CELL-GEOMETRY-017",
+          "PACKAGE-L-ROOM-FIT-026",
+          "PACKAGE-BENEFIT-ITEM-GAP-028",
+          "PACKAGE-B-ASSET-FILL-029",
+          "PACKAGE-B-PRICE-SEMANTICS-030",
+          "PACKAGE-B-ROOM-TOKEN-WRAP-031",
+          "PACKAGE-B-MULTILINE-BREATHING-032",
+          "PACKAGE-COMPLETE-ROLES-033",
+          "PACKAGE-A-ROOM-FIT-030",
+          "PACKAGE-L-ROOM-FIT-035",
+          "PACKAGE-BENEFIT-SCOPE-040",
+          "PACKAGE-E-CONFIRMED-044"
+        ]
+      },
+      {
+        "skill": "hotel-poster-rooms",
+        "hard_rules": 13,
+        "machine_checked": 13,
+        "visual_rules": 1,
+        "status": "covered",
+        "rule_ids": [
+          "ROOMS-ASSET-001",
+          "ROOMS-META-UNIT-002",
+          "ROOMS-META-ORDER-004",
+          "ROOMS-CROP-005",
+          "ROOMS-BOTTOM-ALIGN-006",
+          "ROOMS-NAME-PARENS-007",
+          "ROOMS-ORIENTAL-HEADER-008",
+          "ROOMS-ORIENTAL-REFERENCE-009",
+          "ROOMS-HEADER-PHOTO-ALIGN-010",
+          "ROOMS-LONG-META-011",
+          "ROOMS-ORIENTAL-SCOPE-012",
+          "ROOMS-IMAGE-USAGE-013",
+          "ROOMS-NAME-FIT-015",
+          "ROOMS-COMPUTED-LAYOUT-014"
+        ]
+      },
+      {
+        "skill": "hotel-poster-zone1-narrative",
+        "hard_rules": 23,
+        "machine_checked": 23,
+        "visual_rules": 1,
+        "status": "covered",
+        "rule_ids": [
+          "ZONE1-S1-WORD-FIT-026",
+          "ZONE1-ASSET-001",
+          "ZONE1-IMAGE-COVER-002",
+          "ZONE1-SHARED-2L1P-004",
+          "ZONE1-CROP-003",
+          "ZONE1-SECTION-SPACING-005",
+          "ZONE1-STRUCTURE-CLOSED-006",
+          "ZONE1-MODULE-SECTION-BINDING-015",
+          "ZONE1-PDF-COPY-OPTIONAL-025",
+          "ZONE1-STYLE5-BODY-ALIGN-007",
+          "ZONE1-ADJACENT-LAYOUT-RHYTHM-008",
+          "ZONE1-OPENER-CONTENT-BOUNDARY-009",
+          "ZONE1-SPLIT3-GUTTER-010",
+          "ZONE1-SPLIT3-GUTTER-AFTER-011",
+          "ZONE1-SPLIT3-ROUTE-012",
+          "ZONE1-ORIENTAL-S1-013",
+          "ZONE1-ORIENTAL-SIDE-COPY-017",
+          "ZONE1-ORIENTAL-BODY-TYPOGRAPHY-018",
+          "ZONE1-FIVE-MOSAIC-3P2L-024",
+          "ZONE1-TRIPLE-GAP-020",
+          "ZONE1-CATALOG-ROLE-021",
+          "ZONE1-ASSET-EXTRACTION-022",
+          "ZONE1-CANONICAL-ASSET-ROUTING-023",
+          "ZONE1-VISIBLE-SEQUENCE-014"
+        ]
+      },
+      {
+        "skill": "hotel-poster-zone2-facilities",
+        "hard_rules": 16,
+        "machine_checked": 16,
+        "visual_rules": 0,
+        "status": "covered",
+        "rule_ids": [
+          "ZONE2-ASSET-001",
+          "ZONE2-TITLE-DOM-002",
+          "ZONE2-TITLE-STYLE-003",
+          "ZONE2-CROP-004",
+          "ZONE2-SEMANTICS-005",
+          "ZONE2-SINGLE-STORE-TITLE-FONT-010",
+          "ZONE2-LAYOUT-PADDING-008",
+          "ZONE2-ORIENTAL-BODY-TYPOGRAPHY-011",
+          "ZONE2-F1-S1-CHILL-LABEL-012",
+          "ZONE2-COMPOSER-BODY-014",
+          "ZONE2-SN-SECTION-BINDING-015",
+          "ZONE2-SECTION-COPY-OWNERSHIP-016",
+          "ZONE2-SHARED-2L1P-017",
+          "ZONE2-FIVE-MOSAIC-2L3P-019",
+          "ZONE2-F1-ODD-FEATURE-020",
+          "ZONE2-VERTICAL-FIRST-021"
+        ]
+      }
+    ]
+  },
+  "validated_at_ns": 1791879069226569000
+}

@@ -1,0 +1,41 @@
+@scope ([data-html-hero-layout="html-hero-02"]) {
+@font-face{font-family:HeroTitle;src:url("SiyinSong-Regular.ttf")}@font-face{font-family:ChillDIN;src:url("chill-din.otf")}
+*{box-sizing:border-box}:scope{width:790px;height:930px;position:relative;overflow:hidden;background:#1b2917;color:#f7f3e7}.photo{position:absolute;width:811px;height:1082px;left:0;top:-148.5px;max-width:none}.top-shade{position:absolute;inset:0 0 auto;height:640px;background:linear-gradient(180deg,rgba(40,63,7,.1463),rgba(70,102,23,.126) 60.22%,transparent)}
+.hero__top{position:absolute;top:32px;left:32px;right:40px;z-index:5;display:flex;align-items:flex-start;justify-content:space-between}.hero__logo{display:block;width:151px;height:38px;margin-top:4.5px;opacity:.75;filter:none;box-shadow:none}.price{display:flex;gap:5px;align-items:flex-end;white-space:nowrap;color:#fff;height:48px}.price span{font:400 28px/1 ChillDIN,sans-serif;position:relative}.price strong{font:700 56px/1 "DIN Alternate",sans-serif;letter-spacing:.4px;color:#ffa127;position:relative}
+.title{margin:0;font-weight:400}.character{position:absolute;font:400 160px/1 HeroTitle,"Songti SC",serif;letter-spacing:-5.333px;left:313px;width:170px;text-align:center}.first{top:202px}.last{top:483px}.quote{position:absolute;font:400 100px/1 "PingFang SC",sans-serif;letter-spacing:-3.333px}.open{left:200px;top:189px}.close{left:493px;top:523px}
+.midline{position:absolute;left:0;right:0;top:373px;height:80px}.hotel{position:absolute;top:12px;width:100%;text-align:center;font:700 32px/44px "Songti SC",serif;letter-spacing:1.778px;color:white}.english{position:absolute;top:55px;width:100%;padding-left:14px;text-align:center;font:900 18px/20px "Songti SC",serif;letter-spacing:14px;color:rgba(255,255,255,.8)}.place{position:absolute;top:0;font:700 26px/32px "Songti SC",serif;letter-spacing:.6px;color:#fbe8c8}.place.left{left:54.5px}.place.right{right:54px}.rule{position:absolute;top:33.5px;width:174px;height:1px}.rule.left{left:34px;background:linear-gradient(90deg,transparent,#fff 58%)}.rule.right{right:34px;background:linear-gradient(90deg,#fff 42%,transparent)}
+.bottom-fade{position:absolute;left:0;right:0;top:825px;height:107px;background:linear-gradient(180deg,rgba(250,246,242,0),rgba(250,246,242,.84) 71.25%,#faf6f2 96.4%)}.highlights{position:absolute;top:790px;left:61px;right:61px;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:start;text-align:center}.cn{font:700 28px/34px "Songti SC",serif;white-space:nowrap}.en{font:400 16px/20px "Songti SC",serif;letter-spacing:-.727px;margin-top:3px;color:#fff;opacity:.8;white-space:nowrap}
+
+.open{top:201px}
+.hotel{text-shadow:none}
+.price strong{transform:translateX(0)}
+
+/* SVG linearGradient-jztbmeb7bv-20: vertical white-to-transparent fill. */
+.english{color:transparent;background-image:linear-gradient(180deg,#fff 20.8142667%,rgba(255,255,255,0) 110.933561%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+
+/* Three-character title: upper pair stacked vertically, third below subtitle. */
+:scope[data-title-count="3"] .character.first{left:313px;width:170px;top:110px!important;display:flex;flex-direction:column;gap:12px;line-height:130px;white-space:normal}
+:scope[data-title-count="3"] .quote.open{left:200px;top:100px}
+
+/* Three-character version: smaller glyphs and an explicit vertical gap. */
+:scope[data-title-count="3"] .character{font-size:140px}
+:scope[data-title-count="3"] .quote.open{top:116px}
+
+/* Three-character composition: lower the upper group and tighten the lower gap. */
+:scope[data-title-count="3"] .character.first{top:155px!important}
+:scope[data-title-count="3"] .quote.open{top:161px}
+:scope[data-title-count="3"] .midline{top:418px}
+:scope[data-title-count="3"] .character.last{margin-top:10px}
+:scope[data-title-count="3"] .quote.close{top:533px}
+
+.title-group{position:absolute;inset:0;pointer-events:none}
+:scope[data-title-count="3"] .title-group{transform-origin:395px 410px;transform:translateY(-50px) scale(.85)}
+:scope[data-title-count="3"] .highlights{top:825px}
+
+}
+html,body{margin:0}.canvas{width:790px;position:relative;margin:auto}body:has(>.canvas){background:#dedbd5}
+
+@scope ([data-html-hero-layout="html-hero-02"]){.highlights{grid-template-columns:repeat(3,minmax(0,1fr))}.highlight{min-width:0}.en{white-space:normal;overflow-wrap:break-word}}
+
+/* Unified English subtitle opacity */
+[data-html-hero-layout="html-hero-02"] :is(.english,.highlights .en){opacity:.6}

@@ -1,0 +1,750 @@
+{
+  "id": "1:262",
+  "name": "Frame 62",
+  "type": "FRAME",
+  "x": 0,
+  "y": 6204,
+  "width": 790,
+  "height": 663,
+  "opacity": 1,
+  "fills": [
+    {
+      "type": "SOLID",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "color": {
+        "r": 0.9215686321258545,
+        "g": 0.9215686321258545,
+        "b": 0.9137254953384399
+      },
+      "boundVariables": {}
+    }
+  ],
+  "strokes": [],
+  "strokeWeight": 1,
+  "cornerRadius": 0,
+  "effects": [],
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 48,
+  "paddingTop": 40,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "paddingRight": 0,
+  "children": [
+    {
+      "id": "1:263",
+      "name": "Frame 137",
+      "type": "FRAME",
+      "x": 0,
+      "y": 40,
+      "width": 790,
+      "height": 91,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:264",
+          "name": "Frame 60",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 790,
+          "height": 64,
+          "opacity": 1,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:265",
+              "name": "购买须知",
+              "type": "TEXT",
+              "x": 320,
+              "y": 0,
+              "width": 150,
+              "height": 64,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "effects": [],
+              "text": "购买须知",
+              "segments": [
+                {
+                  "characters": "购买须知",
+                  "start": 0,
+                  "end": 4,
+                  "fontSize": 44,
+                  "fontName": {
+                    "family": "ChillDINGothic",
+                    "style": "Bold",
+                    "variationSettings": {
+                      "wdth": 850,
+                      "wght": 700
+                    }
+                  },
+                  "lineHeight": {
+                    "unit": "AUTO"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.16078431904315948,
+                        "g": 0.1764705926179886,
+                        "b": 0.16470588743686676
+                      },
+                      "boundVariables": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:266",
+          "name": "Frame 133",
+          "type": "FRAME",
+          "x": 0,
+          "y": 64,
+          "width": 790,
+          "height": 27,
+          "opacity": 1,
+          "fills": [],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": [],
+          "layoutMode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:267",
+              "name": "NOTICE",
+              "type": "TEXT",
+              "x": 356,
+              "y": 0,
+              "width": 78,
+              "height": 27,
+              "opacity": 1,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.49224382638931274,
+                    "g": 0.49224382638931274,
+                    "b": 0.49224382638931274
+                  },
+                  "boundVariables": {}
+                }
+              ],
+              "strokes": [],
+              "strokeWeight": 1,
+              "effects": [],
+              "text": "NOTICE",
+              "segments": [
+                {
+                  "characters": "NOTICE",
+                  "start": 0,
+                  "end": 6,
+                  "fontSize": 22,
+                  "fontName": {
+                    "family": "Helvetica Neue",
+                    "style": "Light"
+                  },
+                  "lineHeight": {
+                    "unit": "AUTO"
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.49224382638931274,
+                        "g": 0.49224382638931274,
+                        "b": 0.49224382638931274
+                      },
+                      "boundVariables": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1:268",
+      "name": "Frame 61",
+      "type": "FRAME",
+      "x": 0,
+      "y": 179,
+      "width": 790,
+      "height": 484,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 12,
+      "paddingTop": 0,
+      "paddingBottom": 84,
+      "paddingLeft": 32,
+      "paddingRight": 32,
+      "children": [
+        {
+          "id": "1:269",
+          "name": "【入住人数】可入住2大，至多加2位儿童（12岁以下）",
+          "type": "TEXT",
+          "x": 32,
+          "y": 0,
+          "width": 726,
+          "height": 34,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "【入住人数】可入住2大，至多加2位儿童（12岁以下）\r",
+          "segments": [
+            {
+              "characters": "【入住人数】",
+              "start": 0,
+              "end": 6,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Semibold"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            },
+            {
+              "characters": "可入住2大，至多加2位儿童（12岁以下）\r",
+              "start": 6,
+              "end": 27,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:270",
+          "name": "【加床政策】不可以加床；",
+          "type": "TEXT",
+          "x": 32,
+          "y": 46,
+          "width": 726,
+          "height": 34,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "【加床政策】不可以加床；\r",
+          "segments": [
+            {
+              "characters": "【加床政策】",
+              "start": 0,
+              "end": 6,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Semibold"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            },
+            {
+              "characters": "不可以加床；\r",
+              "start": 6,
+              "end": 13,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:271",
+          "name": "【宠物规则】不可携带宠物",
+          "type": "TEXT",
+          "x": 32,
+          "y": 92,
+          "width": 726,
+          "height": 34,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "【宠物规则】不可携带宠物\r",
+          "segments": [
+            {
+              "characters": "【宠物规则】",
+              "start": 0,
+              "end": 6,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Semibold"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            },
+            {
+              "characters": "不可携带宠物\r",
+              "start": 6,
+              "end": 13,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:272",
+          "name": "【门店联系电话】15281597878",
+          "type": "TEXT",
+          "x": 32,
+          "y": 138,
+          "width": 726,
+          "height": 34,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "【门店联系电话】15281597878\r",
+          "segments": [
+            {
+              "characters": "【门店联系电话】",
+              "start": 0,
+              "end": 8,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Semibold"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            },
+            {
+              "characters": "15281597878\r",
+              "start": 8,
+              "end": 20,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:273",
+          "name": "【礼遇使用规则】未使用套餐礼遇不可折现,本套餐不可与其他优惠 同时享用,套餐内容仅限在当次入住期间用;",
+          "type": "TEXT",
+          "x": 32,
+          "y": 184,
+          "width": 726,
+          "height": 68,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "【礼遇使用规则】未使用套餐礼遇不可折现,本套餐不可与其他优惠             \n                        同时享用,套餐内容仅限在当次入住期间用;\r",
+          "segments": [
+            {
+              "characters": "【礼遇使用规则】",
+              "start": 0,
+              "end": 8,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Semibold"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            },
+            {
+              "characters": "未使用套餐礼遇不可折现,本套餐不可与其他优惠             \n                        同时享用,套餐内容仅限在当次入住期间用;\r",
+              "start": 8,
+              "end": 89,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:274",
+          "name": "【退改规则】本套餐支持有效期内未预约使用随时退，过期自动退； 一经预约或部分预约即视为核销，将不退不改，敬请合 理安排您的出行时间（其他具体套餐预约规则详见底部 购买须知）。",
+          "type": "TEXT",
+          "x": 32,
+          "y": 264,
+          "width": 726,
+          "height": 136,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.16078431904315948,
+                "g": 0.1764705926179886,
+                "b": 0.16470588743686676
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "【退改规则】本套餐支持有效期内未预约使用随时退，过期自动退；   \n                  一经预约或部分预约即视为核销，将不退不改，敬请合 \n                  理安排您的出行时间（其他具体套餐预约规则详见底部 \n                  购买须知）。\r",
+          "segments": [
+            {
+              "characters": "【退改规则】",
+              "start": 0,
+              "end": 6,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Semibold"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            },
+            {
+              "characters": "本套餐支持有效期内未预约使用随时退，过期自动退；   \n                  一经预约或部分预约即视为核销，将不退不改，敬请合 \n                  理安排您的出行时间（其他具体套餐预约规则详见底部 \n                  购买须知）。\r",
+              "start": 6,
+              "end": 147,
+              "fontSize": 24,
+              "fontName": {
+                "family": "PingFang SC",
+                "style": "Regular"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.16078431904315948,
+                    "g": 0.1764705926179886,
+                    "b": 0.16470588743686676
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

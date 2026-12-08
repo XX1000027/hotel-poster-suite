@@ -1,0 +1,33 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "J",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790652882445490000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-J-compact-price.html",
+  "sha256": "175a9d9a6c18a783a43f81bec39cae7c765b75cb201a56456a5347f57beef722",
+  "request": "下一个？",
+  "content": "Original J sample only, not validated sales content",
+  "preserve": [
+    "710px cards,86px header,100px minimum price region,24px card gap",
+    "benefits padding32px40px34px,28px category gap,12px item gap",
+    "rules within own J benefit carrier,32px margin/padding,12px row gap"
+  ],
+  "overrides": {
+    "visual": "Wild title, poster background, header gradient,cream fill with original benefit fade, green price,26px category brackets,rulekey27/body25"
+  },
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "benefit_alignment": {
+      "request": "还是老样子 权益内容左边对齐",
+      "layout": "category above content, same visible left edge as rules",
+      "selectors": {
+        ".shared-benefit": "flex-direction:column;gap:12px",
+        ".shared-benefit__tag": "margin-left:-.61em"
+      },
+      "preserved": "26px categories;40px carrier inset;28px category group spacing;12px content item spacing"
+    }
+  },
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-J-wild-luxury.html",
+  "confirmation": "算了这样也行，下一个layout/"
+}

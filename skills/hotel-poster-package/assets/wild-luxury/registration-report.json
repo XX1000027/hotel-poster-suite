@@ -1,0 +1,181 @@
+{
+  "style": "wild-luxury",
+  "layout": "H-STORE-HEADER",
+  "registration_status": "registered-user-approved",
+  "authorization": "用户确认视觉校正后明确要求：好的，现在进行登记",
+  "asset": "package-H-store-header-wild-luxury.html",
+  "sha256": "209331a8e9ab5c4c53d6b6809f4aafad0c952d50bc3685aaa4fbd3b4e2a5ee4a",
+  "verified_scope": [
+    "complete-role-roots",
+    "local-resource-closure",
+    "browser-user-confirmed-alignment",
+    "registry-resolution"
+  ],
+  "resource_hashes": [
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/authoring-reference/fonts/ChillDINGothicVF.ttf",
+      "sha256": "305d32d1f2cf5097a1cc9572478d006b3c2b4c3773175a5ef391de8a5f3c5758"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/authoring-reference/fonts/AlibabaPuHuiTi-2-45-Light.ttf",
+      "sha256": "487fe081aa8dae0cdc8aba1c76e594ac384a4e8faf4702c4077f1ad2de2e5a5a"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf",
+      "sha256": "26ba18472bdf8115ea7990f6798b12ef02ac6462993811c0974565de1c4bcc26"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/authoring-reference/fonts/FZJunHJW_Cu.TTF",
+      "sha256": "b648785871d54ea90f3c1a1119c9b29746a4400bb5441ef7df96c2145e2d515c"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/wild-luxury/theme.css",
+      "sha256": "82fddb507455ef273b2eabd7b661762d8f66669e204f6d95e4b9cad7bd056d1b"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/wild-luxury/fonts/FliggyFont-Bold.ttf",
+      "sha256": "ea1aa30bf8ac533e7b40f44ccb75ce43537228baaf205720b5f69bca52c668e2"
+    },
+    {
+      "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/assets/wild-luxury/fonts/Bickham Script Pro Semibold.ttf",
+      "sha256": "42d65402edd248ba1d2ca4faa1914bb3c748278f3a0827d51fd6bbfdde968748"
+    }
+  ],
+  "browser": {
+    "height": 1236,
+    "overflow": [
+      {
+        "tag": "H2",
+        "class": "",
+        "scroll": 204,
+        "client": 194
+      }
+    ],
+    "fonts": [
+      {
+        "family": "WildChill",
+        "status": "loaded"
+      },
+      {
+        "family": "WildLight",
+        "status": "loaded"
+      },
+      {
+        "family": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "family": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "family": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "family": "WildScript",
+        "status": "loaded"
+      }
+    ],
+    "carriers": [
+      {
+        "role": "price-room",
+        "x": 40,
+        "width": 710
+      },
+      {
+        "role": "benefits",
+        "x": 41,
+        "width": 708
+      },
+      {
+        "role": "benefits",
+        "x": 40,
+        "width": 710
+      },
+      {
+        "role": "rules",
+        "x": 40,
+        "width": 710
+      }
+    ],
+    "alignment": {
+      "benefitColumns": [
+        {
+          "tagX": 53.5,
+          "bodyX": 136.5,
+          "color": "rgb(3, 44, 19)",
+          "bracketColor": "rgb(143, 203, 69)"
+        },
+        {
+          "tagX": 53.5,
+          "bodyX": 136.5,
+          "color": "rgb(3, 44, 19)",
+          "bracketColor": "rgb(143, 203, 69)"
+        },
+        {
+          "tagX": 403.5,
+          "bodyX": 486.5,
+          "color": "rgb(3, 44, 19)",
+          "bracketColor": "rgb(143, 203, 69)"
+        },
+        {
+          "tagX": 53.5,
+          "bodyX": 136.5,
+          "color": "rgb(3, 44, 19)",
+          "bracketColor": "rgb(143, 203, 69)"
+        },
+        {
+          "tagX": 403.5,
+          "bodyX": 486.5,
+          "color": "rgb(3, 44, 19)",
+          "bracketColor": "rgb(143, 203, 69)"
+        }
+      ],
+      "headerCenterDelta": 0,
+      "baselines": [
+        352.5,
+        352.5,
+        353.5,
+        352.5
+      ],
+      "ruleKeySize": "27px",
+      "ruleWeights": [
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400",
+        "400"
+      ],
+      "titleLayers": {
+        "copy": "1",
+        "accent": "0"
+      }
+    }
+  },
+  "legacy_diagnostics": {
+    "status": "failed",
+    "output": "\n=== /__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-H-store-header-wild-luxury.html ===\n❌ Layout H `.pkg-card` 外描边必须使用 `1px solid var(--pkg-stroke, ...)`。\n❌ Layout H 明训变体 `.pkg-card__price-text` 必须 `align-items:flex-end`。\n❌ 权益类别 `娱` 必须归并到 `享`，不能作为独立可见类别；将项目原文并入同一作用范围的享类 carrier。\n❌ 使用规则中的门店名称必须加粗（`.pkg-rule-hotel` font-weight 至少 600）。\n"
+  },
+  "notes": [
+    "H2圆环超出文字盒10px，位于模块标题容器内；无文字裁切。",
+    "业务文案仅作样例；使用时读取当前项目内容合同。",
+    "保留用户确认的本机字体版本，不宣称与Figma字体完全一致。",
+    "其余package layout仍按需适配。"
+  ],
+  "asset_sha256": "ed6be4c41ea85a2997b90ba29a7a9c6407be958ee8f05340a5dfc56aa952c08a",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

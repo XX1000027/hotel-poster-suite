@@ -1,0 +1,19 @@
+{
+  "status": "registered-user-approved",
+  "scope": "style overlay and approved composition, not a new canonical photo layout",
+  "checks": {
+    "user_approval": true,
+    "resources_present": true,
+    "render_evidence": "approved-reference/render-report.json",
+    "canonical_geometry": "double-stack710x360 gap12; Style5 325/369 gap16 height430 preserved"
+  },
+  "spec_diagnostics": {
+    "status": "failed",
+    "finding": "Generic Zone1 body validator expects24px/1.6; approved wild-luxury centered body is26px/41.858px. Preserved, not relabelled passed."
+  },
+  "limitations": [
+    "Art PNG contains its original pale-green background; re-evaluate on another background.",
+    "Absolute art top69.766px is calibrated to this single-line opener; preserve ~6px overlap relative to S1 when opener height changes.",
+    "Other layouts require actual project adaptation and visual verification."
+  ]
+}

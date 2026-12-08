@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "scope": "Zone1 single-section canonical assets split from or normalized against the former combined catalog",
+  "registry": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/public-area-photo-layout-registry.json",
+  "asset_role": "canonical-selectable",
+  "routes": [
+    {
+      "registry_id": "single-full",
+      "asset": "assets/zone1-single-landscape.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "single-full",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "double-stack",
+      "asset": "assets/zone1-double-landscape-stack.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "double-stack",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "layout-1l2s1l",
+      "asset": "assets/zone1-four-landscape-1l2s1l.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "layout-1l2s1l",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "top1-bottom2",
+      "asset": "assets/zone1-top1-bottom2.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "top1-bottom2",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "top2-bottom1",
+      "asset": "assets/zone1-top2-bottom1.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "top2-bottom1",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "layout-triple",
+      "asset": "assets/zone1-triple-portrait.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "layout-triple",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "landscape-plus-triple-portrait",
+      "asset": "assets/zone1-landscape-plus-triple-portrait.html",
+      "identity_attribute": "data-zone1-recipe",
+      "identity_token": "landscape-plus-triple-portrait",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "registry_id": "split3",
+      "asset": "assets/zone1-split3.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "layout-split3",
+      "copy_slots": [
+        "body"
+      ]
+    },
+    {
+      "registry_id": "style5-1p1l-embedded-copy",
+      "asset": "assets/zone1-style5-embedded-copy.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "style5-1p1l-embedded-copy",
+      "copy_slots": [
+        "body"
+      ]
+    },
+    {
+      "registry_id": "style5-1p1l-embedded-copy-mirror",
+      "asset": "assets/zone1-style5-embedded-copy-mirror.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "style5-1p1l-embedded-copy-mirror",
+      "copy_slots": [
+        "body"
+      ]
+    },
+    {
+      "registry_id": "layout-5mosaic-3p2l",
+      "asset": "assets/zone1-5mosaic-mixed-orientation.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "layout-5mosaic-3p2l",
+      "copy_slots": [
+        "body"
+      ],
+      "copy_optional": true
+    },
+    {
+      "registry_id": "overlap-two-plus-three",
+      "asset": "assets/zone1-overlap-two-plus-three.html",
+      "identity_attribute": "data-zone1-layout",
+      "identity_token": "overlap-two-plus-three",
+      "copy_slots": [
+        "title",
+        "body"
+      ]
+    }
+  ]
+}

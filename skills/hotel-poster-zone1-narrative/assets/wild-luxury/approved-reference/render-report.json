@@ -1,0 +1,56 @@
+{
+  "images": [
+    {
+      "src": "assets/wild-retreat.png",
+      "loaded": true
+    },
+    {
+      "src": "assets/main-photo.png",
+      "loaded": true
+    },
+    {
+      "src": "assets/right-top.png",
+      "loaded": true
+    },
+    {
+      "src": "assets/left-photo.png",
+      "loaded": true
+    },
+    {
+      "src": "assets/right-bottom.png",
+      "loaded": true
+    }
+  ],
+  "overflow": [],
+  "sections": 2,
+  "spacing": [
+    {
+      "imageToCopy": 26,
+      "ring": {
+        "width": "31.5px",
+        "border": "7px",
+        "left": "-6px",
+        "top": "-3px",
+        "zIndex": "-1"
+      }
+    },
+    {
+      "imageToCopy": null,
+      "ring": {
+        "width": "auto",
+        "border": "0px",
+        "left": "auto",
+        "top": "auto",
+        "zIndex": "auto"
+      }
+    }
+  ],
+  "artWordGap": -5.984375,
+  "sectionGap": 64,
+  "fonts": [
+    {
+      "name": "WildFliggy",
+      "status": "loaded"
+    }
+  ]
+}

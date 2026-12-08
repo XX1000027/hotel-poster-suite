@@ -1,0 +1,59 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "E",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "现在进行登记",
+  "base_asset": "../package-E-shanxuepan.html",
+  "scope": "Complete E family: multiple price tiers, room lists, shared vertical benefits and outside rules. Sample copy only.",
+  "price_number_transform": "translateY(0px)",
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 78,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "WildChill",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "b7fcd22a12ce41c5cd67318110988b1658460377a6d8a38ccce4647cbc7e8482",
+  "css_sha256": "d2c1f6e18219b20c6860d08ea7e7d8aaf0349bf829b79a75a97846e11d61a4ca",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "benefit_body_left_inset": 15.86,
+  "benefit_body_alignment": "opening corner bracket visible left edge",
+  "latest_confirmation": {
+    "quote": "现在可以进行登入了",
+    "scope": "benefit body left edge aligned with 「"
+  },
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

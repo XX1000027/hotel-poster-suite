@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "poster_width_px": 790,
+  "content_width_px": 710,
+  "content_inset_px": 40,
+  "module_gap_px": 100,
+  "tolerance_px": 0.5,
+  "theme_profiles": {
+    "default": {
+      "root_style_variant": "",
+      "module_title_cn_px": 44,
+      "module_title_cn_weight": 400,
+      "module_title_en_px": 22,
+      "module_title_en_weight": 400,
+      "module_title_font_family": "HYRuiYiSong",
+      "package_price_title_font_family": "FliggyFont",
+      "package_price_title_font_weight": 900
+    },
+    "oriental": {
+      "root_style_variant": "oriental",
+      "module_title_cn_px": 44,
+      "module_title_cn_weight": 700,
+      "module_title_en_px": 22,
+      "module_title_en_weight": 400,
+      "module_title_font_family": "Songti SC",
+      "package_price_title_font_family": "Songti SC",
+      "package_price_title_font_weight": 700,
+      "package_price_title_color": "rgb(93, 69, 62)",
+      "package_benefit_tag_color": "rgb(37, 21, 10)",
+      "accent_width_px": 26,
+      "accent_height_px": 30,
+      "room_header_width_px": 710,
+      "room_header_height_px": 72,
+      "room_name_px": 32,
+      "room_name_weight": 400,
+      "room_meta_px": 22,
+      "room_meta_weight": 400,
+      "package_header_height_px": 74,
+      "package_header_copy_px": 26,
+      "package_header_copy_weight": 500,
+      "zone1_heading_font_family_any": [
+        "Songti SC",
+        "STSong",
+        "SimSun"
+      ],
+      "zone1_body_font_family_any": [
+        "Sky Heart Clear Serif SC",
+        "Songti SC",
+        "STSong"
+      ],
+      "zone1_heading_color": "rgb(93, 69, 62)",
+      "zone1_body_color_any": [
+        "rgb(93, 69, 62)",
+        "rgb(136, 113, 106)"
+      ]
+    },
+    "wild-luxury": {
+      "root_style_variant": "wild-luxury",
+      "module_title_cn_px": 44,
+      "module_title_cn_weight": 400,
+      "module_title_en_px": 40,
+      "module_title_en_weight": 400,
+      "module_title_font_family": "WildFliggy",
+      "package_price_title_font_family": "ChillDINGothic",
+      "package_price_title_font_weight": 500
+    },
+    "modern": {
+      "root_style_variant": "modern",
+      "module_title_cn_px": 44,
+      "module_title_cn_weight": 700,
+      "module_title_font_family": "ModernChill",
+      "module_title_en_px": 22,
+      "module_title_en_weight": 300
+    }
+  },
+  "oriental_fail_closed_rules": [
+    {
+      "id": "TD-ORIENTAL-ROOM-ALIGN-019",
+      "description": "Every Oriental room header shares the exact rendered left edge and width of its room photo frame."
+    },
+    {
+      "id": "TD-ORIENTAL-ZONE1-COVERAGE-020",
+      "description": "Every Tongdui Zone1 group in an Oriental poster uses Oriental computed heading/body typography and colors; default Fliggy/green residue is forbidden."
+    },
+    {
+      "id": "TD-ORIENTAL-BENEFIT-ICON-021",
+      "description": "Every visible non-N Oriental Package benefit tag contains one visible semantic data-benefit-icon node."
+    },
+    {
+      "id": "TD-ZONE1-MODULE-BINDING-024",
+      "description": "Every planned Zone1 module maps to one unique, non-nested sibling data-zone1-section-id container."
+    },
+    {
+      "id": "TD-ZONE1-SECTION-GAP-025",
+      "description": "Adjacent independent Zone1 section containers keep the canonical 64px computed boundary gap."
+    }
+  ],
+  "render_execution_fail_closed_rules": [
+    {
+      "id": "TD-RENDER-REPORT-022",
+      "description": "A browser probe that produces no machine-readable report is a render-stage failure."
+    },
+    {
+      "id": "TD-RENDER-EXEC-023",
+      "description": "Browser launch, timeout, input, or report-write errors are persisted as render-stage failures."
+    }
+  ],
+  "package_price_title_selectors": [
+    ".pkg-dense-price-text",
+    "[data-package-price-title]"
+  ],
+  "zone1_frame_selectors": [
+    ".layout-1t2b",
+    ".layout-1plus-pairs",
+    ".layout-5mosaic",
+    ".layout-split3",
+    ".layout-triple",
+    ".landscape-frame",
+    ".grp",
+    ".grp-mirror",
+    ".zone1-overlap"
+  ],
+  "room_frame_selectors": [
+    ".room__main",
+    ".room__pair"
+  ],
+  "package_gradient_assets": {
+    "package-E-shanxuepan.html": {
+      "selector": ".benefits",
+      "solid_until_percent": 72,
+      "fade_to_percent": 100,
+      "end_alpha": 0,
+      "mode": "solid-then-transparent"
+    }
+  },
+  "wild_luxury_fail_closed_rules": [
+    {
+      "id": "TD-WILD-TITLE-026",
+      "description": "Shared Wild title: canonical fonts,40% ring behind text and English subtitle."
+    },
+    {
+      "id": "TD-WILD-ROOM-027",
+      "description": "Wild room header76px,Jun font,photo-edge alignment."
+    },
+    {
+      "id": "TD-WILD-ZONE1-028",
+      "description": "Every rendered opener uses Wild typography and narrative marker."
+    },
+    {
+      "id": "TD-WILD-NOTICE-029",
+      "description": "Wild notice24/36 PingFang,regular body and600 labels."
+    }
+  ]
+}

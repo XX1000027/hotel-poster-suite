@@ -1,0 +1,2502 @@
+{
+  "version": 1,
+  "generated_from": [
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+  ],
+  "semantics": "Descriptions are copied verbatim from contracts; this index is non-authoritative navigation metadata.",
+  "rule_count": 188,
+  "rules": [
+    {
+      "id": "FP-ASSET-FAMILY-006",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Package price, benefits and rules use one source asset family whose capabilities are declared by explicit data-package-role markers; layout names and CSS class names cannot imply missing roles.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ASSET-GRADIENT-STRUCTURE-015",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Theme adaptation may recolor gradients but cannot replace an asset gradient with a flat fill or a different gradient function/layer structure without a frozen property-level override.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-CONFIRMED-CHOICES-037",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Check each confirmed project style and each paragraph in its contracted section; never replace confirmed mapping from paragraph counts.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-CONTENT-PROVENANCE-016",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Every visible poster text node must derive from the corresponding module's frozen effective source literals (PDF baseline reconciled with subsequent explicit user messages in the same task), canonical module copy, preflight topbar/opener copy, or that module's explicit structural literal allowlist. Before final validation the agent reviews those user messages and updates existing field records with traceable instructions; unchanged fields retain the PDF baseline and the latest explicit instruction controls each amended field. Existing HTML, page content and assistant completion claims are not amendment authorization. A phrase occurring elsewhere in the PDF is not valid provenance; unauthorized cross-module reuse, summaries and invented copy are forbidden. Every rendered module has one unique data-copy-module root checked against integrity_contract.module_copy_contract.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-DEFAULT-BODY-FONT-ISOLATION-030",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "A non-Oriental full poster must not compute any registered body-copy role with an Oriental-only font family. Shared geometry assets may not leak style-specific body typography into `poster_style.id=default`.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-FINAL-VISUAL-REVIEW-035",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Final composed HTML requires current human visual review evidence for Hero height and subject relations, Zone1 crop/copy/component flow, and Modern Package C content-block centering and wrapping. Module changes invalidate related evidence; machine checks do not certify visual correctness and do not change PNG export policy.",
+      "checker": [
+        "asset-harness",
+        "human-visual",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-HERO-BITMAP-OCR-017",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "A finished Hero bitmap must pass OCR exact-match and position-band checks for its visible title, price and every visible highlight; hidden or overlaid HTML text is not evidence for baked bitmap content. Before freezing, reconcile hero_bitmap_ocr title/price/highlights with the PDF baseline and subsequent explicit user changes in the same task; the latest explicit field update wins. Do not infer authorization from the bitmap or assistant completion claims. Exact text inside its band but below the confidence threshold requires review, not a claim of wrong price or an automatic pass. Only this low-confidence case may use a field-specific human_reviews entry with confirmed:true, reviewer:user, scope:visible-text, exact text, current image_sha256, task_id, message_ref and user_quote; the agent verifies the actual same-task user message, not a generic export approval. Record accepted evidence separately as manual_matches. Changed image or field text invalidates the review. Wrong text, wrong position, empty OCR and execution failures remain blocking; other fields remain checked. Tests: tests/test_hero_final_price_review.py.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-HERO-COMPOSITION-033",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Every registered Touring Hero layout resolves HTML element ownership from the canonical overlay registry. The frozen plan declares layout_id, composition_mode and optional variant; the final .hero root repeats the registered attributes and contains exactly the required HTML overlays while excluding forbidden generic or duplicated elements. The generic hero-topbar remains available only to unregistered fallback layouts.",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "FP-HERO-TOPBAR-008"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-HERO-FADE-010",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Hero soft fade uses the approved smoothstep curve, allowed height range, and the exact poster ground endpoint.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-HERO-TOPBAR-008",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Legacy unregistered-layout fallback only: Hero topbar address copy and computed typography match the locked contract. HTML Layout06 may explicitly declare preflight.hero_topbar.mode=logo-only with an empty address, matching its registered logo-only asset; the rendered topbar must contain the logo and no address. Other layouts retain address checks.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-INTEGRITY-CONTRACT-018",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "v2 plans bind source precedence, structured titles, static Zone2 layout markers and padding, field-scoped numeric edits, image ownership/uniqueness and narrowly scoped CSS overrides from source HTML before runtime code executes.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-MODULE-BOUNDARY-GAP-014",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Every adjacent full-poster module boundary renders exactly one 100px gap; tail padding or margin cannot stack with the next module entry spacing.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-MODULE-SPACING-012",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Each real Package/Public/Rooms/Notice entry owns exactly 100px computed top padding and cannot be an empty spacer.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ORIENTAL-MODULE-COVERAGE-026",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "An Oriental full poster must pass complete rendered coverage for the modules required by the frozen modules[].id and integrity_contract.module_copy_contract. Each planned Package, Zone1, Zone2, Rooms or Notice module requires passed == total > 0. An unplanned and absent module is not-applicable, not a missing-module error; all actually rendered units still require canonical Oriental typography, color and geometry. Module presence is not inferred from output DOM or title visibility. Root declarations or a single Oriental opener are insufficient.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ORIENTAL-SEMANTIC-VALIDATOR-027",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental Package requires the selected layout's registered complete Oriental family, never a temporary base-asset-plus-components fallback. Zone2, Rooms and Notice use base assets with their Oriental semantic theme unless structure requires a dedicated asset; Zone1 S1 uses its registered Oriental structural asset. Every Oriental full-poster plan declares oriental-semantic. Harness and browser share the planned module scope from FP-ORIENTAL-MODULE-COVERAGE-026: require positive complete coverage for planned modules, allow absent unplanned modules, and reject incomplete coverage for any rendered module. The Harness records a separate executed result backed by a successful current browser run. This branch does not run for default-style plans.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ORIENTAL-THEME-022",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental posters freeze the canonical shared theme and Hero reference, declare the Oriental root variant, and expose the locked ink, heading, body, accent, line and paper tokens without changing non-Oriental posters.",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ORIENTAL-TITLE-ACCENT-020",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental posters freeze one canonical 26×30 orange top-to-transparent title accent; every visible Package, Zone2, Rooms and Notice module title uses it centered behind the Chinese title, while Zone1 must not use it.",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ORIENTAL-TITLE-BRACKETS-021",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental Package, Zone2, Rooms and Notice module titles render ASCII square brackets through the canonical theme while preserving canonical unbracketed source text; Zone1 narrative copy titles remain unbracketed. In single-store and exchange posters, every decorated opener and standard module title uses relative pseudo-elements offset upward by 0.06em with zero left/right margins; source-parenthesis and narrative-title exclusions remain unchanged.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ORIENTAL-TITLE-FONT-023",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Every visible standard module title in an Oriental poster uses the canonical Songti family. Package Layout N and Zone1 remain governed by their no-standard-title states; the rule does not create missing titles.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-PACKAGE-N-NO-TITLE-005",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Package Layout N suppresses both CN and EN module title.",
+      "checker": [
+        "preflight",
+        "poster-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-PACKAGE-ROUTE-RANK-031",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Full Poster accepts source_facts_v2 as the sole Package route input and calls the Package v2 model during freeze to generate relation_signature, ranked_candidates, candidate_assessment and selected_layout. Legacy source_facts, price_room_binding, benefit_scope, container_relationship, eligible_layouts, recommended_layout, assessment status/priority and manually conflicting derived values are rejected.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-PACKAGE-ROUTE-SELECTION-032",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Full Poster delegates Package candidate derivation, source-aware assessment and selection to the shared Package v2 model. The first candidate is the default; selecting another compatible candidate requires a frozen selection_override with an allowed authority source, reason and quote. Package family layout must equal the resolved selection.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "FP-PACKAGE-ROUTE-RANK-031"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-PNG-EXPORT-011",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Final PNG is captured from the .poster element and is exactly 790px wide; browser viewport gutters are forbidden.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-PUBLIC-PORTRAIT-STACK-034",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "The shared portrait-stack-1p2l atom preserves a 325x536 portrait, two 377x264 landscapes, 8px gaps and 710x536 bounds; its top-landscape composition adds a 710x400 image and an 8px gap. Optional image labels do not overflow.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-SINGLE-STORE-TITLE-FONT-025",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Every visible Package, Zone2, Rooms and Notice standard module title in a single-store full poster uses the canonical Songti family. An Oriental theme may add the canonical accent and brackets but does not change the title font family. Layouts with a contractually absent standard title remain absent. FliggyFont is reserved for Tongdui poster title systems.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [
+        "FP-STANDARD-TITLE-FONT-024",
+        "FP-ORIENTAL-TITLE-FONT-023"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-STANDARD-TITLE-FONT-024",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Every visible standard module title in a non-Oriental poster uses the canonical Fliggy font family. Oriental posters remain governed by FP-ORIENTAL-TITLE-FONT-023.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-TITLE-DOM-002",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Standard module titles use the canonical CN and EN DOM and copy. The asset harness checks the actual DOM before browser rendering, so a Chrome failure cannot hide a missing component.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-TITLE-STATE-001",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Every rendered module declares standard or none title state before HTML.",
+      "checker": [
+        "preflight",
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-TITLE-STYLE-003",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Canonical module-title typography and spacing are checked from browser computed styles.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-TOURING-RUN-BINDING-013",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "A Touring-generated Hero is bound to one independently validated version 2 run, selected result ID, frozen output hash, and the exact local file referenced by final HTML.",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-VALIDATOR-EXECUTION-019",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Final harness validation must run with --run-validators; plans containing package assets must execute the package validator, and the browser render validator may not be skipped.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-VISIBLE-PARENTHESES-029",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Visible full-poster copy uses paired ASCII parentheses `()` in both styles; fullwidth, duplicated and unpaired parentheses are forbidden. Join inline text fragments within their copy-module owner for pairing. The hidden attribute excludes source-evidence nodes, but aria-hidden alone never exempts visible parentheses.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-VISUAL-CROP-007",
+      "skill": "hotel-poster-full-poster",
+      "level": "visual",
+      "status": "current",
+      "description": "Human visual review covers image crop quality, overall color harmony, and cross-module transitions/whitespace/rhythm. An explicit user request to export or deliver the PNG constitutes approval; no separate per-item confirmation is required.",
+      "checker": [
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ZONE1-NO-EN-004",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone1 opener has no generic English module subtitle.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ZONE1-OPENER-009",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Full-poster owns the Zone1 opener for both atomic Zone1 and bundled Public Area assets. Its title element must expose the canonical `opener__name` role and a canonical text-only content model: single-line titles contain no child elements, semantic two-line titles contain only one source-preserving br, and both reproduce data-opener-title-source without spacer nodes or invisible-character compensation. The component uses 44px by default, preserves semantic wrapping, remains actually centered inside 710px, and restricts 40/38/36px step-down to recorded measured overflow. Rendered opener addresses retain the canonical 24px size. Oriental source names containing a complete ASCII or Chinese parenthetical group anywhere omit decorative square brackets and data-oriental-title; names without a parenthetical group retain both. Computed pseudo-element content is checked after theme composition. In semantic-two-line mode the computed line-height is 1.2 times the actual font size (44px yields 52.8px); smaller approved font sizes retain the same ratio.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE1-OPENER-ORIENTAL-BRACKET-014",
+        "PUBLIC-OPENER-DOM-001",
+        "PUBLIC-OPENER-TITLE-002",
+        "PUBLIC-OPENER-PARENTHETICAL-008",
+        "PUBLIC-OPENER-ADDRESS-003"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "FP-ZONE1-OPENER-SPACING-028",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Full-poster owns Zone1 opener spacing: title-to-address is 16px; address-to-first-content is 160px for the modern style and 48px otherwise. Preserve explicit user-approved project overrides.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "HERO-PHOTO-FIT-016",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Opt-in inset photo carriers cover the Hero width and reach its bottom, independently from guide decoration.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-GRADIENT-043",
+      "skill": "hotel-poster-full-poster",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L gradient geometry stays canonical while project color tokens remain independent; keep 34px internal padding without negative margin compensation.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json"
+    },
+    {
+      "id": "HERO-ASSET-001",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Selected hero asset DOM and protected CSS are frozen before rendering.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-CROP-004",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "A user-supplied finished Hero bitmap is rendered at its exact source aspect ratio unless the user explicitly authorizes cropping.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-DEFAULT-006",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Default Hero mode is real-photo HTML, with active Layout01/02 selected by title structure. A–K are historical references and require explicit user reproduction authorization; AI prompt generation requires an explicit AI request.",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-HIGHLIGHT-ORDER-009",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Arrange three parallel Chinese highlights so the closest character-count pair occupies the two sides and the remaining item occupies the center. Exclude spaces and punctuation from counts. Preserve existing endpoints on ties and pair relative order. Move English subtitles with their Chinese parent groups without rewriting source copy.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT01-007",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "HTML Layout01 preserves the approved 790x1041 composition, independently positioned logo and title-relative ChillDIN location, non-overlapping title punctuation, four title-color rules, glyph-aligned price and source-backed three-item or omitted highlights. Keep canonical runtime when composing. Location is opaque white PingFang SC Regular 28px/1 without shadow/filter; highlights remain inside the canvas. Photo crop and local readability require visual review after outpainting.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT02-010",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout02 preserves two-character geometry. Three-character titles retain 140px source glyphs and 24px source gaps, then scale the entire title group to 85% around 395px 410px and translate Y by -50px. Highlights top is 825px; topbar and highlights do not scale. Preserve source-backed copy. User authorizes outpainting when source photo space cannot preserve these relationships and the subject; subject clearance requires visual review.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT03-011",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout03 supports four-character left2/right2 and five-character left2/right3 variants with visible SVG glyphs, gradients and horizontal blur; variant, title count, canvas and source title must agree.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT04-012",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout04 uses exactly three matched title glyphs and trails, a 790x1000 canvas, measured price gaps, 60% English opacity, and resolved highlight width.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT05-013",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout05 preserves its Han-only single-title route; the explicitly selected tongdui-two-line variant supports intact mixed-script brand and source-bound scope titles, measured title hierarchy, glyph shadows, original themed curve, resolved highlights, compact prices and variant-specific gradients. The long-name-two-line variant reconstructs one complete name from two semantic lines with identical typography and per-line width checks.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT06-014",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout06: 790px container, 750x1000 viewBox, sourced two-line title, measured price padding and 12px black underlay, theme foreground, declared source highlight count and single-line centered groups; photo-aware fades.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT07-016",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout07 canvas, four title slots, single/exchange badge lifecycle, badge alignment, numeral font, location divider and containment.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-LAYOUT08-019",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout08 supports one or two authored equal-level semantic title lines, each at most seven graphemes, reconstructing the complete visible title; preflight declares title_lines and bottom_fade, while runtime and render assertions measure line width and title-price flow and validate the fade state. Architecture relationships require renewed visual review. Single-line fitting starts at 128px; two-line fitting starts at and is capped at 100px, minimum 72px, with a maximum title block height of 216px on the 790px canvas. Both runtime and independent render assertions enforce these limits.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-HTML-TITLE-COUNT-008",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "HTML Layout01 is eligible for exactly four Han characters, optionally separated as two Han characters, one middle dot and two Han characters. The dot is preserved but excluded from the Han count. Freeze visible_title against the source contract; other title lengths must not auto-select this layout. Resolve source full name, display title and semantic subtitle before matching visible_title. Count filters candidates; user intent, reference composition and photo fit determine selection. Layout02 accepts an approved two- or three-character display title with optional middle_text even when the full source name is longer.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-LAYOUT-FIDELITY-017",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "All registered HTML layouts and variants reject declared internal style overrides authorized only by generic theme/full-poster reasons; require explicit user property changes or an exact layout-reference citation. Scope is declared overrides, not visual equivalence.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-NAME-SELECTION-015",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Confirmed complete manor names retain 庄园 unless the user explicitly authorizes a short name; generic lodging descriptors may be removed after semantic review. HTML and AI follow the same naming guidance.",
+      "checker": [
+        "preflight",
+        "regression",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-RULED-OVERLAY-005",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "When a ruled-title Hero is rendered, the final HTML—not only the Golden Example—contains one visible layout address, one 1.5px theme-colored closed frame and four same-color userSpaceOnUse extensions fading from opacity 1 at the frame joint to 0 outward; the frame is recomputed from and directly touches the current visible title bbox with zero visible whitespace, and the address edges are derived from the current frame rather than historical absolute coordinates.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-SUBJECT-REVIEW-018",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "Before reusing any HTML Hero layout or variant, inspect the actual source and reference, record architecture and all element relationships, and bind the review to source hashes and layout parameters. After changes, inspect original-size output and renew Hero-specific evidence. Evidence validation does not perform architecture recognition or certify visual correctness. For HTML Layout02 only, reference-led title/architecture overlap is allowed when text is legible, architecture recognizable and whitespace balanced; overlap alone is not failure. Other layouts retain their avoidance requirements.",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "human-visual",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-TOPBAR-COPY-002",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "When an address node is present, topbar copy uses the layout-declared province-city wrapper; adaptive modern uses ASCII parentheses, ruled-title-editorial uses unwrapped province-city text, and other layouts retain corner brackets. The full-poster harness enforces the exact layout-specific choice; logo-only is valid.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "HERO-TOPBAR-STYLE-003",
+      "skill": "hotel-poster-hero",
+      "level": "hard",
+      "status": "current",
+      "description": "When an address node is present, it keeps locked size, weight, line-height, opacity, shadow and filter. Exact color is enforced by the full-poster layout-specific contract: white by default, title/rule ink for ruled-title-editorial.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json"
+    },
+    {
+      "id": "NOTICE-ASSET-001",
+      "skill": "hotel-poster-notice",
+      "level": "hard",
+      "status": "current",
+      "description": "Selected notice asset DOM and protected CSS are frozen.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+    },
+    {
+      "id": "NOTICE-HANGING-INDENT-002",
+      "skill": "hotel-poster-notice",
+      "level": "hard",
+      "status": "current",
+      "description": "Notice rows use baseline-aligned flex hanging indentation.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+    },
+    {
+      "id": "NOTICE-ORIENTAL-REFERENCE-006",
+      "skill": "hotel-poster-notice",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental notice modules declare the canonical reference asset, retain PingFang copy, and compute labels to #88716A and body copy to #5D453E.",
+      "checker": [
+        "asset-harness",
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+    },
+    {
+      "id": "NOTICE-REQUIRED-REFUND-TAIL-005",
+      "skill": "hotel-poster-notice",
+      "level": "hard",
+      "status": "current",
+      "description": "Every purchase-notice list ends with the mandatory refund rule using ASCII parentheses in both styles. The parser and module validator read required_content from this assertion. Normalize source round parentheses before checking or appending the default sentence, preserving extra source information and avoiding duplicate fixed sentences; final-output validation remains strict. Freeze records this rule in notice.required_default_rules; existing provenance checks resolve this same sentence only inside Notice content, require the whole sentence, and keep additional copy bound to Notice source_literals without relabeling defaults as PDF copy.",
+      "checker": [
+        "render-validator",
+        "regression",
+        "module-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+    },
+    {
+      "id": "NOTICE-STRUCTURE-CLOSED-004",
+      "skill": "hotel-poster-notice",
+      "level": "hard",
+      "status": "current",
+      "description": "Notice allows only the standard module title and notice list as direct children; ad-hoc footer marks, signatures and extra copy are forbidden.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+    },
+    {
+      "id": "NOTICE-TAG-SHRINK-003",
+      "skill": "hotel-poster-notice",
+      "level": "hard",
+      "status": "current",
+      "description": "Notice labels do not shrink.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-A-ROOM-ATOMIC-016",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Layout A treats each complete room name as one unbreakable semantic unit. Every room occupies its own .room-text > span with display:block and white-space:nowrap; line breaks may occur only between room names, never inside one room name. A trailing source separator may stay at the end of the preceding room span.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-A-ROOM-FIT-030",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Generic and Oriental Layout A include the canonical room-fit runtime and use the largest uniform fitting 28/26/24px (maximum 28px) step within each package group after fonts load. Keep 1.5 line height, 18px side padding and atomic room names. Overflow at 24px fails; composition must preserve the runtime.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-A-ROOM-FLOW-045",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout A generic and Oriental room lists flow inline first and wrap only between complete room-name spans. Each token uses inline-block and nowrap; do not force one room per line. Keep the existing centered block, left-aligned contents, column geometry and per-name 28/26/24 fit ladder. Shrink only when an individual token exceeds the available width, never to fit the entire list on one line.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [
+        "PACKAGE-A-ROOM-ATOMIC-016"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-A-STATE-010",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Package A preserves the 价格|房型 header relationship, defaults to synchronized 42/58 header/body columns, 24px/1.5 left-aligned room copy with half-width parentheses, and 34px bottom breathing. Edge state is allowed only with a frozen user-current-turn quote and must match the rendered data-package-state.",
+      "checker": [
+        "render-validator",
+        "regression",
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ASCII-PARENS-038",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Effective package business copy uses ASCII parentheses; source evidence and non-package decorations are not rewritten.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ASSET-FAMILY-001",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Each package_group selects one family asset. For Oriental output the selected file must be the matching assets/oriental/package-{layout}-oriental.html. Family capabilities come only from explicit data-package-role markers and cover price-room, benefits and rules; layout names or CSS classes cannot imply missing roles. Final output always renders price-room, renders benefits/rules when their state is present, and may omit their empty visible block when their source-backed state is explicit-none. Missing or unknown state is unresolved and fails closed. Cross-layout DOM borrowing, base-layout-plus-skin substitution and standalone benefits assets are forbidden. Standalone Package demos must freeze and validate the complete derived candidate comparison and selected-asset fidelity with package_demo_harness.py.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ASSET-STRUCTURE-035",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Standalone Package freeze derives every class in each required role subtree and records direct parent-child class signatures. Final HTML may repeat or add content units, but cannot flatten or detach the selected asset's structural children while merely retaining their class names.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-B-ASSET-FILL-029",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental Package B price-room and benefits block fills match the selected complete family asset. Theme adaptation is allowed only through an exact property-level asset-plan override with a non-empty reason. Package fill tokens are scoped locally rather than inherited from the poster ground; the benefits gradient preserves its direction, stops and transparent endpoint.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-B-MULTILINE-BREATHING-032",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "A Layout B room cell that renders room-name tokens on multiple visual lines preserves at least 12px of measured top and bottom breathing space; increase the row height instead of shrinking the canonical room font.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-B-PRICE-SEMANTICS-030",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental Package B price phrases use explicit stay, number and unit roles. A source-backed night count may not inherit the default font from an unclassified span; stay and unit render at 30px/1 while the price number remains 40px/.9.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-B-ROOM-TOKEN-WRAP-031",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout B room copy wraps only between complete room-name tokens. Frozen generic B uses .cell--room p; Oriental B uses .oriental-cell .oriental-room. Each .room-token is nowrap and stays inside its corresponding cell. The Oriental asset's plain single-room paragraph is also valid only when its rendered text occupies one line and stays within the cell; multiple room names require explicit tokens. Missing selected structures still fail.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-BASE-FAMILY-IDENTITY-037",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Every structural layout resolves to one exact registered base family asset. H is the price-header plus store-room-row family; H-STORE-HEADER is the distinct store/package-header plus room-price-row family. Category membership cannot cause one layout to inherit another layout's asset.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-BENEFIT-GROUP-SPACING-043",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Category spacing has one owner and matches selected family target. Browser assert: scripts/check_benefit_group_spacing.cjs. Item spacing remains separate.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-BENEFIT-ITEM-GAP-028",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Package B preserves the selected family asset's 12px gap between items inside one benefit category; additional content grows the carrier instead of compressing this gap.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-BENEFIT-OWNERSHIP-021",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Benefit ownership is reconstructed by PDF region. Shared items must be evidenced inside the common-benefits region; per-price items must be evidenced inside the SKU block containing the referenced price. A package may contain both shared and bound benefits and must then use scope mixed. SKU-local benefits cannot be collapsed into shared_all. Items already placed in the source common-benefits region remain in one unified benefits carrier, including store-specific or stay-conditional items; retain their conditions in text. Split into SKU-local carriers only when the source already separates benefits inside that individual SKU. Wording alone does not authorize splitting.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-BENEFIT-SCOPE-040",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Shared benefits render once regardless of price tier count; exclusive benefits retain source bindings. Price-specific rules do not force duplicate common benefits.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-BENEFIT-TAG-SOURCE-008",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Across every Package family, benefit items are grouped inside their existing source scope before rendering. Visible categories use the canonical groups 住, 食 and 享; source labels 游, 娱, 礼, 赠, 玩 and 行 merge into one visible 享 carrier. Each canonical category has exactly one visible carrier per source scope; the same category may repeat only in genuinely distinct price, room, store or package scopes. The item copy and price/room/store/package binding remain source-faithful and must not be merged across scopes. data-benefit-source-tag may retain the original labels as evidence.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-CARRIER-WIDTH-ALIGNMENT-027",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Within each rendered package group, distinct top-level carriers that own price-room, benefits or rules must share the same final browser-rendered left edge, right edge and width. This catches auto-width and shrink-to-fit differences that static CSS checks cannot see; roles already sharing one carrier are compared only once.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-COMPLETE-ROLES-033",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Every package_group confirms price-room, benefits and rules states. price-room is the always-present sales-relationship root and may contain region/store/package-group to room to price hierarchy; store is an entity, not a fourth role and not a room. A present benefits/rules state requires its role, explicit-none may omit an empty visible block, and missing or unknown state remains unresolved and fails closed.",
+      "checker": [
+        "asset-harness",
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-DENSITY-003",
+      "skill": "hotel-poster-package",
+      "level": "visual",
+      "status": "current",
+      "description": "Price-room density and wrapping require visual review.",
+      "checker": [
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-E-CONFIRMED-044",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Generic Package E uses centered 600 26px/1.4 store names with a line break before the parenthetical suffix, a dark-left/light-right 78px price header, and one 72%-to-transparent gradient on the complete benefits-and-rules carrier with one 32px bottom padding; tier-rules has zero bottom padding, removing the obsolete 80px tail. Theme colors remain adaptable; Oriental E and other families are unchanged.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-GROUP-CANDIDATES-039",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Unnamed same-room multi-price groups with shared or absent benefits and rules admit F without changing source grouping; explicit choices remain compatibility checked.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-HTML-BENEFIT-BINDING-023",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Per-price benefits render in a marked HTML binding block whose data-price-refs exactly equal the source relationship. The bound item must render inside that block; selecting M alone is insufficient.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-BREATHING-005",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L default and Oriental retain 34px internal card bottom padding, independently of the 100px external module gap; later CSS overrides must not erase it.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-GEOMETRY-004",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L uses the shared 710px full-poster content width.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-ROOM-FIT-026",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Legacy Layout L width/gap metadata. The 32px-first edge-filling policy is superseded by PACKAGE-L-ROOM-FIT-035; retain 464px/22px attributes for source compatibility.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-ROOM-FIT-035",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L measures loaded text using 28/42, 26/40, 24/38px steps. Choose the largest fitting step up to 28px within 464px width and 155px height with at least 12px top/bottom air. Preserve atomic room names, source breaks and zero tracking; never enlarge short copy to fill width. Unresolved overflow at 24px requires review. Preserve canonical runtime in both families.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [
+        "PACKAGE-L-ROOM-FIT-026"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-ROOM-TYPE-006",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L room-list text stays one weight lighter and uses the expanded text width.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-SEMICOLON-LINES-009",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L long semicolon-delimited voucher rules render each source clause on its own line.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-L-STACKED-RULE-007",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Layout L long rule rows stack the key above the value with a compact 4px title-to-content gap.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-N-FLOW-041",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "N price summary wraps by semantic group before shrinking; price atoms stay intact, carrier grows, benefits are vertically centered and items stack.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-N-RULE-SCOPE-042",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Equal source policy rows with equal conditions merge once with exact SKU coverage; different policies remain bound without loss.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ORIENTAL-CELL-GEOMETRY-017",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental price-room data cells inherit the common package breathing contract: at least 20px visible padding on both horizontal sides. Complete room names remain atomic and use the measured 32px to 30px to 28px fallback ladder before any structural wrap; Oriental styling cannot create a separate tighter spacing system.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ORIENTAL-STROKE-012",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "For each frozen Oriental package group, compare rendered borders and non-pseudo box shadows against its selected complete asset CSS, allowing theme-color mapping and authorized property overrides. Preserve that asset's outer-frame and internal-divider placement; do not require a divider absent from the selected asset or forbid N's legitimate benefits-column/rules separators. Missing reference assets, roots or stroke carriers fail closed. Generic families are outside this Oriental rule.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ORIENTAL-STYLE-011",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental package variants preserve the approved curved path wherever the selected layout actually has a header; headerless Layout L must not invent one. Non-repeatable structural role counts come from the selected asset. Repeatable benefit tag/body counts come from source categories after same-scope normalization, and repeatable rule key/body counts come from named source rules after untitled continuations are folded into the preceding rule; an asset demo's repeated item count must never force content splitting. PingFang SC is used for non-price header copy, Sky Heart for non-header store/package-group copy, category labels and rule keys, and PingFang for benefit and rule body copy. A/B and other non-N Oriental families require an icon after every benefit category tag, with the food icon rotated counter-clockwise by exactly 45 degrees. Layout N omits category icons because its high-density right column has insufficient space. The registered N family additionally remains project-neutral and removes the decorative white divider from its curved header; the structural column divider stays in the body.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-RELATION-RECHECK-022",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "The independent validator reconstructs price/night signatures and room membership from PDF SKU blocks. source_facts_v2 plus the v2 registry are the sole route authority. Freeze generates relation_signature, ranked_candidates, candidate_assessment and selected_layout; candidate asset paths are opened and hashed by the harness. Legacy source_facts, price_room_binding, benefit_scope, container_relationship, eligible_layouts, recommended_layout, assessment status and priority are rejected.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "PACKAGE-ROUTE-EVIDENCE-013",
+        "PACKAGE-ROUTE-SOURCE-FACTS-018"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-RENDER-OVERFLOW-014",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Rendered price-room, benefits and rules stay within their family root and role carriers. Fixed-width headers and rows may use a family-declared font fallback, but no text or child geometry may overflow after rendering.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ROUTE-EVIDENCE-013",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Every package_group freezes the three routing dimensions—price_room_binding, benefit_scope and container_relationship—and the selected layout must equal its package_family.layout. The selected layout must also belong to the machine allow-set for its price_room_binding; H is valid only for store_region_exchange and cannot act as a generic fallback for A/E/M or other bindings. A prose DECISION comment is not routing evidence.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ROUTE-INDEPENDENT-VALIDATOR-019",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "The final Package route is independently rechecked from exact source-PDF evidence and the v2 relationship graph. The validator derives the relation signature and candidates from the declarative registry, and does not import the full-poster harness candidate function.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ROUTE-SELECTION-036",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Package v2 freeze derives the complete ordered candidate pool and source-aware candidate assessments. The first candidate is the default selection. A non-first candidate may be selected only through a recorded selection_override containing a compatible selected_layout, an allowed authority source, a concrete reason and the exact authorizing quote; an unrecorded or incompatible choice fails closed.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "PACKAGE-RELATION-RECHECK-022"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-ROUTE-SOURCE-FACTS-018",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Package routing freezes countable source facts before layout selection: SKU count, prices and room groups per SKU, tier/category presence, price-description presence, and whether benefits and rules are shared. The harness derives the complete small candidate pool from those facts; prose reasons cannot replace facts, executors cannot shrink the derived pool, and HTML assets are inspected only after registry-based filtering. For non-tier named SKU groups with one room group per SKU and at least one multi-price SKU, J, A and D are all structural candidates; J permits 1-N prices per group.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-RULE-BULLET-002",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Rendered package rules omit the source bullet prefix.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-RULE-CONTINUATION-038",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Across every Package family, an untitled clause that continues the preceding named rule stays inside that rule's value carrier. A second shared-rule row with a missing or empty key is forbidden; multiple clauses may use block children inside the same value so every continuation shares the named rule's hanging indent.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-RULE-HOTEL-ENTITY-015",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "When policy copy distinguishes named hotels, every source-backed hotel name uses .pkg-rule-hotel[data-rule-entity=hotel], is bold, and shares --pkg-rule-key-color with the policy key. The rule applies to both generic and Oriental package families and never authorizes invented hotel names.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-SOURCE-COMPLETENESS-034",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Standalone Package validation runs the independent PDF route validator and rejects any source-backed benefit or rule item declared in source_facts_v2 that is missing from final HTML. Present rules must be itemized or bound; explicit-none remains allowed without a visible role.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-SOURCE-COPY-025",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "Every visible Package business phrase must occur in the source PDF. Only registered structural labels may be supplied by the layout. Room names rendered under [住] remain verbatim source room names; invented summaries and rewritten rules are forbidden.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PACKAGE-SOURCE-FACTS-V2-020",
+      "skill": "hotel-poster-package",
+      "level": "hard",
+      "status": "current",
+      "description": "New Package routing uses a v2 relationship graph: price nodes, room-group nodes and price_refs plus benefit/rule scope and grouping dimension. SKU and option counts are auxiliary and cannot select a layout by themselves. A single room group referencing every price is a same-room-group multi-price relationship and cannot be relabelled as tier or category.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-COMPOSITION-004",
+      "skill": "hotel-poster-public-area",
+      "level": "visual",
+      "status": "current",
+      "description": "Public-area narrative composition requires visual review.",
+      "checker": [
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-OPENER-ADDRESS-003",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Zone1 opener address remains at the 24px secondary-information level.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-OPENER-DOM-001",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Full-poster public-area output declares exactly one Zone1 opener title mode.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-OPENER-PARENTHETICAL-008",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "superseded",
+      "description": "A trailing parenthetical store suffix is preserved as one second line; vertical-bar brand symbols remain visible and never become breakpoints. Semantic two-line openers remain 44px unless measured overflow is recorded.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-OPENER-TITLE-002",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Zone1 opener uses 44px/700 by default; 40/36 are allowed only after semantic line breaking and measured overflow with an explicit step-down reason.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-SHARED-2L1P-009",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "current",
+      "description": "The shared recipe contains exactly two sibling layers: a full-width landscape and an unchanged namespaced Style 5 atom. The upper landscape cannot participate in or override Style 5 geometry.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-STYLE-E-BODY-ONLY-007",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "current",
+      "description": "Style E v1 without the right label follows the Zone1 centered-paragraph atom: a centered 540px body column with centered text.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-STYLE-E-BOTTOM-CAPTION-GAP-006",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "current",
+      "description": "The appended Style E full-width photo keeps 24px before its caption.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "PUBLIC-STYLE-E-EXTENDED-GAP-005",
+      "skill": "hotel-poster-public-area",
+      "level": "hard",
+      "status": "current",
+      "description": "When Style E v1 appends a same-feature full-width photo, pair-to-photo stays at the asset's 8px image gap and the photo group ends with 24px before caption.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-ASSET-001",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Selected room-card asset DOM and protected geometry are frozen.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-BOTTOM-ALIGN-006",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Every rendered room main and pair background image uses computed background-position 50% 100% so the supplied photos are bottom-aligned.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-COMPUTED-LAYOUT-014",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "One computed-layout gate protects room-card rhythm, header layout, metadata size, landscape-only main/pair geometry, equal child widths, and all canonical 60/20/12px gaps. The conditional two-photo stack retains two vertically aligned 710x400 images with a 12px gap; authorization is checked by ROOMS-IMAGE-USAGE-013. Regression: tests/test_rooms_stack_render.py. Explicit same-task user two-line authorization is honored only when preflight.rooms_header and the effective content revision match the exact quote, and all three header property overrides are frozen as user-current-turn. This exception checks two left-aligned complete lines with 12px gap, unchanged 22px metadata, largest fitting name size, and all existing photo geometry; unapproved stacking remains forbidden.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-CROP-005",
+      "skill": "hotel-poster-rooms",
+      "level": "visual",
+      "status": "current",
+      "description": "Room-photo focal points require visual review.",
+      "checker": [
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-HEADER-PHOTO-ALIGN-010",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Every room header shares the exact rendered left edge, right edge and width of its own room photo carrier. Equal nominal widths alone are insufficient; per-card margin or transform patches that shift the header are forbidden.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-IMAGE-USAGE-013",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "The harness binds every selected source image to effective room copy. Default routes are1→single,2→stack,3→main-plus-pair. Explicit source:user presentation_request intent:pair with message_ref/user_quote overrides two photos to pair. intent:single requires exactly one selected image and must not silently drop candidates. Tongdui defaults to one visually reviewed selected photo before binding; preserve excluded candidates. Latest user revisions take precedence.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-LONG-META-011",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Parenthetical room metadata may remain single-line only while it fits the rendered header. On collision or boundary overflow it must use the canonical long-parenthetical semantic DOM: two right-aligned bed lines, a 1×52px current-color divider and separate area. Default content is a complete parenthetical second line. Explicit data-room-meta-content=alternative-beds allows a source-confirmed second line beginning with 或; both bed lines plus area must exactly match the uniquely bound room in the effective content contract. Both styles share these checks; unknown content kinds and missing or ambiguous source fail.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-META-ORDER-004",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Room metadata maps the asset's semantic slots as bed type on the left and normalized area on the right.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-META-UNIT-002",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Room metadata forbids Chinese area-unit variants.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-NAME-FIT-015",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Default and Oriental room headers keep name and metadata on one vertically centered row. Use the largest fitting name size from 32/30/28/26px with at least 12px between texts, within the padded header bounds; metadata remains 22px. Do not shrink fitting names, clip content, or stack the header. If 26px cannot fit, ask the user rather than shrinking further or changing copy. The existing parenthetical metadata component remains available. Explicit same-task user two-line authorization is honored only when preflight.rooms_header and the effective content revision match the exact quote, and all three header property overrides are frozen as user-current-turn. This exception checks two left-aligned complete lines with 12px gap, unchanged 22px metadata, largest fitting name size, and all existing photo geometry; unapproved stacking remains forbidden. Authorized two-line groups explicitly declaring name_size_policy=group-uniform use the largest common fitting size within each .rooms inventory; other headers retain per-card sizing. Optical punctuation alignment remains human-reviewed.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [
+        "ROOMS-NAME-SIZE-003"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-NAME-PARENS-007",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Room names normalize Chinese full-width parentheses to ASCII half-width parentheses and forbid （ or ） in rendered .room__name text.",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-NAME-SIZE-003",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Room names retain the canonical 32px size.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-ORIENTAL-HEADER-008",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental room cards keep the base .room__header DOM and apply the approved reference as the final theme-scoped layer: 710×72 ink header with 20/22px side padding, default 32px/400 Sky Heart room name (content-fit size owned by ROOMS-NAME-FIT-015) and 22px PingFang metadata while retaining the selected room-photo geometry. Generic header visual declarations may not override this layer.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-ORIENTAL-REFERENCE-009",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental room modules declare the canonical rooms reference asset and keep room names in Sky Heart without changing the selected base photo layout.",
+      "checker": [
+        "asset-harness",
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-ORIENTAL-SCOPE-012",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "The Oriental Rooms font rule activates only from an actual rendered data-style-variant=oriental DOM attribute. CSS compatibility selectors, comments and scripts cannot switch a standard Rooms asset into Oriental mode.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ROOMS-PHOTO-SELECTION-016",
+      "skill": "hotel-poster-rooms",
+      "level": "hard",
+      "status": "current",
+      "description": "Before freezing and during validation, every Rooms image group records an actual visual review, all ordered source paths and SHA256 hashes, per-photo roles and reasons, layout crop observations, and the main-photo path for one/three-image layouts. Missing, stale or reordered evidence fails. Shared preflight covers single-store and Tongdui; standalone Rooms uses validate_photo_selection.py. This validates evidence consistency, not automated visual recognition.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ADJACENT-LAYOUT-RHYTHM-008",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Within each Zone1 narrative section, adjacent visible layout atoms must declare different stable data-zone1-layout tokens.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ASSET-001",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Selected Zone1 narrative asset DOM and protected CSS are frozen.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ASSET-EXTRACTION-022",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "A single-section canonical asset extracted from a Zone1 catalog or demo preserves source image order and protected CSS declarations exactly. Registry switching is forbidden until the extraction manifest passes.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-CANONICAL-ASSET-ROUTING-023",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Every Zone1 canonical-selectable asset has one exact route from registry id to an existing single-section HTML file and its stable identity token. Copy slots and local stylesheet dependencies are declared, catalog/legacy paths are forbidden, and the routed asset passes the Zone1 module validator.",
+      "checker": [
+        "regression",
+        "module-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-CATALOG-ROLE-021",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone1 catalog-only pages may be browsed for comparison but cannot be selected, frozen or copied as a complete asset. Selectable canonical assets contain exactly one narrative section.",
+      "checker": [
+        "asset-harness",
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-CONNECTOR-INK-030",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Use loaded-font actualBoundingBox ink extents,3px endpoint clearance, angle≤45deg and visible last dash; inspect roof crossings and contour clearance visually.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-CROP-003",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "visual",
+      "status": "current",
+      "description": "Zone1 focal-point crop and text-image balance require visual review.",
+      "checker": [
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-CUTOUT-DEFAULT-028",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "User-supplied Zone1 backdrop defaults to transparent contour cutout. Partial subjects and edge sunlight do not justify skipping. Background preservation requires explicit user confirmation; unresolved segmentation damage is pending. Review lower nonessential cropping separately from alpha fade and compose highlights against the actual contour.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-CUTOUT-GAP-027",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Modern cutout opener gap defaults to80 design px; gap-only changes translate complete downstream composition equally. Executable browser snapshot assert in assets/modern/zone1-cutout-gap.js.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-FIVE-MIXED-MOSAIC-019",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "superseded",
+      "description": "An exact five-photo Zone1 narrative signature defaults to the orientation-safe mosaic family: 2 landscape plus 3 portrait selects layout-5mosaic-3p2l, while 3 landscape plus 2 portrait selects layout-5mosaic-3l2p. A different recipe is allowed only with a current-user authorization and a non-empty reason frozen in the layout decision; landscape images may not be assigned to portrait slots or vice versa.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-FIVE-MOSAIC-3P2L-024",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "The Zone1 five-photo mosaic is available only for 2 landscape plus 3 portrait as layout-5mosaic-3p2l. The former layout-5mosaic-3l2p is removed and cannot appear in eligible_layouts or selected; 3 landscape plus 2 portrait may use the retained layout-1plus-pairs recipe after its primary landscape is known.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE1-FIVE-MIXED-MOSAIC-019"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-HIGHLIGHT-THREE-029",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "User preference: three sourced highlight groups, middle centered; insufficient source is needs-review, never invent copy. Latest explicit user exceptions take precedence.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-IMAGE-COVER-002",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone1 narrative images use cover cropping when image nodes are present.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-LARGE-LANDSCAPE-029",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "On a790px poster, Zone1 and Zone2 full-width landscape photographs use710x380px, including single, stacked and top-one-bottom-two layouts. Only landscape frames inside a2+3 composition retain their dedicated geometry. Backdrops, Hero and small images are outside this rule. Source geometry is checked by test_large_landscape_size.py; crop quality requires visual review.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-MODULE-SECTION-BINDING-015",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Every asset-plan Zone1 module declares one unique section_id and renders as one non-nested data-zone1-section-id sibling container; visual-only support modules use kind visual-support without invented copy.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-OPENER-CONTENT-BOUNDARY-009",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Store opener contains only hotel name and address; narrative copy found in the opener region remains an unresolved routing issue until the user explicitly routes or excludes it.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-OPENER-ORIENTAL-BRACKET-014",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "superseded",
+      "description": "An Oriental Zone1 opener whose source hotel name ends with a complete Chinese or ASCII parenthetical store group must not add the decorative square brackets; an opener without that parenthetical group keeps data-oriental-title and its square brackets.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ORIENTAL-BODY-TYPOGRAPHY-018",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Every Oriental Zone1 narrative body carrier, including S1 and S2+, uses the shared 24px/1.6 Sky Heart body role and Oriental heading color. The final renderer derives section-scoped body paths from the selected asset through the existing text-carrier extractor (body slot, data-zone1-body, or canonical S1/body-center role), rather than a fixed pair of classes. Oriental coverage uses the same paths and the effective content contract: present body requires rendered text, explicit empty body needs no invented copy, and unknown source is not an empty-body exemption. Generic output does not apply this Oriental typography gate.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ORIENTAL-S1-013",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Oriental S1 selects exact double-landscape (2L) or landscape-triple-portrait (1L3P) canonical assets; both retain common geometry and typography.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ORIENTAL-SIDE-COPY-017",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Only the canonical Oriental S1 requires two complete semantic side labels of exactly two Chinese characters each. Freeze section/side/text/source_quote/reason in semantic_side_labels, verify quotes against that section or sourced location context, and never split/repeat the hotel name. Render/static copy checks treat each side label as one phrase across br/span boundaries and compare it to its scoped selection; individual characters found elsewhere are not evidence. Generic and other layouts do not inherit this two-character constraint. Quote traceability does not replace the agent's semantic review.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-ORIENTAL-VISUAL-SUPPORT-016",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "superseded",
+      "description": "An Oriental visual-support section is a copy-free 710x380 landscape frame, a sibling of other Zone1 sections, with a computed 64px preceding boundary gap.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-PDF-COPY-OPTIONAL-025",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone1 section ownership and copy presence come only from PDF/content-contract evidence. A copy-free visual-support section remains in Zone1 and selects any registered orientation-compatible layout; it must not be forced into a single landscape frame, moved to Zone2, or given invented title/body copy.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE1-ORIENTAL-VISUAL-SUPPORT-016"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-S1-WORD-FIT-026",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Each Oriental S1 English word fits its 480px safe width and is text-centered after fonts load.",
+      "checker": [
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-SECTION-SPACING-005",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Adjacent Zone1 narrative sections keep one computed 64px boundary gap; nested asset margins may not double it.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-SHARED-2L1P-004",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Exact 2-landscape plus 1-portrait uses one independent full-width landscape above one unchanged, namespaced Style 5 atom. The upper landscape may not alter Style 5 DOM or geometry.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-SPLIT3-GUTTER-010",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "When layout-split3 is used, both internal pseudo-element dividers are exactly 12px, matching the 12px vertical image gap.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-SPLIT3-GUTTER-AFTER-011",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "The second layout-split3 divider also remains exactly 12px.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-SPLIT3-ROUTE-012",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Two landscape images default to vertical stack. Split3 is allowed only when the frozen layout decision confirms a continuous second panorama, clear divider-safe zones, and a real adjacent-rhythm need, with double-stack retained as fallback. Four landscape images with two primary and two supporting images use layout-1l2s1l so the two full-width primary images are separated by the supporting pair.",
+      "checker": [
+        "asset-harness",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-STRUCTURE-CLOSED-006",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Visible Zone1 copy is restricted to section-scoped text carriers automatically derived by freeze from selected asset text nodes and copy slots. Render verifies that the declaration still equals the selected assets; broad manual allowlists, invented headings and hidden contract-only copy are forbidden. Full Poster owns opener selectors; optional copy stays optional in both styles.",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-STYLE5-BODY-ALIGN-007",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Style 5 right-column narrative body remains left/start aligned; centering is forbidden.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-TRIPLE-GAP-020",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone1 layout-triple and landscape-plus-triple-portrait use a 16px image-structure gap. In the combined recipe this covers both the landscape-to-triple gap and the gaps between portrait columns.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE1-VISIBLE-SEQUENCE-014",
+      "skill": "hotel-poster-zone1-narrative",
+      "level": "hard",
+      "status": "current",
+      "description": "Visible Zone1 narrative text omits wireframe structure prefixes such as `1.`, `2、` and `(3)`; ordering belongs in data-zone1-section-id rather than display copy.",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-ASSET-001",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Selected Zone2 facility frame DOM and protected geometry are frozen.",
+      "checker": [
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-COMPOSER-BODY-014",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone2 ordinary image assets are geometry-only and need no body slot. When content-contract.json supplies zone2.body, the full-poster composer renders exactly one external .zone2-copy immediately after the final complete image-layout carrier, regardless of the selected ordinary F1-F9 or shared-registry asset. Registered embedded-copy layouts such as Style 5 may instead carry the exact body internally, but external and embedded modes are mutually exclusive. With no sourced zone2.body, both modes are forbidden.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE2-CONTENT-LAYOUT-006",
+        "ZONE2-SOURCED-BODY-ROUTING-013"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-CONTENT-LAYOUT-006",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Zone2 layout is closed: body-bearing F1 renders title then grid then sourced body with Zone1 typography; the labeled body-bearing variant preserves exact S1 facility labels, the grouped variant forbids labels, and body-less F1 forbids ad-hoc copy.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-CROP-004",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone2 cover frames keep vertical crop at or below 20 percent; image nodes carry frozen data-source-width/data-source-height when local decoding is not deterministic.",
+      "checker": [
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-F1-ODD-FEATURE-020",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Named one-photo facility lists with odd count >=3 may promote one source-bound key item to a710x400 first visual row spanning both columns; remaining351x240 cells preserve source order and8px gaps. Exactly one selected item, every image, and every exact overlay label are retained. Even lists and unnamed section groups cannot use this variant; the existing crop budget remains active.",
+      "checker": [
+        "render-validator",
+        "asset-harness",
+        "regression",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-F1-S1-CHILL-LABEL-012",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "The registered F1 S1 Chill asset applies ChillDINGothic Medium 22px only to in-image facility labels; the Zone2 module title remains governed independently by the module-title contract. The shared visual roles probe verifies the selected family and loaded Medium font face, rejecting silent fallback.",
+      "checker": [
+        "render-validator",
+        "asset-harness"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-FIVE-MOSAIC-2L3P-019",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "An exact 2-landscape plus 3-portrait Zone2 section uses the shared layout-5mosaic-3p2l geometry regardless of whether sourced body copy exists. F6 is not the default for this exact orientation signature.",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-LAYOUT-PADDING-008",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Every selected Zone2 layout root is explicitly marked data-zone2-layout; facility wrappers and marked roots have zero computed padding on all four sides, while section-transition spacing stays outside the layout root.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-ORIENTAL-BODY-TYPOGRAPHY-011",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Every sourced Oriental Zone2 section body uses the same 540px, 24px/1.6 Sky Heart body role and Oriental heading color as Oriental Zone1; changing facility layout cannot change the paragraph typography or color.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-SECTION-COPY-OWNERSHIP-016",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Every sourced Zone2 item body is referenced by exactly one zone2.sections entry and rendered inside that same z2-N HTML section. The selected layout controls whether its text carrier is above, below, beside, or embedded with the images; no universal below-image position is imposed. Cross-section merging, swapping, duplication, or detachment is forbidden.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-SEMANTICS-005",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Per-image labels are semantic, not geometric: a variable-count F1 labels only distinct one-photo facility_item entries; a multi-photo section_group renders a pure grid and forbids label nodes, including hidden shims.",
+      "checker": [
+        "render-validator",
+        "regression",
+        "human-visual"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-SHARED-2L1P-017",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Exact 2-landscape plus 1-portrait uses one independent full-width landscape above one unchanged, namespaced Style 5 atom. Zone2 copy remains in the Style 5 right column.",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-SINGLE-STORE-TITLE-FONT-010",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "In every single-store full poster, the Zone2 standard module title uses the canonical Songti family; an Oriental theme may add the canonical accent and brackets but does not change the title font family. Facility labels remain an independent role and may use ChillDINGothic as defined by the selected Zone2 asset. FliggyFont is reserved for Tongdui poster title systems.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE2-THEME-TITLE-FONT-009"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-SN-SECTION-BINDING-015",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone2 sN folders are ordered section evidence. PDF section N, image group sN, and HTML section N must have equal counts, stable natural order, matching image counts, and explicit data-zone2-item-id/data-zone2-source-group bindings; sN is never rendered as facility copy.",
+      "checker": [
+        "preflight",
+        "render-validator",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-SOURCED-BODY-ROUTING-013",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "superseded",
+      "description": "A sourced Zone2 paragraph is extracted separately from facility item names and routed only to a registered layout whose text-slot contract includes body; F1 uses its semantic body variant, while other registered body-bearing families such as Style 5 remain eligible when their photo signature matches. A layout without a registered body slot must fail closed instead of receiving ad-hoc copy.",
+      "checker": [
+        "preflight",
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-THEME-TITLE-FONT-009",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Zone2 standard module titles follow the full-poster theme split: non-Oriental uses FliggyFont and Oriental uses Songti. Facility labels remain an independent role and may use ChillDINGothic as defined by the selected Zone2 asset.",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE2-TITLE-FONT-007"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-THREE-PHOTO-ROUTING-018",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Every three-photo Zone2 section compares all orientation-compatible 3A/3B/3C candidates. A filename or contract primary-image signal requires 3B with that image in the large slot. Without a primary signal, 3A remains eligible only when every frozen horizontal crop is at most 25 percent and its assessment explicitly explains why 3B was rejected.",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-TITLE-DOM-002",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Full-poster Zone2 output contains exactly one semantic module title.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-TITLE-FONT-007",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "superseded",
+      "description": "Full-poster Zone2 module titles and facility labels use Songti SC; ChillDINGothic/寒蝉德黑体 is forbidden.",
+      "checker": [
+        "module-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-TITLE-STYLE-003",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Zone2 Chinese title computes to 44px.",
+      "checker": [
+        "render-validator"
+      ],
+      "supersedes": [],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    },
+    {
+      "id": "ZONE2-VERTICAL-FIRST-021",
+      "skill": "hotel-poster-zone2-facilities",
+      "level": "hard",
+      "status": "current",
+      "description": "Two landscape photos default to double-stack; three landscape photos default to 3-C. Primary signals bind the large slot without forcing horizontal composition. Horizontal alternatives require explicit user selection or image-specific crop/subject conflict evidence. Compare all 3A/3B/3C candidates and retain crop limits; visual variety does not override content clarity. Mixed-orientation and item-list routes are unchanged.",
+      "checker": [
+        "preflight",
+        "regression"
+      ],
+      "supersedes": [
+        "ZONE2-THREE-PHOTO-ROUTING-018"
+      ],
+      "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json"
+    }
+  ]
+}

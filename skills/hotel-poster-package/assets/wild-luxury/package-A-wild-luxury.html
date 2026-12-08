@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout A · 多价格共享房型（样式预览）</title>
+<style>
+  
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;       
+  }
+
+
+
+  
+  .card{
+    margin:0 40px;
+    width:710px;
+    background:#fff;
+    border:1px solid rgba(168,146,121,0.5);
+    border-radius:0;          
+    overflow:hidden;
+  }
+
+  
+  .card__head{
+    display:flex;
+  }
+  .card__head > div{
+    flex:1 1 0;
+    background:#3a3a3a;
+    color:#fff;
+    text-align:center;
+    padding:16px 64px;
+    font:700 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    letter-spacing:0.02em;
+  }
+  .card__head > div + div{
+    border-left:1px solid rgba(168,146,121,0.5);
+  }
+  .card__head > div:first-child{flex:0 0 42%;}
+  .card__head > div:last-child{flex:0 0 58%;}
+
+  
+  .card__row{
+    display:flex;
+    border-top:1px solid rgba(168,146,121,0.5);
+    align-items:stretch;     
+  }
+  .card__col{
+    min-width:0; 
+    flex:1 1 0;
+    background:#fff;
+    padding:32px 0;          
+    display:flex;
+    flex-direction:column;
+    justify-content:center;  
+    align-items:center;      
+    gap:11px;
+  }
+  .card__col + .card__col{
+    border-left:1px solid rgba(168,146,121,0.5);
+  }
+  .card__col:first-child{flex:0 0 42%;}
+  .card__col:last-child{flex:0 0 58%;}
+
+  .price-row{
+    display:flex;
+    gap:4px;
+    align-items:flex-end;
+    color:#3a3a3a;
+  }
+  .price-row .lab{
+    display:block;
+    font:400 28px/1 "PingFang SC",sans-serif;
+  }
+  .price-row .num{
+    display:block;
+    font:700 40px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#c8965a;
+    transform:translateY(1px);
+  }
+
+  
+  .room-text{
+    font:400 32px/1.5 "PingFang SC",sans-serif;
+    color:#3a3a3a;
+    display:inline-block;
+    text-align:left;
+    padding-left:18px;
+    padding-right:18px;
+  }
+  .room-text > span{display:block;white-space:nowrap;}
+
+  
+  .combined-block{
+    margin:24px 40px 0;       
+    padding:32px 40px 0;      
+    background:linear-gradient(180deg,
+      #fff           35.99%,
+      rgba(255,255,255,0.1) 101.72%);
+  }
+  
+  .combined-block--breathing{
+    padding-bottom:34px;
+    background:
+      linear-gradient(180deg,#fff 0%,rgba(255,255,255,0.1) 100%) bottom/100% 240px no-repeat,
+      linear-gradient(#fff,#fff) top/100% calc(100% - 240px) no-repeat;
+  }
+
+  
+  .benefits{
+    display:flex;
+    flex-direction:column;
+    gap:32px;
+  }
+  .benefit{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    color:#3a3a3a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    font-weight:600;
+    flex-shrink:0;
+  }
+  
+  .benefit__content{
+    flex:1;
+    min-width:0;
+  }
+  .benefit__content > div + div{
+    margin-top:12px;          
+  }
+
+  
+  .rules{
+    margin-top:32px;
+    padding-top:32px;
+    border-top:1px solid rgba(168,146,121,0.5);   
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    color:#3a3a3a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .rule{
+    display:flex;
+    align-items:baseline;
+    gap:0;
+  }
+  .rule__key{
+    font-weight:600;
+    flex-shrink:0;
+  }
+  .rule__value{
+    flex:1;
+    min-width:0;
+  }
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-A-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury"><section class="package-section" data-benefits-state="present" data-layout="A" data-package-family="A-wild-luxury" data-package-group="sample-A" data-package-style="wild-luxury" data-rules-state="present">
+<!-- 章节标题 -->
+
+<!-- Card -->
+<div class="card" data-package-role="price-room">
+<!-- 表头 -->
+<div class="card__head">
+<div>价格</div>
+<div>房型</div>
+</div>
+<!-- 内容行 -->
+<div class="card__row">
+<!-- 价格列：2 个价格堆叠 -->
+<div class="card__col">
+<div class="price-row">
+<span class="lab">1晚</span>
+<span class="num">798</span>
+<span class="lab">元起</span>
+</div>
+<div class="price-row">
+<span class="lab">2晚</span>
+<span class="num">1498</span>
+<span class="lab">元起</span>
+</div>
+</div>
+<!-- 房型列：用 / 分隔的多房型 -->
+<div class="card__col">
+<p class="room-text"><span>苔痕绿私汤双床房/</span><span>水天色私汤大床房</span></p>
+</div>
+</div>
+</div>
+<!-- 权益 + 规则 联合模块 -->
+<section class="combined-block">
+<!-- 权益区 -->
+<div class="benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">住</span>」</span>
+<div class="benefit__content">温泉私汤双床/大床1间</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">食</span>」</span>
+<div class="benefit__content">
+<div>高营养定制双人早餐</div>
+<div>无边泳池双人下午茶1份</div>
+<div>无边泳池特调鸡尾酒1份</div>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">享</span>」</span>
+<div class="benefit__content">
+<div>专车接送1份</div>
+<div>搓麻+游戏室体验</div>
+<div>免费洗衣服务</div>
+<div>伴手礼1份</div>
+<div>享受户外硫磺温泉双人票</div>
+<div>免费停车位</div>
+<div>温泉美肤礼包｜补水面膜+日本浴盐+蒸汽眼罩｜</div>
+</div>
+</div>
+</div>
+<!-- 规则区（无 ·，hanging indent，benefits → rules 有隔断线）-->
+
+</section><div class="rules" data-package-role="rules">
+<div class="rule">
+<span class="rule__key">有效使用日期：</span>
+<span class="rule__value">即日起 - 2026/9/30</span>
+</div>
+<div class="rule">
+<span class="rule__key">加价政策：</span>
+<span class="rule__value">周末不加价；暑期 2026/7/10 - 8/15 在线补差 500 元/间夜</span>
+</div>
+</div>
+</section></div>
+<script data-package-a-room-fit="canonical-v1" src="../package-a-room-fit.js"></script>
+</body>
+</html>

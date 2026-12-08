@@ -1,0 +1,95 @@
+{
+  "fileKey": "WZK9K1obCTXOFz8b5nHnVJ",
+  "id": "3:2",
+  "name": "Frame 168",
+  "type": "FRAME",
+  "width": 790,
+  "height": 5412.44775390625,
+  "fills": [
+    {
+      "type": "GRADIENT_LINEAR",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "gradientStops": [
+        {
+          "color": {
+            "r": 0.9176470637321472,
+            "g": 0.9450980424880981,
+            "b": 0.9019607901573181,
+            "a": 1
+          },
+          "position": 0.176622211933136,
+          "boundVariables": {}
+        },
+        {
+          "color": {
+            "r": 0.8981587886810303,
+            "g": 0.9385328888893127,
+            "b": 0.8748512864112854,
+            "a": 1
+          },
+          "position": 0.23796343803405762,
+          "boundVariables": {}
+        },
+        {
+          "color": {
+            "r": 0.9176470637321472,
+            "g": 0.9450980424880981,
+            "b": 0.9019607901573181,
+            "a": 1
+          },
+          "position": 1,
+          "boundVariables": {}
+        }
+      ],
+      "gradientTransform": [
+        [
+          6.123234262925839e-17,
+          1,
+          0
+        ],
+        [
+          -1,
+          6.123234262925839e-17,
+          1
+        ]
+      ]
+    }
+  ],
+  "children": [
+    {
+      "id": "3:3",
+      "name": "Frame 148",
+      "type": "FRAME",
+      "width": 790,
+      "height": 1234.5,
+      "fills": []
+    },
+    {
+      "id": "3:65",
+      "name": "Frame 157",
+      "type": "FRAME",
+      "width": 790,
+      "height": 1554.4921875,
+      "fills": []
+    },
+    {
+      "id": "3:112",
+      "name": "Frame 149",
+      "type": "FRAME",
+      "width": 790,
+      "height": 1854.45556640625,
+      "fills": []
+    },
+    {
+      "id": "3:141",
+      "name": "06 购买须知",
+      "type": "FRAME",
+      "width": 790,
+      "height": 769,
+      "fills": []
+    }
+  ],
+  "cssEquivalent": "linear-gradient(180deg, #eaf1e6 17.662221%, rgb(229.030491 239.325887 223.087078) 23.796344%, #eaf1e6 100%)"
+}

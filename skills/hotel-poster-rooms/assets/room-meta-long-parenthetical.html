@@ -1,0 +1,11 @@
+<!-- Reusable two-line bed-meta geometry. Default: parenthetical supplement.
+For source-confirmed alternative beds, add data-room-meta-content="alternative-beds"
+to the p and put the intact source alternative beginning with 或 on line two.
+Keep the area slot separate; final validation requires the matching room's effective content contract. -->
+<style>
+.room__meta--split{display:grid;grid-template-columns:auto 1px auto;align-items:center;column-gap:12px;min-width:0;white-space:nowrap}
+.room__bed-stack{display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
+.room__bed-stack span{display:block;white-space:nowrap}
+.room__meta-divider{display:block;width:1px;height:52px;background:currentColor;opacity:1;font-size:0;line-height:0;overflow:hidden}
+</style>
+<p class="room__meta room__meta--split" data-room-meta-layout="long-parenthetical"><span class="room__bed-stack"><span>床型主句</span><span>(括号补充说明)</span></span><span class="room__meta-divider" aria-hidden="true">｜</span><span class="room__area">49m²</span></p>

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "style": "wild-luxury",
+  "scope": "single-store-and-registered-multi-store-branches",
+  "reference": "../../references/wild-luxury-package-style.md",
+  "verified_variants": {
+    "H-STORE-HEADER": "package-H-store-header-wild-luxury.html",
+    "B": "package-B-wild-luxury.html",
+    "A": "package-A-wild-luxury.html",
+    "C": "package-C-wild-luxury.html",
+    "D": "package-D-wild-luxury.html",
+    "E": "package-E-wild-luxury.html",
+    "F": "package-F-wild-luxury.html",
+    "G": "package-G-wild-luxury.html",
+    "H": "package-H-wild-luxury.html",
+    "J": "package-J-wild-luxury.html",
+    "L": "package-L-wild-luxury.html",
+    "M": "package-M-wild-luxury.html",
+    "N": "package-N-wild-luxury.html",
+    "K": "package-K-wild-luxury.html"
+  },
+  "validation": {
+    "H-STORE-HEADER": "registration-report.json",
+    "B": "registration-B-report.json",
+    "A": "registration-A-report.json",
+    "C": "registration-C-report.json",
+    "D": "registration-D-report.json",
+    "E": "registration-E-report.json",
+    "F": "registration-F-report.json",
+    "G": "registration-G-report.json",
+    "H": "registration-H-report.json",
+    "J": "registration-J-report.json",
+    "L": "registration-L-report.json",
+    "M": "registration-M-report.json",
+    "N": "registration-N-report.json",
+    "K": "registration-K-report.json"
+  },
+  "authoring_references": {
+    "H-STORE-HEADER": {
+      "html": "authoring-reference/index.html",
+      "source": "authoring-reference/figma-source.json",
+      "status": "authoring-reference",
+      "diagnostics": "authoring-reference/spec-diagnostics.json"
+    }
+  },
+  "selection_policy": "先按当前项目的数据关系选layout；已有同layout完整野奢family则复用，缺少时在本次任务内适配、验证并登记。H参考不是所有layout的替代；不预先适配全部layout。",
+  "module_title_policy": {
+    "owner": "hotel-poster-full-poster",
+    "asset_includes_module_title": false,
+    "preview_may_include_title": true,
+    "registration_check": "Reject .section-title or [data-module-title] in registered package HTML; do not remove room/package card headers."
+  },
+  "verified_branches": {
+    "H": {
+      "single-store": {
+        "asset": "package-H-wild-luxury.html",
+        "validation": "registration-H-report.json"
+      },
+      "multi-store": {
+        "asset": "package-H-multi-store-wild-luxury.html",
+        "validation": "registration-H-multi-store-report.json"
+      }
+    },
+    "N": {
+      "single-store": {
+        "asset": "package-N-wild-luxury.html",
+        "validation": "registration-N-report.json"
+      },
+      "multi-store": {
+        "asset": "package-N-multi-store-wild-luxury.html",
+        "validation": "registration-N-multi-store-report.json"
+      }
+    }
+  },
+  "branch_selection_policy": "H/N 按单店或多店关系读取 verified_branches；verified_variants 的 H/N 默认入口仍是单店，不覆盖。分支不是新layout。"
+}

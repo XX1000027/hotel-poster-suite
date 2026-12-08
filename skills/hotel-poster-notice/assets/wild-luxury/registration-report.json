@@ -1,0 +1,65 @@
+{
+  "status": "render-verified",
+  "scope": "Notice typography, local resources and horizontal overflow; not full-poster diagnostic status",
+  "background": "linear-gradient(rgb(234, 241, 230) 17.6622%, rgb(229, 239, 223) 23.7963%, rgb(234, 241, 230) 100%)",
+  "items": [
+    {
+      "color": "rgb(19, 58, 32)",
+      "font": "24px",
+      "line": "36px",
+      "labelWeight": "600",
+      "bodyWeight": "400",
+      "overflow": false
+    },
+    {
+      "color": "rgb(19, 58, 32)",
+      "font": "24px",
+      "line": "36px",
+      "labelWeight": "600",
+      "bodyWeight": "400",
+      "overflow": false
+    },
+    {
+      "color": "rgb(19, 58, 32)",
+      "font": "24px",
+      "line": "36px",
+      "labelWeight": "600",
+      "bodyWeight": "400",
+      "overflow": false
+    },
+    {
+      "color": "rgb(19, 58, 32)",
+      "font": "24px",
+      "line": "36px",
+      "labelWeight": "600",
+      "bodyWeight": "400",
+      "overflow": false
+    },
+    {
+      "color": "rgb(19, 58, 32)",
+      "font": "24px",
+      "line": "36px",
+      "labelWeight": "600",
+      "bodyWeight": "400",
+      "overflow": false
+    },
+    {
+      "color": "rgb(19, 58, 32)",
+      "font": "24px",
+      "line": "36px",
+      "labelWeight": "600",
+      "bodyWeight": "400",
+      "overflow": false
+    }
+  ],
+  "fonts": [
+    {
+      "family": "WildFliggy",
+      "status": "loaded"
+    },
+    {
+      "family": "WildScript",
+      "status": "loaded"
+    }
+  ]
+}

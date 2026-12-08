@@ -1,0 +1,217 @@
+{
+  "source_type": "xlsx",
+  "source_path": "/__HOTEL_POSTER_SUITE__/home/Downloads/长兴仟那线框.xlsx",
+  "module": "package",
+  "module_title_raw": "套餐详情",
+  "module_title_scope": "full_poster_shell",
+  "room_group_count": 2,
+  "price_group_count": 2,
+  "benefits_scope": "layered_shared",
+  "rules_scope": "shared_after_benefits",
+  "room_groups": [
+    {
+      "group_id": "rg1",
+      "group_title": "仕居观山·庭院双床房 / 竹溪·观山庭院套房",
+      "room_names": [
+        "仕居观山·庭院双床房",
+        "竹溪·观山庭院套房"
+      ],
+      "price_tier_count": 3,
+      "benefit_scope": "layered_shared",
+      "rules_scope": "shared_after_benefits",
+      "price_tiers": [
+        {
+          "tier_id": "rg1-p1",
+          "raw": "1晚399元起",
+          "duration": "1晚",
+          "price": 399,
+          "price_unit": "元起",
+          "price_note": null,
+          "normalized_display": "1晚399元起",
+          "display_subnote": null,
+          "benefit_block_ref": "bb1"
+        },
+        {
+          "tier_id": "rg1-p2",
+          "raw": "2晚699元起",
+          "duration": "2晚",
+          "price": 699,
+          "price_unit": "元起",
+          "price_note": null,
+          "normalized_display": "2晚699元起",
+          "display_subnote": null,
+          "benefit_block_ref": "bb1"
+        },
+        {
+          "tier_id": "rg1-p3",
+          "raw": "2晚799元起",
+          "duration": "2晚",
+          "price": 799,
+          "price_unit": "元起",
+          "price_note": null,
+          "normalized_display": "2晚799元起",
+          "display_subnote": null,
+          "benefit_block_ref": "bb2"
+        }
+      ]
+    },
+    {
+      "group_id": "rg2",
+      "group_title": "隐士·观山独栋别墅",
+      "room_names": [
+        "隐士·观山独栋别墅"
+      ],
+      "price_tier_count": 2,
+      "benefit_scope": "per_group",
+      "rules_scope": "shared_after_benefits",
+      "price_tiers": [
+        {
+          "tier_id": "rg2-p1",
+          "raw": "1晚699元起",
+          "duration": "1晚",
+          "price": 699,
+          "price_unit": "元起",
+          "price_note": null,
+          "normalized_display": "1晚699元起",
+          "display_subnote": null,
+          "benefit_block_ref": "bb3"
+        },
+        {
+          "tier_id": "rg2-p2",
+          "raw": "2晚1299元起",
+          "duration": "2晚",
+          "price": 1299,
+          "price_unit": "元起",
+          "price_note": null,
+          "normalized_display": "2晚1299元起",
+          "display_subnote": null,
+          "benefit_block_ref": "bb3"
+        }
+      ]
+    }
+  ],
+  "benefit_blocks": [
+    {
+      "benefit_block_id": "bb1",
+      "scope": "layered_shared",
+      "applies_to": [
+        "rg1-p1",
+        "rg1-p2"
+      ],
+      "tags": [
+        {
+          "tag": "食",
+          "items": [
+            "精选双人早餐",
+            "首日欢迎水果"
+          ]
+        },
+        {
+          "tag": "玩",
+          "items": [
+            "双人大唐贡茶院门票",
+            "竹林挖笋及采茶体验",
+            "（采茶挖笋是季节性活动，且采茶体验活动在大唐贡茶院）",
+            "室内棋牌麻将KTV"
+          ]
+        },
+        {
+          "tag": "享",
+          "items": [
+            "免费停车",
+            "免费WIFI"
+          ]
+        }
+      ]
+    },
+    {
+      "benefit_block_id": "bb2",
+      "scope": "layered_shared",
+      "applies_to": [
+        "rg1-p3"
+      ],
+      "tags": [
+        {
+          "tag": "食",
+          "items": [
+            "精选双人早餐",
+            "首日欢迎水果",
+            "家庭正餐两份"
+          ]
+        },
+        {
+          "tag": "玩",
+          "items": [
+            "双人大唐贡茶院门票",
+            "竹林挖笋及采茶体验",
+            "（采茶挖笋是季节性活动，且采茶体验活动在大唐贡茶院）",
+            "室内棋牌麻将KTV"
+          ]
+        },
+        {
+          "tag": "享",
+          "items": [
+            "免费停车",
+            "免费WIFI"
+          ]
+        }
+      ]
+    },
+    {
+      "benefit_block_id": "bb3",
+      "scope": "per_group",
+      "applies_to": [
+        "rg2-p1",
+        "rg2-p2"
+      ],
+      "tags": [
+        {
+          "tag": "食",
+          "items": [
+            "精选三人早餐",
+            "首日欢迎水果"
+          ]
+        },
+        {
+          "tag": "玩",
+          "items": [
+            "三人大唐贡茶院门票",
+            "竹林挖笋及采茶体验",
+            "（采茶挖笋是季节性活动，且采茶体验活动在大唐贡茶院）",
+            "室内棋牌麻将KTV"
+          ]
+        },
+        {
+          "tag": "享",
+          "items": [
+            "免费停车",
+            "免费WIFI"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "key": "有效使用日期",
+      "value": "即日起-2026/9/30",
+      "scope": "shared_after_benefits"
+    },
+    {
+      "key": "加价政策",
+      "value": "暑假期间（2026/7/15-8/23）每周日至周四线上补差价100元/间夜，每周五周六线上补差价200元/间夜",
+      "scope": "shared_after_benefits"
+    }
+  ],
+  "routing_summary": {
+    "price_room_shape": "two_room_groups_with_3_plus_2_price_tiers",
+    "benefit_shape": "layered_shared",
+    "rules_shape": "shared_rules_block",
+    "rendering_order": [
+      "price_groups",
+      "benefit_blocks",
+      "shared_rules"
+    ],
+    "human_summary": "2个房型组；第1组3个价格档，第2组2个价格档；第1组内部又分成两套权益；第2组两档价格共用一套权益；规则统一挂在最后"
+  }
+}

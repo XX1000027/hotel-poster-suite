@@ -1,0 +1,8 @@
+{
+  "status": "registered",
+  "scope": "Leisure Retreat vector decoration",
+  "source_sha256": "b15215c4028e3a8e530a2a20a8ccb383281b30453a644af757941906cc6e517a",
+  "asset_sha256": "db6704ede2e2b8e2bdab2c20f80956d47a4bd5c2fc75627b7f2ce0faa9690cdb",
+  "path_and_gradient_match_source": true,
+  "full_poster_validation": "not-run; decoration-only change"
+}

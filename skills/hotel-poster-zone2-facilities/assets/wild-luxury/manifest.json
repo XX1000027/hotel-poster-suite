@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "style": "wild-luxury",
+  "module": "zone2",
+  "scope": "single-store",
+  "status": "registered-style-adaptation",
+  "figma_source": null,
+  "reference": "../../references/wild-luxury-zone2-style.md",
+  "verified_combinations": {
+    "F1+s1-chill": "zone2-f1-s1-wild-luxury.html"
+  },
+  "base_asset": "../f1-s1-chill-overlay.html",
+  "base_css": "../zone2-layouts.css",
+  "shared_theme": "../../../hotel-poster-full-poster/assets/wild-luxury/theme.css",
+  "validation": "registration-report.json",
+  "layout_policy": "Use existing Zone2 layouts and label rules; preserve selected asset geometry. The four-cell demo is not a fixed count. Other adaptations need preview before registration.",
+  "content": "Native placeholder labels and colors only; replace with actual project photos and names.",
+  "unapproved_previous_previews": [
+    "single-tall with cream overlay",
+    "portrait-stack combined with improvised labels"
+  ]
+}

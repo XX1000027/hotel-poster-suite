@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Hero Layout K (安雅式 — FliggyFont 居中标题 + 地点pin图标 + 胶囊价格条重叠)</title>
+<style>
+  /* ============================================================
+     Hero Layout K (安雅式)
+     来源: PLAN B·安雅民宿, 仙居山林田园图包 (冷蓝灰调)
+
+     特征:
+     - 全幅 bg cover (position:center top, 从底部裁切)
+     - 单 overlay (上→中透明→下 三段渐变)
+     - 右上角 logo (品牌方 logo image)
+     - 居中 pin 图标 + 地名 (无括号)
+     - 居中 FliggyFont Bold 94px 主标题 (无 text-shadow)
+     - 居中 PingFang SC 28px 标语 (纯白, 无透明度)
+     - 胶囊价格条: 暗底 promo + 橙渐变 price 重叠 (rounded rect 12px)
+       · 胶囊尺寸随内容自适应 (padding + auto width, 无固定宽)
+       · promo 右 padding 留出重叠空间, price 用 negative margin 重叠
+
+     真实 token:
+     - 容器: 790x1086
+     - bg: cover, center top (从底部裁切)
+     - overlay: linear-gradient(180deg, rgba(20,30,45,0.35) 0%, transparent 50%, rgba(20,30,45,0.25) 100%)
+     - logo: top:31 right:56, height:39px auto
+     - 地点: top:124, 居中, PingFang 400 28px 白, pin SVG 16x22, gap:6
+     - 标题: top:168, 居中, FliggyFont Bold 94px 白, letter-spacing:0.02em, 无 shadow
+     - 标语: top:298, 居中, PingFang 400 28px 纯白, text-shadow:0 2px 4px rgba(0,0,0,0.3)
+     - 胶囊: top:358, 居中, flex row
+       · promo: h51, padding:0 56px 0 24px, radius:12, bg:#1a1410, border:1px solid rgba(255,255,255,0.25)
+       · price: h51, padding:0 24px, radius:11, bg:gradient(90deg,#FF8800,#FDA900), margin-left:-44px
+       · price .num: DIN Alternate Bold 40px 白
+       · price .lab: PingFang 400 24px 白
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1086px;
+    background:#1a1410;
+    overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;inset:0;
+    background-image:url('img/hero-bg.jpg');
+    background-size:cover;
+    background-position:center top;
+  }
+  .hero__overlay{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(20,30,45,0.35) 0%,transparent 50%,rgba(20,30,45,0.25) 100%);
+  }
+
+  /* 右上角 logo */
+  .hero__logo{
+    position:absolute;top:31px;right:56px;
+    height:39px;width:auto;
+    z-index:2;
+  }
+
+  /* 居中地点 (pin 图标 + 地名, 无括号) */
+  .hero__loc{
+    position:absolute;top:124px;left:50%;transform:translateX(-50%);
+    display:flex;align-items:center;gap:6px;
+    color:#fff;
+    font:400 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+  .hero__loc svg{width:16px;height:22px;fill:#fff;flex-shrink:0}
+
+  /* 主标题 FliggyFont Bold 居中 (无 text-shadow) */
+  .hero__title{
+    position:absolute;top:168px;left:50%;transform:translateX(-50%);
+    font:700 94px/1.1 "FliggyFont","PingFang SC",-apple-system,sans-serif;
+    color:#fff;
+    letter-spacing:0.02em;
+    white-space:nowrap;
+    z-index:2;
+  }
+
+  /* 标语 居中 (纯白, 无透明度) */
+  .hero__sub{
+    position:absolute;top:298px;left:50%;transform:translateX(-50%);
+    font:400 28px/1 "PingFang SC",sans-serif;
+    color:#fff;
+    white-space:nowrap;
+    text-shadow:0 2px 4px rgba(0,0,0,0.3);
+    z-index:2;
+  }
+
+  /* 胶囊价格条 — 重叠双 badge
+     关键: 尺寸随内容自适应 (auto width by padding + flex)
+     · promo badge: 右 padding 56px 留出被 price 重叠的空间
+     · price badge: margin-left:-44px 产生重叠效果
+     · 两个 badge height:51px 固定高, 宽度由内容 + padding 撑开 */
+  .hero__badges{
+    position:absolute;top:358px;left:50%;transform:translateX(-50%);
+    display:flex;align-items:center;
+    z-index:2;
+  }
+  .hero__badge-promo{
+    height:51px;
+    padding:0 56px 0 24px;
+    border-radius:12px;
+    background:#1a1410;
+    border:1px solid rgba(255,255,255,0.25);
+    display:flex;align-items:center;
+    font:400 28px/1 "PingFang SC",sans-serif;
+    color:#fff;
+  }
+  .hero__badge-price{
+    height:51px;
+    padding:0 24px;
+    border-radius:11px;
+    background:linear-gradient(90deg,#FF8800,#FDA900);
+    display:flex;align-items:center;gap:4px;
+    margin-left:-44px;
+  }
+  .hero__badge-price .num{
+    font:700 40px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#fff;
+  }
+  .hero__badge-price .lab{
+    font:400 24px/1 "PingFang SC",sans-serif;
+    color:#fff;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout K 安雅式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+
+    <!-- 右上角 logo -->
+    <img class="hero__logo" src="img/logo.png" alt="logo">
+
+    <!-- 居中地点 (pin 图标 + 地名) -->
+    <div class="hero__loc">
+      <svg viewBox="0 0 16 22" xmlns="http://www.w3.org/2000/svg"><path d="M8 0C3.58 0 0 3.58 0 8c0 5.25 7.2 13.2 7.5 13.5.3.3.7.3 1 0C8.8 21.2 16 13.25 16 8c0-4.42-3.58-8-8-8zm0 11c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg>
+      浙江台州
+    </div>
+
+    <!-- 主标题 FliggyFont -->
+    <div class="hero__title">PLAN B·安雅民宿</div>
+
+    <!-- 标语 -->
+    <div class="hero__sub">1-2晚躲进仙居慢时光</div>
+
+    <!-- 胶囊价格条 (尺寸随内容自适应) -->
+    <div class="hero__badges">
+      <div class="hero__badge-promo">1-2晚</div>
+      <div class="hero__badge-price"><span class="num">888</span><span class="lab">元起</span></div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

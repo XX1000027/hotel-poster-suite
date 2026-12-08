@@ -1,0 +1,32 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "C",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790590349605707000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-C-feizhu.html",
+  "sha256": "cc333f47b40a554682508d48216773d763a9843386f7550ecf27684f7a3aebb5",
+  "user_request": "修改（继续Layout C）",
+  "content": "Original C sample copy; not a sales poster",
+  "preserve": [
+    "730px card; left295px",
+    "header78px",
+    "room gap16; benefits gap24; items gap10",
+    "right padding32px36px; rules margin32px 0 0 56px",
+    "complete C family shared benefits and outside rules"
+  ],
+  "overrides": {
+    "visual": "wild shared title/background; cream fill; dark green gradient header; outer radius12 and1.5px stroke; internal30% stroke; natural green26px brackets + darkJun category; rulekey27/35 andregularbody25/35",
+    "fit": "right content min-width0; note width100% instead383 to fit original right inner track; rules value min-width0"
+  },
+  "registration": "pending-user-style-review",
+  "user_amendments": {
+    "room_name": {
+      "quote": "你参考一下原来laout的渐变是怎么用的",
+      "source": "package-C-feizhu.html .room-name",
+      "background": "linear-gradient(90deg,rgba(191,198,200,.85) 0%,rgba(191,198,200,.5) 50%,rgba(191,198,200,0) 100%)",
+      "color": "#2b4248",
+      "reason": "Preserve original85/50/0 opacity stops; pale tint of header hue instead of low-opacity dark ink"
+    }
+  }
+}

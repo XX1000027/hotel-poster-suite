@@ -1,0 +1,39 @@
+@font-face{font-family:ModernChill;src:url("fonts/ChillDINGothicVF.ttf");font-weight:100 900;font-display:block}
+@font-face{font-family:ModernPuHui;src:url("fonts/AlibabaPuHuiTi-3-55-Regular.ttf");font-weight:400;font-display:block}
+@font-face{font-family:ModernPuHui;src:url("fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf");font-weight:600;font-display:block}
+[data-style-variant="modern"]{--modern-ground:#e8e9e6;--modern-ink:#292d2a;--modern-card:#f8f9f6;--modern-room-card:#fbfdf9;--modern-muted:#7e7e7e;--modern-body:ModernPuHui,"PingFang SC",sans-serif;color:var(--modern-ink);background:var(--modern-ground)}
+[data-style-variant="modern"] .section-title{text-align:center;color:var(--modern-ink);margin:0}
+[data-style-variant="modern"] .section-title h2{font:700 44px/64px ModernChill,sans-serif;font-variation-settings:"wdth" 850,"wght" 700;margin:0}
+[data-style-variant="modern"] .section-title__en{font:300 22px/27px "Helvetica Neue",sans-serif;color:var(--modern-muted)}
+[data-style-variant="modern"] .modern-scene{position:relative;isolation:isolate;width:790px;background:var(--modern-ground)}
+[data-style-variant="modern"] .modern-backdrop{position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
+[data-style-variant="modern"] .modern-backdrop__photo{position:absolute;display:block;max-width:none;object-fit:cover}
+[data-style-variant="modern"] .modern-backdrop__fade,[data-style-variant="modern"] .modern-backdrop__shade{position:absolute;left:0;width:790px}
+[data-style-variant="modern"] .modern-scene__heading{position:relative;padding-top:160px;text-align:center;color:white}
+[data-style-variant="modern"] .modern-scene__heading .section-title h2{color:white;line-height:55px;width:75px;margin:auto;white-space:normal;overflow-wrap:anywhere}
+[data-style-variant="modern"] .modern-scene__heading .section-title__en{color:#f3f0eb;margin-top:6px}
+[data-style-variant="modern"] .modern-scene--rooms .modern-scene__heading{padding-top:180px}
+[data-style-variant="modern"] .modern-opener{padding-top:160px;text-align:center;color:white;height:auto}
+[data-style-variant="modern"] .opener__name{font:600 64px/75px ModernChill,sans-serif;font-variation-settings:"wdth" 850,"wght" 600;margin:0 auto;width:710px}
+[data-style-variant="modern"] .opener__address{font:400 24px/34px "PingFang SC",sans-serif;margin:16px auto 0;width:710px}
+[data-style-variant="modern"] .modern-scene--zone1 .modern-content{position:relative;margin:160px 40px 0;padding-bottom:100px}
+[data-style-variant="modern"] .modern-scene--zone2 .modern-content{position:relative;margin:180px 40px 0;padding-bottom:72px}
+[data-style-variant="modern"] .modern-scene--rooms .modern-content{position:relative;margin-top:180px;padding-bottom:60px}
+[data-style-variant="modern"] .modern-copy{font:300 24px/39px "PingFang SC","Helvetica Neue",sans-serif;color:var(--modern-ink);width:540px;text-align:center;margin:36px auto 0}
+[data-style-variant="modern"] .modern-scene--zone1 .modern-backdrop__photo{left:0;top:0;width:790px;height:644px}
+[data-style-variant="modern"] .modern-scene--zone1 .modern-backdrop__fade{top:296px;height:1112px;opacity:1;background:linear-gradient(180deg,color-mix(in srgb,var(--modern-ground) 0%,transparent) 7.655210%,color-mix(in srgb,var(--modern-ground) 100%,transparent) 24.436533%)}
+[data-style-variant="modern"] .modern-scene--zone1 .modern-backdrop__shade{top:-19px;height:569px;opacity:1;background:linear-gradient(180deg,rgba(30,35,40,.26) 0%,rgba(30,35,40,.52) 40%,transparent 85%)}
+[data-style-variant="modern"] .modern-scene--zone2 .modern-backdrop__photo{left:0;top:0;width:790px;height:697px}
+[data-style-variant="modern"] .modern-scene--zone2 .modern-backdrop__fade{top:315px;height:1234px;opacity:1;background:linear-gradient(180deg,color-mix(in srgb,var(--modern-ground) 0%,transparent) 7.655210%,color-mix(in srgb,var(--modern-ground) 100%,transparent) 24.436533%)}
+[data-style-variant="modern"] .modern-scene--zone2 .modern-backdrop__shade{top:-19px;height:559px;opacity:1;background:linear-gradient(180deg,rgba(30,35,40,.26) 0%,rgba(30,35,40,.52) 40%,transparent 85%)}
+[data-style-variant="modern"] .modern-scene--rooms .modern-backdrop__photo{left:0;top:0;width:790px;height:646px}
+[data-style-variant="modern"] .modern-scene--rooms .modern-backdrop__fade{top:290px;height:2582px;opacity:1;background:linear-gradient(180deg,color-mix(in srgb,var(--modern-ground) 0%,transparent) 7.655210%,color-mix(in srgb,var(--modern-ground) 100%,transparent) 13.309969%)}
+[data-style-variant="modern"] .modern-scene--rooms .modern-backdrop__shade{top:-19px;height:617px;opacity:1;background:linear-gradient(180deg,rgba(30,35,40,.26) 0%,rgba(30,35,40,.52) 40%,transparent 85%)}
+
+[data-style-variant="modern"] .modern-scene--zone2 .modern-backdrop{background:#444440}
+
+[data-style-variant="modern"] .modern-scene--zone2 .section-title h2{font-weight:600;font-variation-settings:"wdth" 850,"wght" 600}
+
+/* Confirmed modern defaults: narrative body only; package/notice typography is separate. */
+[data-style-variant="modern"] :is(.modern-scene--zone1,.modern-scene--zone2) :is(.sec-center .body,.pa-style5__body,.zone2-copy,[data-copy-slot="body"]){font-family:"PingFang SC","Helvetica Neue",sans-serif;font-size:24px;line-height:39px;font-weight:300;font-synthesis:none}
+[data-style-variant="modern"] :is(.package-module,.notice-section)>.section-title .section-title__en{margin-top:6px}

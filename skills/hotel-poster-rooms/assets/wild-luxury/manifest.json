@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "rooms-wild-luxury-v1",
+  "style": "wild-luxury",
+  "scope": "single-store",
+  "kind": "registered-style-overlay",
+  "reference": "rooms-reference.html",
+  "content_root": ".rooms",
+  "base_manifest": "../standard/manifest.json",
+  "base_asset": "../standard/rooms-standard.html",
+  "theme": "rooms-wild-luxury.css",
+  "base_css": "rooms-base.css",
+  "module_title_owner": "hotel-poster-full-poster",
+  "layout_routes": {
+    "1": "single",
+    "2": "pair",
+    "3": "main-plus-pair"
+  },
+  "conditional_layout_routes": {
+    "stack": "inherited from standard; explicit user request only; not preview-verified here"
+  },
+  "render_verified_layouts": [
+    "single",
+    "pair",
+    "main-plus-pair"
+  ],
+  "source": {
+    "fileKey": "WZK9K1obCTXOFz8b5nHnVJ",
+    "nodeId": "3:112",
+    "headerNode": "3:118"
+  },
+  "validation": "registration-report.json",
+  "usage_reference": "../../references/wild-luxury-rooms-style.md"
+}

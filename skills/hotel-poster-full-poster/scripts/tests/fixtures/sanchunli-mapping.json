@@ -1,0 +1,224 @@
+{
+  "provenance": "三春里用户确认的孟店2段、仲店3段分配；测试用图像主题标注，不作为当前项目已复核报告",
+  "content": {
+    "zone1": {
+      "sections": [
+        {
+          "id": "meng-s1",
+          "title": null,
+          "body": "采用苗寨传统的木质吊脚楼建筑工艺，携手国内民宿行业设计大师精心打造，",
+          "kind": "narrative",
+          "source_group": "孟/s1",
+          "store_id": "meng",
+          "source_rows": [
+            26
+          ],
+          "source_mapping_reason": "PDF每店一段介绍归入首段；其余目录是无独立文案的补充照片，不补造文案",
+          "user_revision": "用户批注按将春天、句号、分号拆段"
+        },
+        {
+          "id": "meng-s2",
+          "title": null,
+          "body": "将春天的绿植融入原木色的建筑空间中，带给您不可多得的精致美学度假氛围。",
+          "kind": "narrative",
+          "source_group": "孟/s2 水平排列",
+          "store_id": "meng",
+          "source_rows": [],
+          "source_mapping_reason": "PDF每店一段介绍归入首段；其余目录是无独立文案的补充照片，不补造文案",
+          "user_revision": "用户批注按将春天、句号、分号拆段"
+        },
+        {
+          "id": "zhong-s1",
+          "title": null,
+          "body": "民宿坐落于西江千户苗寨观景台金顶之上，全实木家居，低调而不失华丽。",
+          "kind": "narrative",
+          "source_group": "仲/s1",
+          "store_id": "zhong",
+          "source_rows": [
+            35
+          ],
+          "source_mapping_reason": "PDF每店一段介绍归入首段；其余目录是无独立文案的补充照片，不补造文案",
+          "user_revision": "用户批注按将春天、句号、分号拆段"
+        },
+        {
+          "id": "zhong-s2",
+          "title": null,
+          "body": "足不出户即可包揽苗寨无限风光，景色秀丽，晨观旭日东升的美景，苗家人家炊烟袅袅；",
+          "kind": "narrative",
+          "source_group": "仲/s2",
+          "store_id": "zhong",
+          "source_rows": [],
+          "source_mapping_reason": "PDF每店一段介绍归入首段；其余目录是无独立文案的补充照片，不补造文案",
+          "user_revision": "用户批注按将春天、句号、分号拆段"
+        },
+        {
+          "id": "zhong-s3",
+          "title": null,
+          "body": "暮赏华灯初上，灯火阑珊、令人心驰神",
+          "kind": "narrative",
+          "source_group": "仲/s3",
+          "store_id": "zhong",
+          "source_rows": [],
+          "source_mapping_reason": "PDF每店一段介绍归入首段；其余目录是无独立文案的补充照片，不补造文案",
+          "user_revision": "用户批注按将春天、句号、分号拆段"
+        }
+      ]
+    }
+  },
+  "images": {
+    "modules": {
+      "zone1": {
+        "groups": {
+          "仲/s1": {
+            "images": [
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s1/200f1g000001h9v7r2490_W_1280_853_R5.webp",
+                "relative_path": "仲/zone1/s1/200f1g000001h9v7r2490_W_1280_853_R5.webp",
+                "filename": "200f1g000001h9v7r2490_W_1280_853_R5.webp",
+                "module": "zone1",
+                "group": "仲/s1",
+                "width": 1280,
+                "height": 853,
+                "orientation": "landscape"
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s1/200t1g000001h9w759255_W_1280_853_R5.webp",
+                "relative_path": "仲/zone1/s1/200t1g000001h9w759255_W_1280_853_R5.webp",
+                "filename": "200t1g000001h9w759255_W_1280_853_R5.webp",
+                "module": "zone1",
+                "group": "仲/s1",
+                "width": 1280,
+                "height": 853,
+                "orientation": "landscape"
+              }
+            ],
+            "image_count": 2
+          },
+          "孟/s1": {
+            "images": [
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/孟/zone1/s1/大.png",
+                "relative_path": "孟/zone1/s1/大.png",
+                "filename": "大.png",
+                "module": "zone1",
+                "group": "孟/s1",
+                "width": 600,
+                "height": 400,
+                "orientation": "landscape"
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/孟/zone1/s1/餐厅.png",
+                "relative_path": "孟/zone1/s1/餐厅.png",
+                "filename": "餐厅.png",
+                "module": "zone1",
+                "group": "孟/s1",
+                "width": 600,
+                "height": 400,
+                "orientation": "landscape"
+              }
+            ],
+            "image_count": 2
+          },
+          "仲/s2": {
+            "images": [
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s2/外观1.png",
+                "relative_path": "仲/zone1/s2/外观1.png",
+                "filename": "外观1.png",
+                "module": "zone1",
+                "group": "仲/s2",
+                "width": 1186,
+                "height": 853,
+                "orientation": "landscape"
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s2/外观2.png",
+                "relative_path": "仲/zone1/s2/外观2.png",
+                "filename": "外观2.png",
+                "module": "zone1",
+                "group": "仲/s2",
+                "width": 1280,
+                "height": 853,
+                "orientation": "landscape"
+              }
+            ],
+            "image_count": 2
+          },
+          "仲/s3": {
+            "images": [
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s3/大.webp",
+                "relative_path": "仲/zone1/s3/大.webp",
+                "filename": "大.webp",
+                "module": "zone1",
+                "group": "仲/s3",
+                "width": 1280,
+                "height": 640,
+                "orientation": "landscape"
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s3/0205r120008fznh0cA8AE_W_1280_853_R5.webp",
+                "relative_path": "仲/zone1/s3/0205r120008fznh0cA8AE_W_1280_853_R5.webp",
+                "filename": "0205r120008fznh0cA8AE_W_1280_853_R5.webp",
+                "module": "zone1",
+                "group": "仲/s3",
+                "width": 1280,
+                "height": 776,
+                "orientation": "landscape"
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/仲/zone1/s3/1mc2812000cflqzdr093B_W_1280_853_R5.webp",
+                "relative_path": "仲/zone1/s3/1mc2812000cflqzdr093B_W_1280_853_R5.webp",
+                "filename": "1mc2812000cflqzdr093B_W_1280_853_R5.webp",
+                "module": "zone1",
+                "group": "仲/s3",
+                "width": 1280,
+                "height": 718,
+                "orientation": "landscape"
+              }
+            ],
+            "image_count": 3
+          },
+          "孟/s2 水平排列": {
+            "images": [
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/孟/zone1/s2 水平排列/1mc0u12000bexwxnd24B3_W_1280_853_R5.webp",
+                "relative_path": "孟/zone1/s2 水平排列/1mc0u12000bexwxnd24B3_W_1280_853_R5.webp",
+                "filename": "1mc0u12000bexwxnd24B3_W_1280_853_R5.webp",
+                "module": "zone1",
+                "group": "孟/s2 水平排列",
+                "width": 639,
+                "height": 853,
+                "orientation": "portrait",
+                "user_order": 0
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/孟/zone1/s2 水平排列/spa.png",
+                "relative_path": "孟/zone1/s2 水平排列/spa.png",
+                "filename": "spa.png",
+                "module": "zone1",
+                "group": "孟/s2 水平排列",
+                "width": 1280,
+                "height": 853,
+                "orientation": "landscape"
+              },
+              {
+                "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/三春里/孟/zone1/s2 水平排列/无边泳池.png",
+                "relative_path": "孟/zone1/s2 水平排列/无边泳池.png",
+                "filename": "无边泳池.png",
+                "module": "zone1",
+                "group": "孟/s2 水平排列",
+                "width": 1280,
+                "height": 853,
+                "orientation": "landscape"
+              }
+            ],
+            "image_count": 3
+          }
+        },
+        "group_count": 5,
+        "image_count": 12
+      }
+    }
+  }
+}

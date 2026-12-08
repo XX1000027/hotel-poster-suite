@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Package Layout H — 黑框卡片·每行一门店一房型</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,sans-serif}
+.poster{width:790px;background:#fafaf8;overflow:hidden}
+
+/* ========== PACKAGE Layout H ========== */
+/*
+ * ⚠️ 颜色由海报风格决定，CSS 变量占位，生成时替换：
+ *    --pkg-stroke: 外描边色（卡片外框）
+ *    --pkg-inner-stroke: 内分隔线色（行间 + 门店列右侧）
+ *    --pkg-head-bg: header 填充
+ *    --pkg-head-text: header 文字色（套餐名+"元"）
+ *    --pkg-head-price: header 价格数字色（可同 --pkg-head-text 或独立强调色）
+ *    --pkg-body-bg: body 门店列填充（仅左列，房型列透明）
+ *    --pkg-body-text: body 行文字色
+ */
+.pkg-section{padding:0 40px}
+.pkg-group+.pkg-group{margin-top:48px}
+
+.pkg-card{
+  width:710px;
+  border:1px solid var(--pkg-stroke, #000);
+  border-radius:12px;
+  overflow:hidden;
+}
+.pkg-card__head{
+  height:79px;
+  background:var(--pkg-head-bg, #000);
+  display:flex;align-items:center;justify-content:center;
+}
+.pkg-card__head-texts{display:inline-flex;align-items:flex-end}
+.pkg-card__head-label{display:block;font:500 36px/1 "ChillDINGothic","寒蝉德黑体",sans-serif;color:var(--pkg-head-text, #fff)}
+.pkg-card__head-price{display:block;font:500 48px/.86 "ChillDINGothic","寒蝉德黑体",sans-serif;color:var(--pkg-head-price, #FFFC57);margin:0 4px;transform:translateY(1px)}
+.pkg-card__head-unit{display:block;font:500 36px/1 "ChillDINGothic","寒蝉德黑体",sans-serif;color:var(--pkg-head-text, #fff)}
+
+.pkg-card__row{
+  display:flex;height:89px;
+  border-top:2px solid var(--pkg-inner-stroke, #C5D8D2);
+}
+.pkg-card__head+.pkg-card__row{border-top:none}
+.pkg-card__store{
+  width:297px;
+  display:flex;align-items:center;justify-content:center;
+  border-right:2px solid var(--pkg-inner-stroke, #C5D8D2);
+  background:var(--pkg-body-bg, #EBF3F1);
+  font:500 30px/1 "PingFang SC",sans-serif;color:var(--pkg-body-text, #333);
+}
+.pkg-card__room{
+  flex:1;
+  display:flex;align-items:center;justify-content:center;
+  font:400 26px/1 "PingFang SC",sans-serif;color:var(--pkg-body-text, #333);
+}
+
+.pkg-card+.pkg-card{margin-top:24px}
+
+/* 权益区（卡下方独立块，多卡共享） */
+.pkg-benefits{margin-top:24px;padding:0}
+.pkg-benefits .benefits{display:flex;flex-direction:column;gap:24px}
+.pkg-benefits .benefit{display:flex;gap:10px;align-items:flex-start;color:#2c2c2c;font:400 22px/1.5 "PingFang SC",sans-serif}
+.pkg-benefits .benefit__tag{font-weight:600;flex-shrink:0}
+.pkg-benefits .benefit__items{display:flex;flex-direction:column;gap:10px;flex:1;min-width:0}
+
+/* 隔断线 + 加价政策 */
+.pkg-divider{margin:24px 0 0;border-top:1px solid rgba(0,0,0,0.15)}
+.rules{margin:24px 0 0;color:#2c2c2c;font:400 22px/1.2 "PingFang SC",sans-serif}
+.rule+.rule{margin-top:12px}
+.rule{display:flex;align-items:flex-start}
+.rule__key{opacity:0.7;flex-shrink:0}
+.rule__value-multiline{display:flex;flex-direction:column;gap:8px}
+.rule__value-multiline>div{line-height:1.4}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <!-- ===== 套餐组1（多门店） ===== -->
+  <div class="pkg-group">
+    <section class="pkg-section">
+      <div class="pkg-card-wrapper">
+
+        <!-- Card: 套餐A -->
+      <div class="pkg-card" data-package-role="price-room">
+          <div class="pkg-card__head">
+            <span class="pkg-card__head-texts">
+              <span class="pkg-card__head-label">套餐A</span>
+              <span class="pkg-card__head-price">2070</span>
+              <span class="pkg-card__head-unit">元</span>
+            </span>
+          </div>
+          <div class="pkg-card__row">
+            <div class="pkg-card__store">热河谷店</div>
+            <div class="pkg-card__room">猎骑私汤大床房</div>
+          </div>
+          <div class="pkg-card__row">
+            <div class="pkg-card__store">安仁店</div>
+            <div class="pkg-card__room">弥音特大床房</div>
+          </div>
+        </div>
+
+        <!-- Card: 套餐B -->
+        <div class="pkg-card">
+          <div class="pkg-card__head">
+            <span class="pkg-card__head-texts">
+              <span class="pkg-card__head-label">套餐B</span>
+              <span class="pkg-card__head-price">2445</span>
+              <span class="pkg-card__head-unit">元</span>
+            </span>
+          </div>
+          <div class="pkg-card__row">
+            <div class="pkg-card__store">热河谷店</div>
+            <div class="pkg-card__room">沐野私汤套房</div>
+          </div>
+          <div class="pkg-card__row">
+            <div class="pkg-card__store">安仁店</div>
+            <div class="pkg-card__room">汀芷大床/双床房</div>
+          </div>
+        </div>
+
+        <!-- 权益（共享） -->
+        <div class="pkg-benefits" data-package-role="benefits">
+          <div class="benefits">
+            <div class="benefit">
+              <span class="benefit__tag">[住]</span>
+              <div class="benefit__items"><p>指定房型2晚可拆分</p></div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[食]</span>
+              <div class="benefit__items">
+                <p>每日双人早餐</p>
+                <p>首日欢迎水果1份</p>
+                <p>首日迷你吧</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[享]</span>
+              <div class="benefit__items">
+                <p>首日咖啡券2张</p>
+                <p>书店畅读2份</p>
+                <p>贴心管家服务</p>
+                <p>+免费停车场</p>
+                <p>儿童免费托管1小时(仅安仁店)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pkg-divider"></div>
+        <div class="rules" data-package-role="rules">
+          <div class="rule">
+            <span class="rule__key">加价政策：</span>
+            <div class="rule__value-multiline">
+              <div class="rule__value">周五周六加价200元/间/晚；</div>
+              <div>圣诞(2022年12月24-25日)加价400元/间/晚；</div>
+              <div>元旦(2022年12月30日-2023年1月1日)加价500元/间/晚；</div>
+              <div>春节(2023年1月21日-27日)加价1000元/间/晚。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== 套餐组2（单门店，标题已含店名，行内只保留房型） ===== -->
+  <div class="pkg-group">
+    <section class="pkg-section">
+      <div class="pkg-card-wrapper">
+
+        <div class="pkg-card">
+          <div class="pkg-card__head">
+            <span class="pkg-card__head-texts">
+              <span class="pkg-card__head-label">套餐A</span>
+              <span class="pkg-card__head-price">2097</span>
+              <span class="pkg-card__head-unit">元</span>
+            </span>
+          </div>
+          <div class="pkg-card__row">
+            <div class="pkg-card__room">庭院豪华大床房</div>
+          </div>
+        </div>
+
+        <div class="pkg-card">
+          <div class="pkg-card__head">
+            <span class="pkg-card__head-texts">
+              <span class="pkg-card__head-label">套餐B</span>
+              <span class="pkg-card__head-price">3148</span>
+              <span class="pkg-card__head-unit">元</span>
+            </span>
+          </div>
+          <div class="pkg-card__row">
+            <div class="pkg-card__room">半山江景大床房</div>
+          </div>
+        </div>
+
+        <div class="pkg-benefits">
+          <div class="benefits">
+            <div class="benefit">
+              <span class="benefit__tag">[住]</span>
+              <div class="benefit__items"><p>指定房型2晚可拆分</p></div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[食]</span>
+              <div class="benefit__items">
+                <p>每日双人早餐</p>
+                <p>首日欢迎水果1份</p>
+                <p>每日双人晚安甜品1份</p>
+                <p>首日迷你吧</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <span class="benefit__tag">[享]</span>
+              <div class="benefit__items">
+                <p>每日特调饮品1份</p>
+                <p>单点餐饮85折券</p>
+                <p>贴心管家服务</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pkg-divider"></div>
+        <div class="rules">
+          <div class="rule">
+            <span class="rule__key">加价政策：</span>
+            <div class="rule__value-multiline">
+              <div class="rule__value">周五周六加价200元/间/晚；</div>
+              <div>圣诞(2022年12月24-25日)加价400元/间/晚；</div>
+              <div>元旦(2022年12月30日-2023年1月1日)加价600元/间/晚；</div>
+              <div>春节(2023年1月21日-27日)加价1000元/间/晚。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</div>
+</body>
+</html>

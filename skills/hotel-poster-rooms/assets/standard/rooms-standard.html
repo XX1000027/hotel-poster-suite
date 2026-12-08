@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>通用房型介绍 · 1 / 2 / 1+2</title>
+  <style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  [data-bg]{background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+  .rooms{display:flex;flex-direction:column;gap:60px;width:790px;padding:0;color:#3a3a3a;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+  .room{display:flex;flex-direction:column;gap:20px}
+  .room__header{display:flex;align-items:center;justify-content:space-between;padding:0 40px;color:#3a3a3a}
+  .room__name{font-family:"ChillDINGothic","寒蝉德黑体","Helvetica Neue",Arial,sans-serif;font-size:32px;line-height:1.2;font-weight:500;font-variation-settings:"wght" 500,"wdth" 850;letter-spacing:.02em;white-space:nowrap}
+  .room__meta{font:400 22px/1.2 "PingFang SC",sans-serif;white-space:nowrap}
+  /* ROOMS-NAME-FIT-015: start at32px; after fonts load select largest fitting 32/30/28/26px for each name, keeping meta22px and text gap>=12px. Record per-card font-size overrides; never shrink fitting names. */
+  .room__photos{display:flex;flex-direction:column;gap:12px;width:790px;padding:0 40px}
+  .room__main{width:710px;height:400px}
+  .room__pair{display:flex;gap:12px;width:710px}
+  .room__pair[data-photo-orientation="landscape"]{height:223px}
+  .room__pair>div{flex:1 1 0;min-width:0}
+  .room__stack{display:flex;flex-direction:column;gap:12px;width:710px}
+  .room__stack>div{width:710px;height:400px;flex:none}
+  /* Preview shell only. Do not copy these rules into a composed poster. */
+  html,body{background:#e8e8e6}
+  body{display:flex;justify-content:center;padding:24px 0}
+  .asset-preview{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18)}
+  .asset-preview__body{padding:48px 0 80px}
+  .asset-preview [data-bg]{background-image:linear-gradient(135deg,#b8afa6,#8d8379)}
+  .asset-preview .room:nth-child(2) [data-bg]{background-image:linear-gradient(135deg,#a9aaa1,#74776f)}
+  .asset-preview .room:nth-child(3) [data-bg]{background-image:linear-gradient(135deg,#c1b3a2,#8b7867)}
+  </style>
+</head>
+<body>
+<main class="asset-preview">
+  <div class="asset-preview__body">
+    <!-- 正式引用入口从 rooms 开始；模块标题及标题→内容间距由 Full Poster 负责。 -->
+      <div class="rooms" data-rooms-asset="standard-v1">
+        <article class="room" data-room-layout="single" data-photo-count="1" data-room-source-group="single-example">
+          <header class="room__header">
+            <h3 class="room__name">单图房型示例</h3>
+            <p class="room__meta">1张1.8米大床｜35m²</p>
+          </header>
+          <div class="room__photos">
+            <div class="room__main" data-bg data-source-image="demo/single-1.jpg" aria-label="房型图片 1"></div>
+          </div>
+        </article>
+
+        <article class="room" data-room-layout="pair" data-photo-count="2" data-room-source-group="pair-example">
+          <header class="room__header">
+            <h3 class="room__name">双图房型示例</h3>
+            <p class="room__meta">2张1.2米单人床｜40m²</p>
+          </header>
+          <div class="room__photos">
+            <div class="room__pair" data-photo-orientation="landscape">
+              <div data-bg data-source-image="demo/pair-1.jpg" aria-label="房型图片 1"></div>
+              <div data-bg data-source-image="demo/pair-2.jpg" aria-label="房型图片 2"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="room" data-room-layout="main-plus-pair" data-photo-count="3" data-room-source-group="main-plus-pair-example">
+          <header class="room__header">
+            <h3 class="room__name">主图加双图示例</h3>
+            <p class="room__meta">1张2米特大床｜52m²</p>
+          </header>
+          <div class="room__photos">
+            <div class="room__main" data-bg data-source-image="demo/main-plus-pair-1.jpg" aria-label="房型图片 1"></div>
+            <div class="room__pair" data-photo-orientation="landscape">
+              <div data-bg data-source-image="demo/main-plus-pair-2.jpg" aria-label="房型图片 2"></div>
+              <div data-bg data-source-image="demo/main-plus-pair-3.jpg" aria-label="房型图片 3"></div>
+            </div>
+          </div>
+        </article>
+        <!-- Conditional example: use only for a user-requested emphasized two-photo room. -->
+        <article class="room" data-room-layout="stack" data-photo-count="2" data-room-source-group="stack-example">
+          <header class="room__header"><h3 class="room__name">重点展示双图示例</h3><p class="room__meta">1张1.8米大床｜35m²</p></header>
+          <div class="room__photos"><div class="room__stack" data-photo-orientation="landscape">
+            <div data-bg data-source-image="demo/stack-1.jpg" aria-label="房型图片 1"></div>
+            <div data-bg data-source-image="demo/stack-2.jpg" aria-label="房型图片 2"></div>
+          </div></div>
+        </article>
+      </div>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="asset-role" content="test-fixture-only">
+  <title>Full Poster → Rooms entry spacing · test fixture only</title>
+  <style>
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;background:#dedbd5;color:#3a3a3a;font-family:"PingFang SC",sans-serif}
+  body{display:flex;justify-content:center;padding:32px 0}
+  .test-fixture{width:790px;background:#fafaf8;box-shadow:0 10px 36px rgba(0,0,0,.14)}
+  .test-fixture__label{padding:14px 20px;background:#7d2e2e;color:#fff;font-size:18px;letter-spacing:.04em}
+  .previous-module-tail{height:80px;padding:24px 40px;background:#c9c2b7}
+  /* Full Poster owns this module-entry wrapper and its vertical spacing. */
+  .rooms-section{padding:100px 0 0}
+  .section-title{text-align:center;margin-bottom:48px}
+  .section-title h2{margin:0;font:700 44px/1 "Songti SC",serif}
+  .section-title__en{margin-top:12px;font:400 22px/1 "Helvetica Neue",Arial,sans-serif;color:#aaa19a;letter-spacing:.1em}
+  /* The reused Rooms asset starts here and owns only its internal horizontal inset. */
+  .rooms{width:790px;padding:0;color:#3a3a3a}
+  .room{display:flex;flex-direction:column;gap:20px}
+  .room__header{display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+  .room__name{margin:0;font-size:32px;font-weight:500}
+  .room__meta{margin:0;font-size:22px}
+  .room__photos{width:790px;padding:0 40px}
+  .room__main{width:710px;height:400px;background:linear-gradient(135deg,#b8afa6,#8d8379)}
+  .ownership-note{margin:24px 40px 48px;padding:16px;border:1px dashed #7d2e2e;font-size:18px;line-height:1.5}
+  </style>
+</head>
+<body>
+<main class="test-fixture">
+  <div class="test-fixture__label">TEST FIXTURE ONLY · Full Poster 的 Rooms 模块入口间距</div>
+  <section class="previous-module-tail">上一模块的真实末尾</section>
+  <section class="rooms-section">
+    <header class="section-title" data-module-title="rooms">
+      <h2>房型介绍</h2>
+      <div class="section-title__en">ROOM SELECTION</div>
+    </header>
+    <div class="rooms">
+      <article class="room">
+        <header class="room__header">
+          <h3 class="room__name">房型示意</h3>
+          <p class="room__meta">1张1.8米大床｜40m²</p>
+        </header>
+        <div class="room__photos"><div class="room__main"></div></div>
+      </article>
+    </div>
+  </section>
+  <p class="ownership-note">断言范围：Full Poster 创建 `.rooms-section` 并提供模块入口上方 100px；Rooms asset 从 `.rooms` 开始，只负责内部左右 40px。此页不是 Asset，也不是完整海报 Golden。</p>
+</main>
+</body>
+</html>

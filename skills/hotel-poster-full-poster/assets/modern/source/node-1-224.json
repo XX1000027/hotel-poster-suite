@@ -1,0 +1,1148 @@
+{
+  "id": "1:224",
+  "name": "Frame 109",
+  "type": "FRAME",
+  "x": 0,
+  "y": 4119,
+  "width": 790,
+  "height": 2085,
+  "opacity": 1,
+  "fills": [],
+  "strokes": [],
+  "strokeWeight": 1,
+  "cornerRadius": 0,
+  "effects": [],
+  "layoutMode": "VERTICAL",
+  "itemSpacing": 180,
+  "paddingTop": 180,
+  "paddingBottom": 60,
+  "paddingLeft": 59,
+  "paddingRight": 59,
+  "children": [
+    {
+      "id": "1:225",
+      "name": "DSCF8993-1 1",
+      "type": "RECTANGLE",
+      "x": -425,
+      "y": -117,
+      "width": 1283,
+      "height": 763,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "scaleMode": "CROP",
+          "scalingFactor": 0.5,
+          "filters": {
+            "exposure": 0,
+            "contrast": 0,
+            "saturation": 0,
+            "temperature": 0,
+            "tint": 0,
+            "highlights": 0,
+            "shadows": 0
+          },
+          "imageTransform": [
+            [
+              0.9989283680915833,
+              0,
+              0.0005358130438253284
+            ],
+            [
+              0,
+              0.8982300758361816,
+              0.10176990926265717
+            ]
+          ],
+          "imageHash": "d5b72d58f2889a632da86d82fc89d94571daf2b8"
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:226",
+      "name": "Rectangle 58",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": 290,
+      "width": 790,
+      "height": 2582,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.9215686321258545,
+                "g": 0.9215686321258545,
+                "b": 0.9137254953384399,
+                "a": 0
+              },
+              "position": 0.1583811491727829,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.9215686321258545,
+                "g": 0.9215686321258545,
+                "b": 0.9137254953384399,
+                "a": 1
+              },
+              "position": 0.20991791784763336,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              -3.0910185522259326e-9,
+              0.9113875031471252,
+              0.08861251920461655
+            ],
+            [
+              -0.9113875031471252,
+              -2.7235360633426353e-8,
+              0.9556937217712402
+            ]
+          ]
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:227",
+      "name": "Rectangle 59",
+      "type": "RECTANGLE",
+      "x": 0,
+      "y": -19,
+      "width": 790,
+      "height": 617,
+      "opacity": 1,
+      "fills": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 0.4000000059604645,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.6470588445663452,
+                "g": 0.6470588445663452,
+                "b": 0.6470588445663452,
+                "a": 0.46000000834465027
+              },
+              "position": 0.11368780583143234,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.699999988079071
+              },
+              "position": 0.23838865756988525,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.8999999761581421
+              },
+              "position": 0.4858109652996063,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.027450980618596077,
+                "g": 0.027450980618596077,
+                "b": 0.027450980618596077,
+                "a": 0.699999988079071
+              },
+              "position": 0.7787590026855469,
+              "boundVariables": {}
+            },
+            {
+              "color": {
+                "r": 0.6482930183410645,
+                "g": 0.6482930183410645,
+                "b": 0.6482930183410645,
+                "a": 0.46000000834465027
+              },
+              "position": 0.9509649276733398,
+              "boundVariables": {}
+            }
+          ],
+          "gradientTransform": [
+            [
+              -1.0349047130375766e-7,
+              0.9113875031471252,
+              0.08861256390810013
+            ],
+            [
+              -0.91138756275177,
+              4.2196894867174706e-8,
+              0.9556937217712402
+            ]
+          ]
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": []
+    },
+    {
+      "id": "1:228",
+      "name": "Frame 111",
+      "type": "FRAME",
+      "x": 355,
+      "y": 180,
+      "width": 80,
+      "height": 143,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 6,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:229",
+          "name": "房型介绍",
+          "type": "TEXT",
+          "x": 2.5,
+          "y": 0,
+          "width": 75,
+          "height": 110,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "房型介绍",
+          "segments": [
+            {
+              "characters": "房型介绍",
+              "start": 0,
+              "end": 4,
+              "fontSize": 44,
+              "fontName": {
+                "family": "ChillDINGothic",
+                "style": "Bold",
+                "variationSettings": {
+                  "wdth": 850,
+                  "wght": 700
+                }
+              },
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 55
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:230",
+          "name": "ROOMS",
+          "type": "TEXT",
+          "x": 0,
+          "y": 116,
+          "width": 80,
+          "height": 27,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9529411792755127,
+                "g": 0.9411764740943909,
+                "b": 0.9215686321258545
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "effects": [],
+          "text": "ROOMS",
+          "segments": [
+            {
+              "characters": "ROOMS",
+              "start": 0,
+              "end": 5,
+              "fontSize": 22,
+              "fontName": {
+                "family": "Helvetica Neue",
+                "style": "Light"
+              },
+              "lineHeight": {
+                "unit": "AUTO"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "visible": true,
+                  "opacity": 1,
+                  "blendMode": "NORMAL",
+                  "color": {
+                    "r": 0.9529411792755127,
+                    "g": 0.9411764740943909,
+                    "b": 0.9215686321258545
+                  },
+                  "boundVariables": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1:231",
+      "name": "Frame 115",
+      "type": "FRAME",
+      "x": 20,
+      "y": 503,
+      "width": 750,
+      "height": 1522,
+      "opacity": 1,
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "cornerRadius": 0,
+      "effects": [],
+      "layoutMode": "VERTICAL",
+      "itemSpacing": 40,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "children": [
+        {
+          "id": "1:232",
+          "name": "Frame 113",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "width": 750,
+          "height": 741,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9843137264251709,
+                "g": 0.9921568632125854,
+                "b": 0.9764705896377563
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 16,
+          "effects": [],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 40,
+          "paddingTop": 20,
+          "paddingBottom": 20,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:233",
+              "name": "Frame 76",
+              "type": "FRAME",
+              "x": 0,
+              "y": 20,
+              "width": 750,
+              "height": 701,
+              "opacity": 1,
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 20,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "children": [
+                {
+                  "id": "1:234",
+                  "name": "Frame 58",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "width": 750,
+                  "height": 46,
+                  "opacity": 1,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 20,
+                  "paddingRight": 20,
+                  "children": [
+                    {
+                      "id": "1:235",
+                      "name": "苔痕·私汤双床房",
+                      "type": "TEXT",
+                      "x": 20,
+                      "y": 0,
+                      "width": 198,
+                      "height": 46,
+                      "opacity": 1,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.16078431904315948,
+                            "g": 0.1764705926179886,
+                            "b": 0.16470588743686676
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "text": "苔痕·私汤双床房",
+                      "segments": [
+                        {
+                          "characters": "苔痕·私汤双床房",
+                          "start": 0,
+                          "end": 8,
+                          "fontSize": 32,
+                          "fontName": {
+                            "family": "ChillDINGothic",
+                            "style": "Medium",
+                            "variationSettings": {
+                              "wdth": 850,
+                              "wght": 500
+                            }
+                          },
+                          "lineHeight": {
+                            "unit": "AUTO"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.16078431904315948,
+                                "g": 0.1764705926179886,
+                                "b": 0.16470588743686676
+                              },
+                              "boundVariables": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1:236",
+                      "name": "2张1.5米双人床｜40m²",
+                      "type": "TEXT",
+                      "x": 500,
+                      "y": 7.5,
+                      "width": 230,
+                      "height": 31,
+                      "opacity": 1,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.16078431904315948,
+                            "g": 0.1764705926179886,
+                            "b": 0.16470588743686676
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "text": "2张1.5米双人床｜40m² ",
+                      "segments": [
+                        {
+                          "characters": "2张1.5米双人床｜40m² ",
+                          "start": 0,
+                          "end": 15,
+                          "fontSize": 22,
+                          "fontName": {
+                            "family": "PingFang SC",
+                            "style": "Regular"
+                          },
+                          "lineHeight": {
+                            "unit": "AUTO"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.16078431904315948,
+                                "g": 0.1764705926179886,
+                                "b": 0.16470588743686676
+                              },
+                              "boundVariables": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1:237",
+                  "name": "Frame 77",
+                  "type": "FRAME",
+                  "x": 20,
+                  "y": 66,
+                  "width": 710,
+                  "height": 635,
+                  "opacity": 1,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 12,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "children": [
+                    {
+                      "id": "1:238",
+                      "name": "DSCF8908-1 1",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "width": 710,
+                      "height": 400,
+                      "opacity": 1,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "scaleMode": "CROP",
+                          "scalingFactor": 0.5,
+                          "filters": {
+                            "exposure": 0,
+                            "contrast": 0,
+                            "saturation": 0,
+                            "temperature": 0,
+                            "tint": 0,
+                            "highlights": 0,
+                            "shadows": 0
+                          },
+                          "imageTransform": [
+                            [
+                              0.9999999403953552,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0.9122412800788879,
+                              0.08721080422401428
+                            ]
+                          ],
+                          "imageHash": "aa9d26a7af54db399bc56651368e7ac62115621e"
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 8,
+                      "effects": []
+                    },
+                    {
+                      "id": "1:239",
+                      "name": "Frame 48",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 412,
+                      "width": 710,
+                      "height": 223,
+                      "opacity": 1,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 8,
+                      "effects": [],
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 12,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:240",
+                          "name": "B201 1",
+                          "type": "RECTANGLE",
+                          "x": 0,
+                          "y": 0,
+                          "width": 349,
+                          "height": 223,
+                          "opacity": 1,
+                          "fills": [
+                            {
+                              "type": "IMAGE",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "scaleMode": "FILL",
+                              "scalingFactor": 0.5,
+                              "rotation": 0,
+                              "filters": {
+                                "exposure": 0,
+                                "contrast": 0,
+                                "saturation": 0,
+                                "temperature": 0,
+                                "tint": 0,
+                                "highlights": 0,
+                                "shadows": 0
+                              },
+                              "imageTransform": [
+                                [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  0
+                                ]
+                              ],
+                              "imageHash": "803f3062f46d5f84be7f48728e79109e82907931"
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": []
+                        },
+                        {
+                          "id": "1:241",
+                          "name": "DSCF8938-1 1",
+                          "type": "RECTANGLE",
+                          "x": 361,
+                          "y": 0,
+                          "width": 349,
+                          "height": 223,
+                          "opacity": 1,
+                          "fills": [
+                            {
+                              "type": "IMAGE",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "scaleMode": "FILL",
+                              "scalingFactor": 0.5,
+                              "rotation": 0,
+                              "filters": {
+                                "exposure": 0,
+                                "contrast": 0,
+                                "saturation": 0,
+                                "temperature": 0,
+                                "tint": 0,
+                                "highlights": 0,
+                                "shadows": 0
+                              },
+                              "imageTransform": [
+                                [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  0
+                                ]
+                              ],
+                              "imageHash": "b3699a6243ff672076c0c489a8b6ec8882ce5c2b"
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1:252",
+          "name": "Frame 114",
+          "type": "FRAME",
+          "x": 0,
+          "y": 781,
+          "width": 750,
+          "height": 741,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9859001636505127,
+                "g": 0.9914363026618958,
+                "b": 0.9748279452323914
+              },
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 16,
+          "effects": [],
+          "layoutMode": "VERTICAL",
+          "itemSpacing": 40,
+          "paddingTop": 20,
+          "paddingBottom": 20,
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "children": [
+            {
+              "id": "1:253",
+              "name": "Frame 76",
+              "type": "FRAME",
+              "x": 0,
+              "y": 20,
+              "width": 750,
+              "height": 701,
+              "opacity": 1,
+              "fills": [],
+              "strokes": [],
+              "strokeWeight": 1,
+              "cornerRadius": 0,
+              "effects": [],
+              "layoutMode": "VERTICAL",
+              "itemSpacing": 20,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "children": [
+                {
+                  "id": "1:254",
+                  "name": "Frame 58",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "width": 750,
+                  "height": 46,
+                  "opacity": 1,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "layoutMode": "HORIZONTAL",
+                  "itemSpacing": 10,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 20,
+                  "paddingRight": 20,
+                  "children": [
+                    {
+                      "id": "1:255",
+                      "name": "苔痕·私汤双床房",
+                      "type": "TEXT",
+                      "x": 20,
+                      "y": 0,
+                      "width": 198,
+                      "height": 46,
+                      "opacity": 1,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.16078431904315948,
+                            "g": 0.1764705926179886,
+                            "b": 0.16470588743686676
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "text": "苔痕·私汤双床房",
+                      "segments": [
+                        {
+                          "characters": "苔痕·私汤双床房",
+                          "start": 0,
+                          "end": 8,
+                          "fontSize": 32,
+                          "fontName": {
+                            "family": "ChillDINGothic",
+                            "style": "Medium",
+                            "variationSettings": {
+                              "wdth": 850,
+                              "wght": 500
+                            }
+                          },
+                          "lineHeight": {
+                            "unit": "AUTO"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.16078431904315948,
+                                "g": 0.1764705926179886,
+                                "b": 0.16470588743686676
+                              },
+                              "boundVariables": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1:256",
+                      "name": "2张1.5米双人床｜40m²",
+                      "type": "TEXT",
+                      "x": 500,
+                      "y": 7.5,
+                      "width": 230,
+                      "height": 31,
+                      "opacity": 1,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.16078431904315948,
+                            "g": 0.1764705926179886,
+                            "b": 0.16470588743686676
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "effects": [],
+                      "text": "2张1.5米双人床｜40m² ",
+                      "segments": [
+                        {
+                          "characters": "2张1.5米双人床｜40m² ",
+                          "start": 0,
+                          "end": 15,
+                          "fontSize": 22,
+                          "fontName": {
+                            "family": "PingFang SC",
+                            "style": "Regular"
+                          },
+                          "lineHeight": {
+                            "unit": "AUTO"
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "color": {
+                                "r": 0.16078431904315948,
+                                "g": 0.1764705926179886,
+                                "b": 0.16470588743686676
+                              },
+                              "boundVariables": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "1:257",
+                  "name": "Frame 77",
+                  "type": "FRAME",
+                  "x": 20,
+                  "y": 66,
+                  "width": 710,
+                  "height": 635,
+                  "opacity": 1,
+                  "fills": [],
+                  "strokes": [],
+                  "strokeWeight": 1,
+                  "cornerRadius": 0,
+                  "effects": [],
+                  "layoutMode": "VERTICAL",
+                  "itemSpacing": 12,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "children": [
+                    {
+                      "id": "1:258",
+                      "name": "DSCF8908-1 1",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "width": 710,
+                      "height": 400,
+                      "opacity": 1,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "scaleMode": "CROP",
+                          "scalingFactor": 0.5,
+                          "filters": {
+                            "exposure": 0,
+                            "contrast": 0,
+                            "saturation": 0,
+                            "temperature": 0,
+                            "tint": 0,
+                            "highlights": 0,
+                            "shadows": 0
+                          },
+                          "imageTransform": [
+                            [
+                              0.9999999403953552,
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0.9122412800788879,
+                              0.08721080422401428
+                            ]
+                          ],
+                          "imageHash": "aa9d26a7af54db399bc56651368e7ac62115621e"
+                        }
+                      ],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 8,
+                      "effects": []
+                    },
+                    {
+                      "id": "1:259",
+                      "name": "Frame 48",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 412,
+                      "width": 710,
+                      "height": 223,
+                      "opacity": 1,
+                      "fills": [],
+                      "strokes": [],
+                      "strokeWeight": 1,
+                      "cornerRadius": 8,
+                      "effects": [],
+                      "layoutMode": "HORIZONTAL",
+                      "itemSpacing": 12,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "children": [
+                        {
+                          "id": "1:260",
+                          "name": "B201 1",
+                          "type": "RECTANGLE",
+                          "x": 0,
+                          "y": 0,
+                          "width": 349,
+                          "height": 223,
+                          "opacity": 1,
+                          "fills": [
+                            {
+                              "type": "IMAGE",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "scaleMode": "FILL",
+                              "scalingFactor": 0.5,
+                              "rotation": 0,
+                              "filters": {
+                                "exposure": 0,
+                                "contrast": 0,
+                                "saturation": 0,
+                                "temperature": 0,
+                                "tint": 0,
+                                "highlights": 0,
+                                "shadows": 0
+                              },
+                              "imageTransform": [
+                                [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  0
+                                ]
+                              ],
+                              "imageHash": "803f3062f46d5f84be7f48728e79109e82907931"
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": []
+                        },
+                        {
+                          "id": "1:261",
+                          "name": "DSCF8938-1 1",
+                          "type": "RECTANGLE",
+                          "x": 361,
+                          "y": 0,
+                          "width": 349,
+                          "height": 223,
+                          "opacity": 1,
+                          "fills": [
+                            {
+                              "type": "IMAGE",
+                              "visible": true,
+                              "opacity": 1,
+                              "blendMode": "NORMAL",
+                              "scaleMode": "FILL",
+                              "scalingFactor": 0.5,
+                              "rotation": 0,
+                              "filters": {
+                                "exposure": 0,
+                                "contrast": 0,
+                                "saturation": 0,
+                                "temperature": 0,
+                                "tint": 0,
+                                "highlights": 0,
+                                "shadows": 0
+                              },
+                              "imageTransform": [
+                                [
+                                  1,
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  1,
+                                  0
+                                ]
+                              ],
+                              "imageHash": "b3699a6243ff672076c0c489a8b6ec8882ce5c2b"
+                            }
+                          ],
+                          "strokes": [],
+                          "strokeWeight": 1,
+                          "cornerRadius": 8,
+                          "effects": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

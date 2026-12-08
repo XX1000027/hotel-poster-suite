@@ -1,0 +1,88 @@
+{
+  "status": "registered-render-verified",
+  "source": {
+    "file_key": "i62NbHF2d8yW8LfHbr9kth",
+    "node": "1:139",
+    "frame": "108"
+  },
+  "theme_color": "#E8E9E6",
+  "scope": [
+    "package F complete family",
+    "zone1 top1-bottom2 with backdrop",
+    "zone2 3c with backdrop",
+    "rooms main-plus-pair cards with backdrop",
+    "notice"
+  ],
+  "delivery": {
+    "version": 1,
+    "deliveryStatus": "ready",
+    "quality": {
+      "errors": [],
+      "checks": [
+        "poster geometry",
+        "image elements loaded; background resources also checked by capture",
+        "confirmed contract prices present (not a fresh PDF interpretation)",
+        "visible text container overflow"
+      ],
+      "manualReview": [],
+      "mode": "single",
+      "stores": [],
+      "status": "passed"
+    },
+    "diagnostics": {
+      "status": "previous-report-available",
+      "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/harness-report.json",
+      "blocksExport": false,
+      "note": "Historical diagnostics; not represented as current validation."
+    },
+    "html": {
+      "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html",
+      "sha256": "e952eaa2737e76ca014f43c18f53b19490acf70814b7a252a903a51adafa741a"
+    },
+    "png": {
+      "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/modern-font-corrected.png",
+      "width": 790,
+      "height": 6869,
+      "sha256": "3bbe986dc61fbc04d096dd08ea46ef3ca2c1ef54e9e55ba95a1046f115f6f629"
+    },
+    "note": "Historical PNG before selector revision; not current delivery"
+  },
+  "browser_geometry": {
+    "status": "passed",
+    "report": "registration-browser-report.json"
+  },
+  "registration_regressions": {
+    "status": "passed",
+    "count": 3,
+    "test_file": "../../scripts/tests/test_modern_registration.py"
+  },
+  "specification_diagnostics": {
+    "status": "failed",
+    "report": "validation/harness-selector-fix.json"
+  },
+  "embedded_render_probe": {
+    "status": "needs-review",
+    "reason": "Chrome completed without producing embedded render report"
+  },
+  "skill_metadata_validation": {
+    "status": "needs-review",
+    "reason": "quick_validate.py unavailable because PyYAML is missing"
+  },
+  "font_substitution": {
+    "regular": "Installed Alibaba PuHuiTi 3.0 55 Regular",
+    "semibold": "2.0 Semibold retained for 600 face",
+    "status": "regular-corrected-partial-substitution-remains"
+  },
+  "preview": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/modern-font-corrected.png",
+  "notes": [
+    "Sample Figma content is reference content, not verified commercial offer data.",
+    "Only listed Frame 108 combinations are registered; other layouts and exchange variants are not validated.",
+    "Final PNG visually inspected; backdrop crops are applied once and remain fixed when foreground copy grows."
+  ],
+  "selector_closure_revision": {
+    "status": "passed",
+    "report": "validation/harness-selector-fix.json",
+    "change": "Zone2 .top/.bottom renamed modern-z2-top/modern-z2-bottom in canonical asset and frozen plan"
+  },
+  "current_delivery_status": "withheld-after-user-hook"
+}

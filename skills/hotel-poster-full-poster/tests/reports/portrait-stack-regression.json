@@ -1,0 +1,78 @@
+[
+  {
+    "name": "portrait-stack-pass",
+    "expected": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "portrait-stack-gap-fail",
+    "expected": false,
+    "passed": false,
+    "errors": [
+      {
+        "rule": "FP-PUBLIC-PORTRAIT-STACK-034",
+        "message": "portrait stack geometry: column gap differs"
+      }
+    ]
+  },
+  {
+    "name": "portrait-stack-orientation-fail",
+    "expected": false,
+    "passed": false,
+    "errors": [
+      {
+        "rule": "FP-PUBLIC-PORTRAIT-STACK-034",
+        "message": "portrait stack geometry: photo roles or count differ"
+      }
+    ]
+  },
+  {
+    "name": "top-portrait-stack-pass",
+    "expected": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "top-portrait-stack-height-fail",
+    "expected": false,
+    "passed": false,
+    "errors": [
+      {
+        "rule": "FP-PUBLIC-PORTRAIT-STACK-034",
+        "message": "portrait stack geometry: composition dimensions or structure differ"
+      }
+    ]
+  },
+  {
+    "name": "portrait-stack-label-overflow-fail",
+    "expected": false,
+    "passed": false,
+    "errors": [
+      {
+        "rule": "FP-PUBLIC-PORTRAIT-STACK-034",
+        "message": "portrait stack geometry: label overflow"
+      },
+      {
+        "rule": "FP-PUBLIC-PORTRAIT-STACK-034",
+        "message": "portrait stack geometry: label overflow"
+      },
+      {
+        "rule": "FP-PUBLIC-PORTRAIT-STACK-034",
+        "message": "portrait stack geometry: label overflow"
+      }
+    ]
+  },
+  {
+    "name": "zone2-portrait-stack-1p2l-pass",
+    "expected": true,
+    "passed": true,
+    "errors": []
+  },
+  {
+    "name": "zone2-top-landscape-portrait-stack-pass",
+    "expected": true,
+    "passed": true,
+    "errors": []
+  }
+]

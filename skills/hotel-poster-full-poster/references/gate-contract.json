@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skill": "hotel-poster-full-poster",
+  "rules": [
+    {
+      "id": "FP-MODERN-COMPOSITION-036",
+      "level": "hard",
+      "checker": ["regression"],
+      "regression_cases": ["scripts/tests/test_modern_composition.cjs"],
+      "description": "Shared modern_composition_probe.js is invoked by both production render validators. Checks the existing modern80px Rooms→Notice boundary including ancestor padding/margins, exposed background, actual gray shade, three centered highlights and measured ink connectors. This composer contract registers the implemented diagnostic; it does not certify all visual rules or change PNG delivery readiness. Explicit project overrides remain reviewable exceptions."
+    },
+    {
+      "id": "FP-MODERN-CONTOUR-REVIEW-037",
+      "level": "visual",
+      "checker": ["human-visual"],
+      "description": "Compare final composition with current reference: actual roof clearance, photo crop, connector visibility over the subject, source-backed highlights and uninterrupted module transitions. Computed checks and export ready cannot certify this review."
+    }
+  ]
+}

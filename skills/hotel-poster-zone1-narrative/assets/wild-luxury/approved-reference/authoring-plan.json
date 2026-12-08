@@ -1,0 +1,100 @@
+{
+  "kind": "new-style-authoring-preview",
+  "style": "wild-luxury",
+  "module": "zone1",
+  "source": {
+    "fileKey": "WZK9K1obCTXOFz8b5nHnVJ",
+    "nodeId": "3:65"
+  },
+  "status": "frozen-before-html",
+  "sections": [
+    {
+      "id": "s1",
+      "nodeId": "3:83",
+      "image": "3:84",
+      "layout": "wild-luxury-single-landscape-card"
+    },
+    {
+      "id": "s2",
+      "nodeId": "3:88",
+      "images": [
+        "3:90",
+        "3:97",
+        "3:103"
+      ],
+      "layout": "wild-luxury-portrait-pair"
+    }
+  ],
+  "base_assets_read": [
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/text-center.html",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/shared-portrait-stack-1p2l.html",
+    "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/shared-portrait-stack.css"
+  ],
+  "adaptation_reason": "用户要求按已提供野奢Figma先制作Zone1 HTML确认稿；保留该来源的图文位置与几何，暂不登记正式asset。",
+  "font_substitution": "Figma Fliggy Fonts Medium使用与已确认套餐一致的本机FliggyFont Bold；正文PingFang HK Regular。",
+  "geometry": {
+    "opener_name": 44,
+    "address": 22,
+    "s1_width": 718,
+    "s1_photo": [
+      670,
+      446.492
+    ],
+    "s2_columns": [
+      347,
+      347
+    ],
+    "s2_gap": 16,
+    "s2_height": 416,
+    "body_width": 600,
+    "body_font": 26
+  },
+  "copy": {
+    "hotel": "酒店名称",
+    "address": "地址：四川荥经青龙镇柏香村5组云峰禅院斜对面",
+    "body": "始于天地间的纯粹对话。酒店隐匿于山谷之中，俯瞰连绵雪岭与幽深峡谷，这里没有喧嚣，只有风掠过经幡的轻响。"
+  },
+  "registration": "pending-user-review",
+  "user_amendments": {
+    "request": "装饰的圆圈和之前pakcage标题是的应该是一样的，你仔细观察一下和文段的位置关系，还有图片和文段之间的间距都采用full-poster的样式",
+    "ring": {
+      "size": 31.5,
+      "border": 7,
+      "color": "#8fcb45",
+      "opacity": 0.65,
+      "anchor": "正文首字左上，文字下层"
+    },
+    "spacing": {
+      "image_to_copy": 26,
+      "section_to_section": 64,
+      "name_to_address": 16,
+      "address_to_first_section": 48
+    },
+    "source": "Full Poster §1 C → Zone1 §1.1",
+    "art_word": "用户反馈贴得太紧，向上回调4px；CSS top为69.766px，图片外框与section1重叠约6px，给可见艺术字增加间距。",
+    "zone1_composition": {
+      "layout_policy": "沿用full-poster调用Zone1的逻辑，各section按实际标题、正文、图片数量及方向选择排版；当前S1单图与S2三图仅为示例，不固定。",
+      "s1_decoration": {
+        "fixed": true,
+        "elements": [
+          "艺术字",
+          "底部色块"
+        ],
+        "relationship": "艺术字位于opener下方、贴近S1顶部；底部色块作为S1图文内容的装饰底板，尺寸随实际排版适配。",
+        "current_spacing": "沿用当前用户认可的艺术字位置（top:69.766px）；其他排版应保持相同视觉关系，而非照搬绝对坐标。"
+      },
+      "scope": "记录用户确认的构图原则；正式资产登记仍待后续操作。",
+      "s1_excluded_layouts": "S1不使用正文嵌入图片结构或叠加在照片内的排版，正文独立置于图片区之外。"
+    }
+  },
+  "preview_variant": {
+    "s1": "double-stack",
+    "s2": "style5-1p1l-embedded-copy",
+    "assets": [
+      "zone1-double-landscape-stack.html",
+      "zone1-style5-embedded-copy.html"
+    ],
+    "reason": "纠正错误的临时三图纵排，复用现有canonical DOM及照片几何；S1保持独立正文、艺术字与色块，四张图各使用一次。",
+    "registration": "preview-only"
+  }
+}

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="asset-role" content="catalog-only">
+<title>zone1 无标题文段 — 3种style对比</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+.poster{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18);overflow:hidden}
+.gongqu{padding:0 40px}
+
+/* section 间距 */
+.z1-sec{margin-bottom:64px}
+.z1-sec:last-child{margin-bottom:0}
+
+/* 分隔标注 */
+.label-tag{margin:60px 0 30px;padding:8px 16px;background:#3a2818;color:#fff;font:600 18px/1 "PingFang SC",sans-serif;display:inline-block;border-radius:4px}
+
+/* ============================================================
+   Style 1: 居中段落 (图下方, 540px)
+   ============================================================ */
+.body-center-540{margin-top:26px;font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;width:540px;margin-left:auto;margin-right:auto;text-align:center}
+
+/* ============================================================
+   Style 2: 居中段落 (图上文下) — 无标题也可用有标题的图片layout
+   ============================================================ */
+
+/* ============================================================
+   Style 3: 左右并排 (Style A Group — 竖图左大 + 右列body+横图小)
+   ============================================================ */
+.grp{display:grid;grid-template-columns:325px 369px;column-gap:16px;margin-top:12px}
+.grp .left{overflow:hidden;position:relative}
+.grp .left img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.grp .right{height:430px;display:flex;flex-direction:column}
+.grp .right .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;padding-top:6px;flex:0 0 auto}
+.grp .right .photo{margin-top:18px;width:369px;flex:1;min-height:0;overflow:hidden}
+.grp .right .photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Group 镜像: 左列(横图+body) + 右大竖图 */
+.grp-mirror{display:grid;grid-template-columns:369px 325px;column-gap:16px}
+.grp-mirror .left{height:430px;display:flex;flex-direction:column;gap:18px}
+.grp-mirror .left .photo{width:369px;flex:1;min-height:0;overflow:hidden}
+.grp-mirror .left .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.grp-mirror .left .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;flex:0 0 auto}
+.grp-mirror .right{overflow:hidden;position:relative}
+.grp-mirror .right img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+
+/* 顶图 (备用) */
+.landscape-frame{width:710px;height:380px;overflow:hidden}
+.landscape-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.top-photo{width:710px;height:380px;overflow:hidden}
+.top-photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* 2-N 张横图默认纵向 stack；不把横图并排压小 */
+.layout-landscape-stack{display:flex;flex-direction:column;gap:12px;width:710px}
+.layout-landscape-stack .ph{width:710px;height:360px;overflow:hidden}
+.layout-landscape-stack .ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* 4 横图、两主两辅：大图 → 双小图 → 大图，避免两张横大图连续 */
+.layout-1l2s1l{display:flex;flex-direction:column;gap:12px;width:710px}
+.layout-1l2s1l .big{width:710px;height:380px;overflow:hidden}
+.layout-1l2s1l .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.layout-1l2s1l .pair .ph{height:220px;overflow:hidden}
+.layout-1l2s1l img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* 上1下2 layout */
+.layout-1t2b{display:flex;flex-direction:column;gap:12px}
+.layout-1t2b .top{width:710px;height:380px;overflow:hidden}
+.layout-1t2b .top img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-1t2b .bottom{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.layout-1t2b .bottom .ph{height:220px;overflow:hidden}
+.layout-1t2b .bottom .ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* triple 竖图横排 layout：三竖图专用 16px 间距 */
+.layout-triple{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.layout-triple .ph{height:350px;overflow:hidden}
+.layout-triple .ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* 大图+切3等分 layout */
+.layout-split3{display:flex;flex-direction:column;gap:12px;width:710px}
+.layout-split3 .big{width:710px;height:320px;overflow:hidden}
+.layout-split3 .big img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-split3 .split{position:relative;width:710px;height:320px;overflow:hidden}
+.layout-split3 .split img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-split3 .split::before,
+.layout-split3 .split::after{content:"";position:absolute;top:0;bottom:0;width:12px;background:#fafaf8;z-index:1}
+.layout-split3 .split::before{left:calc((710px - 24px) / 3)}
+.layout-split3 .split::after{left:calc((710px - 24px) / 3 * 2 + 12px)}
+
+/* 五图拼贴 layout */
+.layout-5mosaic{position:relative;width:710px;height:400px}
+.layout-5mosaic .ph{position:absolute;overflow:hidden}
+.layout-5mosaic .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.layout-5mosaic .ph-lt{left:0;top:0;width:221px;height:248px}
+.layout-5mosaic .ph-lb{left:0;top:260px;width:221px;height:140px}
+.layout-5mosaic .ph-center{left:233px;top:0;width:244px;height:400px}
+.layout-5mosaic .ph-rt{left:489px;top:0;width:221px;height:140px}
+.layout-5mosaic .ph-rb{left:489px;top:152px;width:221px;height:248px}
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <section class="gongqu">
+
+    <!-- Reusable 710×380 landscape atom; compose before and/or after layout-triple. -->
+    <div class="landscape-frame"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC02728.png" alt=""></div>
+
+    <span class="label-tag">Default: 2-N 张横图纵向 Stack</span>
+    <div class="z1-sec">
+      <div class="layout-landscape-stack">
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC02728.png" alt=""></div>
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC03118.png" alt=""></div>
+      </div>
+    </div>
+
+    <span class="label-tag">4横图两主两辅: 大图 → 双小图 → 大图</span>
+    <div class="z1-sec">
+      <div class="layout-1l2s1l">
+        <div class="big"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC02728.png" alt=""></div>
+        <div class="pair">
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC03118.png" alt=""></div>
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC04784-编辑.png" alt=""></div>
+        </div>
+        <div class="big"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/脉/DSC03759-1.png" alt=""></div>
+      </div>
+    </div>
+
+    <span class="label-tag">Style 1: 居中540px + 上一图下二图</span>
+
+    <!-- Style 1: 居中段落 540px -->
+    <div class="z1-sec">
+      <div class="layout-1t2b">
+        <div class="top"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC02728.png" alt=""></div>
+        <div class="bottom">
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC03118.png" alt=""></div>
+          <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/大厅/DSC04784-编辑.png" alt=""></div>
+        </div>
+      </div>
+      <div class="body-center-540">酒店由十栋闽南传统红砖宅邸改造而成。这里曾是南宋皇族后裔治泉居所，亦是泉州第一自来水厂旧址。出门即是热气蒸腾的市井百态，转身则归于只闻风吟鸟语的静谧院落。</div>
+    </div>
+
+    <span class="label-tag">Style 2: 居中540px + 五图拼贴</span>
+
+    <!-- Style 2: 居中段落 + 五图拼贴layout -->
+    <div class="z1-sec">
+      <div class="layout-5mosaic">
+        <div class="ph ph-lt"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/源/DSC02240-编辑.png" alt=""></div>
+        <div class="ph ph-lb"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/源/DSC02550-编辑.png" alt=""></div>
+        <div class="ph ph-center"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/源/DSC02346-编辑.png" alt=""></div>
+        <div class="ph ph-rt"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/源/DSCF1222-编辑.png" alt=""></div>
+        <div class="ph ph-rb"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/源/DSC02411-编辑.png" alt=""></div>
+      </div>
+      <div class="body-center-540">酒店由十栋闽南传统红砖宅邸改造而成。这里曾是南宋皇族后裔治泉居所，亦是泉州第一自来水厂旧址。出门即是热气蒸腾的市井百态，转身则归于只闻风吟鸟语的静谧院落。</div>
+    </div>
+
+    <span class="label-tag">Style 3: 居中540px + 三竖图横排</span>
+
+    <!-- Style 3: 居中段落 + triple竖图layout -->
+    <div class="z1-sec">
+      <div class="layout-triple">
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/归/DSC02171-编辑.png" alt=""></div>
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/归/DSC02197-编辑.png" alt=""></div>
+        <div class="ph"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/归/DSC02692-编辑.png" alt=""></div>
+      </div>
+      <div class="body-center-540">日式原木极简风，大片留白，以森系原木点缀<br>旨在让每位住客感受大自然的风景本身</div>
+    </div>
+
+    <span class="label-tag">Style 4: 居中540px + 大图切三等分</span>
+
+    <!-- Style 4: 居中段落 + 大图+切3等分 layout -->
+    <div class="z1-sec">
+      <div class="layout-split3">
+        <div class="big"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/脉/DSC03759-1.png" alt=""></div>
+        <div class="split"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/觉/DSC04548-编辑.png" alt=""></div>
+      </div>
+      <div class="body-center-540">坐山望水，林山环绕<br>山川河流、春桐秋桕，四季景色各有不同</div>
+    </div>
+
+    <span class="label-tag">Style 5: Group左右并排 (竖图左+右列body+横图)</span>
+
+    <!-- Style 5: Group 左右并排 — 竖图左大 + 右列(body+横图小) -->
+    <div class="z1-sec">
+      <div class="grp">
+        <div class="left"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/脉/DSC02679-编辑.png" alt=""></div>
+        <div class="right">
+          <div class="body">酒店由十栋闽南传统红砖宅邸改造而成。这里曾是南宋皇族后裔治泉居所，亦是泉州第一自来水厂旧址。出门即是热气蒸腾的市井百态，转身则归于只闻风吟鸟语的静谧院落。</div>
+          <div class="photo"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/脉/DSC03621.png" alt=""></div>
+        </div>
+      </div>
+    </div>
+
+    <span class="label-tag">Style5镜像: Group左右并排</span>
+
+    <!-- Style 5 镜像 — 左列(横图小+body) + 竖图右大 -->
+    <div class="z1-sec">
+      <div class="grp-mirror">
+        <div class="left">
+          <div class="photo"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/横图/脉/DSC03759-1.png" alt=""></div>
+          <div class="body">七八十年代旧发电站改造，坐山望水，林山环绕。山川河流、春桐秋桕，四季景色各有不同。</div>
+        </div>
+        <div class="right"><img src="/__HOTEL_POSTER_SUITE__/home/Desktop/12.26大同安合ANAHATA民宿精修图尺寸调整 2/竖图/脉/DSC03688.png" alt=""></div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+</body>
+</html>

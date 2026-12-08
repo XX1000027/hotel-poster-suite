@@ -1,0 +1,50 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "M",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "继续登记",
+  "base_asset": "../package-M-p11-side-benefits.html",
+  "scope": "Complete M family: room header, left prices/right bound benefits, outside rules. Sample copy only.",
+  "title_owner": "full-poster",
+  "module_title_count": 0,
+  "local_title_css_count": 0,
+  "card_header_preserved": true,
+  "package_role_subtrees_unchanged": true,
+  "resource_paths_checked": true,
+  "preview_render": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 712,
+    "left": 39,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "ChillDINGothic",
+        "status": "loaded"
+      }
+    ]
+  },
+  "validation_limit": "Preview render includes full-poster title; registered HTML excludes it. Resource/DOM checks performed; not source-PDF sales validation.",
+  "asset_sha256": "2ecc4cb413ffc23b703ff219faf75d6d251d583969e2a26ad8b804d17a8b0e5f",
+  "css_sha256": "3102d22e582cf2cc96aac70e42f97d3bc849a9f47bf4b87407efd3a58ec548c6"
+}

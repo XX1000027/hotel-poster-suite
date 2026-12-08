@@ -1,0 +1,55 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "D",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "现在进行登记",
+  "base_asset": "../package-D-changxing.html",
+  "scope": "Complete D family: individual room/price cards, corresponding outside benefits and rules. Sample copy only.",
+  "header_font_size": 32,
+  "long_header_font_size": 32,
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 78,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "WildChill",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "4336672a1ce610a44852b48c6670f0291b10d76a1dc00dd7fd1602520c9e7475",
+  "css_sha256": "bb8f4dd4e83e41fd71b8153d92ec2a02663dc934d65577f15add8c28ed5a6e88",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

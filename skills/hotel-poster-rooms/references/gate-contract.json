@@ -1,0 +1,653 @@
+{
+  "version": 2,
+  "skill": "hotel-poster-rooms",
+  "consistency_audit": {
+    "required_rule_ids": [
+      "ROOMS-BOTTOM-ALIGN-006",
+      "ROOMS-NAME-PARENS-007",
+      "ROOMS-LONG-META-011",
+      "ROOMS-ORIENTAL-SCOPE-012",
+      "ROOMS-IMAGE-USAGE-013",
+      "ROOMS-COMPUTED-LAYOUT-014",
+      "ROOMS-NAME-FIT-015",
+      "ROOMS-PHOTO-SELECTION-016"
+    ]
+  },
+  "rules": [
+    {
+      "id": "ROOMS-ASSET-001",
+      "level": "hard",
+      "checker": [
+        "asset-harness"
+      ],
+      "description": "Selected room-card asset DOM and protected geometry are frozen."
+    },
+    {
+      "id": "ROOMS-META-UNIT-002",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Room metadata forbids Chinese area-unit variants.",
+      "assert": {
+        "type": "text-pattern",
+        "selector": ".room__meta",
+        "pattern": "平方米|平米|㎡",
+        "mode": "forbid"
+      }
+    },
+    {
+      "id": "ROOMS-NAME-SIZE-003",
+      "level": "hard",
+      "status": "superseded",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Room names retain the canonical 32px size.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".room__name",
+        "styles": {
+          "font-size": "32px"
+        }
+      }
+    },
+    {
+      "id": "ROOMS-META-ORDER-004",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-meta-pass",
+        "rooms-meta-fail-order"
+      ],
+      "description": "Room metadata maps the asset's semantic slots as bed type on the left and normalized area on the right.",
+      "assert": {
+        "type": "room-meta-order",
+        "selector": ".room__meta",
+        "pattern": "^.+｜(?:\\d+(?:\\.\\d+)?(?:[–-]\\d+(?:\\.\\d+)?)?m²)$"
+      }
+    },
+    {
+      "id": "ROOMS-CROP-005",
+      "level": "visual",
+      "checker": [
+        "human-visual"
+      ],
+      "description": "Room-photo focal points require visual review."
+    },
+    {
+      "id": "ROOMS-BOTTOM-ALIGN-006",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-bottom-align-pass",
+        "rooms-bottom-align-fail"
+      ],
+      "description": "Every rendered room main and pair background image uses computed background-position 50% 100% so the supplied photos are bottom-aligned.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "ROOMS-BOTTOM-ALIGN-006",
+              "background-position:center bottom"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "所有房型图片必须居底展示",
+              "background-position:center bottom"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "references/gate-contract.json",
+            "contains": [
+              "computed-style",
+              "background-position",
+              "50% 100%"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "rooms-bottom-align-pass",
+            "rooms-bottom-align-fail"
+          ]
+        },
+        "assets": {
+          "glob": "assets/**/index.html",
+          "module": "rooms"
+        }
+      },
+      "assert": {
+        "type": "computed-style",
+        "selector": ".room__main, .room__pair > div, .room__stack > div",
+        "required": false,
+        "styles": {
+          "background-position": "50% 100%"
+        }
+      }
+    },
+    {
+      "id": "ROOMS-NAME-PARENS-007",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-name-parens-pass",
+        "rooms-name-parens-fail"
+      ],
+      "description": "Room names normalize Chinese full-width parentheses to ASCII half-width parentheses and forbid （ or ） in rendered .room__name text.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "ROOMS-NAME-PARENS-007",
+              "英文半角 `()`"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "房型名称中的括号必须使用英文半角",
+              "中文全角 `（）`"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "references/gate-contract.json",
+            "contains": [
+              "ROOMS-NAME-PARENS-007",
+              "text-pattern",
+              "（|）"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "rooms-name-parens-pass",
+            "rooms-name-parens-fail"
+          ]
+        },
+        "assets": {
+          "glob": "assets/**/index.html",
+          "module": "rooms"
+        }
+      },
+      "assert": {
+        "type": "text-pattern",
+        "selector": ".room__name",
+        "pattern": "（|）",
+        "mode": "forbid"
+      }
+    },
+    {
+      "id": "ROOMS-ORIENTAL-HEADER-008",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-oriental-header-pass",
+        "rooms-oriental-header-fail"
+      ],
+      "description": "Oriental room cards keep the base .room__header DOM and apply the approved reference as the final theme-scoped layer: 710×72 ink header with 20/22px side padding, default 32px/400 Sky Heart room name (content-fit size owned by ROOMS-NAME-FIT-015) and 22px PingFang metadata while retaining the selected room-photo geometry. Generic header visual declarations may not override this layer.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-style-variant=\"oriental\"] .room__header",
+        "required": false,
+        "styles": {
+          "width": "710px",
+          "height": "72px",
+          "display": "flex",
+          "align-items": "center",
+          "justify-content": "space-between",
+          "background-color": "rgb(37, 21, 10)"
+        }
+      }
+    },
+    {
+      "id": "ROOMS-ORIENTAL-REFERENCE-009",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "render-validator"
+      ],
+      "description": "Oriental room modules declare the canonical rooms reference asset and keep room names in Sky Heart without changing the selected base photo layout.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-oriental-rooms-asset=\"reference-v1\"] .room__name",
+        "required": false,
+        "styles": {
+          "font-weight": "400"
+        }
+      }
+    },
+    {
+      "id": "ROOMS-HEADER-PHOTO-ALIGN-010",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-header-photo-align-pass",
+        "rooms-header-photo-align-fail"
+      ],
+      "description": "Every room header shares the exact rendered left edge, right edge and width of its own room photo carrier. Equal nominal widths alone are insufficient; per-card margin or transform patches that shift the header are forbidden.",
+      "assert": {
+        "type": "rooms-header-photo-align",
+        "selector": ".room, .oriental-room",
+        "header_selector": ":scope > .room__header, :scope > .oriental-room__header",
+        "photo_selector": ":scope > .room__photos",
+        "tolerance_px": 0.5
+      }
+    },
+    {
+      "id": "ROOMS-LONG-META-011",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-long-meta-pass",
+        "rooms-long-meta-collision-fail",
+        "rooms-long-meta-structure-fail",
+        "test_alternative_meta_browser_cases"
+      ],
+      "description": "Parenthetical room metadata may remain single-line only while it fits the rendered header. On collision or boundary overflow it must use the canonical long-parenthetical semantic DOM: two right-aligned bed lines, a 1×52px current-color divider and separate area. Default content is a complete parenthetical second line. Explicit data-room-meta-content=alternative-beds allows a source-confirmed second line beginning with 或; both bed lines plus area must exactly match the uniquely bound room in the effective content contract. Both styles share these checks; unknown content kinds and missing or ambiguous source fail.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "long-parenthetical",
+              "1px、52px"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "validate_rooms_long_meta_component",
+              "room-meta-long-parenthetical.html"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "rooms-long-meta-layout",
+              "minimum_gap_px"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "rooms-long-meta-pass",
+            "rooms-long-meta-collision-fail",
+            "rooms-long-meta-structure-fail"
+          ]
+        }
+      },
+      "assert": {
+        "type": "rooms-long-meta-layout",
+        "selector": ".room__header, .oriental-room__header",
+        "tolerance_px": 0.5,
+        "minimum_gap_px": 12
+      }
+    },
+    {
+      "id": "ROOMS-ORIENTAL-SCOPE-012",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-oriental-scope-standard-pass",
+        "rooms-oriental-scope-dom-fail"
+      ],
+      "description": "The Oriental Rooms font rule activates only from an actual rendered data-style-variant=oriental DOM attribute. CSS compatibility selectors, comments and scripts cannot switch a standard Rooms asset into Oriental mode.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "实际 DOM",
+              "CSS selector"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "Detect an actual DOM style declaration",
+              "has_oriental_variant"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_generic_hardening.py",
+          "cases": [
+            "rooms-oriental-scope-standard-pass",
+            "rooms-oriental-scope-dom-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOMS-IMAGE-USAGE-013",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-image-usage-pass",
+        "rooms-image-usage-missing-fail",
+        "rooms-image-usage-duplicate-fail",
+        "rooms-image-usage-cross-room-fail",
+        "rooms-image-provenance-spoof-fail",
+        "rooms-layout-declaration-fail",
+        "rooms-layout-dom-fail",
+        "rooms-image-order-fail",
+        "rooms-four-images-preflight-fail",
+        "rooms-pair-orientation-fail",
+        "rooms-portrait-source-preflight-fail",
+        "rooms-non-landscape-single-preflight-fail",
+        "rooms-copy-group-binding-fail",
+        "rooms-pdf-order-fail",
+        "rooms-explicit-group-required-fail",
+        "rooms-pair-direct-children-fail",
+        "rooms-direct-header-photos-fail",
+        "rooms-single-root-fail"
+      ],
+      "description": "The harness binds every selected source image to effective room copy. Default routes are1→single,2→stack,3→main-plus-pair. Explicit source:user presentation_request intent:pair with message_ref/user_quote overrides two photos to pair. intent:single requires exactly one selected image and must not silently drop candidates. Tongdui defaults to one visually reviewed selected photo before binding; preserve excluded candidates. Latest user revisions take precedence.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "data-room-source-group",
+              "data-source-image"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "rooms_image_bindings_from_package",
+              "validate_rooms_image_usage"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_rooms_image_usage_harness.py",
+          "cases": [
+            "test_exact_paths_per_group_pass",
+            "test_missing_image_fails",
+            "test_duplicate_image_fails",
+            "test_cross_room_image_fails",
+            "test_provenance_cannot_hide_a_different_rendered_image",
+            "test_layout_declaration_must_match_source_count",
+            "test_dom_structure_must_match_layout",
+            "test_source_image_order_is_locked",
+            "test_four_images_block_preflight_before_freeze",
+            "test_pair_orientation_must_match_verified_source",
+            "test_any_portrait_room_image_blocks_preflight",
+            "test_non_landscape_single_image_blocks_preflight",
+            "test_room_copy_is_bound_to_its_image_group",
+            "test_room_order_is_bound_to_effective_contract_order",
+            "test_nonmatching_group_name_requires_explicit_binding",
+            "test_pair_images_must_be_direct_children",
+            "test_room_requires_single_header_then_photos",
+            "test_room_must_be_direct_child_of_single_rooms_root"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOMS-NAME-FIT-015",
+      "level": "hard",
+      "supersedes": "ROOMS-NAME-SIZE-003",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_default_and_oriental_largest_fitting_size_pass",
+        "test_unnecessary_shrink_fails",
+        "test_overflow_and_stacked_header_fail",
+        "test_below_minimum_and_small_metadata_fail",
+        "test_authorized_two_line_pass",
+        "test_unapproved_two_line_fail",
+        "test_authorized_two_line_bad_geometry_fail"
+      ],
+      "description": "Default and Oriental room headers keep name and metadata on one vertically centered row. Use the largest fitting name size from 32/30/28/26px with at least 12px between texts, within the padded header bounds; metadata remains 22px. Do not shrink fitting names, clip content, or stack the header. If 26px cannot fit, ask the user rather than shrinking further or changing copy. The existing parenthetical metadata component remains available. Explicit same-task user two-line authorization is honored only when preflight.rooms_header and the effective content revision match the exact quote, and all three header property overrides are frozen as user-current-turn. This exception checks two left-aligned complete lines with 12px gap, unchanged 22px metadata, largest fitting name size, and all existing photo geometry; unapproved stacking remains forbidden. Authorized two-line groups explicitly declaring name_size_policy=group-uniform use the largest common fitting size within each .rooms inventory; other headers retain per-card sizing. Optical punctuation alignment remains human-reviewed.",
+      "assert": {
+        "type": "rooms-name-fit",
+        "selector": ".room__header, .oriental-room__header",
+        "required": false,
+        "sizes_px": [
+          32,
+          30,
+          28,
+          26
+        ],
+        "minimum_gap_px": 12,
+        "tolerance_px": 0.5
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "ROOMS-NAME-FIT-015",
+              "32 → 30 → 28 → 26",
+              "最大字号"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/hooks/poster-module-validator.py",
+            "contains": [
+              "ROOMS-NAME-FIT-015"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "rooms-name-fit",
+              "largest fitting name size"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_room_name_fit.py",
+          "cases": [
+            "test_default_and_oriental_largest_fitting_size_pass",
+            "test_unnecessary_shrink_fails",
+            "test_overflow_and_stacked_header_fail",
+            "test_below_minimum_and_small_metadata_fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOMS-COMPUTED-LAYOUT-014",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "rooms-pair-landscape-height-pass",
+        "rooms-pair-landscape-height-fail",
+        "rooms-pair-portrait-orientation-fail",
+        "rooms-main-geometry-pass",
+        "rooms-main-geometry-fail",
+        "rooms-pair-width-pass",
+        "rooms-pair-width-fail",
+        "rooms-pair-equal-width-pass",
+        "rooms-pair-equal-width-fail",
+        "rooms-card-gap-pass",
+        "rooms-card-gap-fail",
+        "rooms-header-photo-gap-pass",
+        "rooms-header-photo-gap-fail",
+        "rooms-main-pair-gap-pass",
+        "rooms-main-pair-gap-fail",
+        "rooms-pair-inner-gap-fail",
+        "rooms-header-computed-layout-fail",
+        "rooms-meta-computed-size-fail",
+        "test_authorized_two_line_pass",
+        "test_unapproved_two_line_fail",
+        "test_authorized_two_line_bad_geometry_fail"
+      ],
+      "description": "One computed-layout gate protects room-card rhythm, header layout, metadata size, landscape-only main/pair geometry, equal child widths, and all canonical 60/20/12px gaps. The conditional two-photo stack retains two vertically aligned 710x400 images with a 12px gap; authorization is checked by ROOMS-IMAGE-USAGE-013. Regression: tests/test_rooms_stack_render.py. Explicit same-task user two-line authorization is honored only when preflight.rooms_header and the effective content revision match the exact quote, and all three header property overrides are frozen as user-current-turn. This exception checks two left-aligned complete lines with 12px gap, unchanged 22px metadata, largest fitting name size, and all existing photo geometry; unapproved stacking remains forbidden.",
+      "assert": {
+        "type": "rooms-computed-layout",
+        "selector": ".rooms",
+        "required": false,
+        "tolerance_px": 0.5
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "Room → Room: 60px",
+              "Room 内 header → photos: 20px",
+              "主图 → 双图: 12px",
+              "房型图片只接受横图",
+              "双图始终使用两张横图左右等宽排列，高 223px"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "rooms-computed-layout",
+              "equal-width",
+              "header-to-photos gap"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "rooms-pair-landscape-height-pass",
+            "rooms-pair-portrait-orientation-fail",
+            "rooms-main-geometry-pass",
+            "rooms-pair-equal-width-fail",
+            "rooms-card-gap-fail",
+            "rooms-header-photo-gap-fail",
+            "rooms-main-pair-gap-fail",
+            "rooms-pair-inner-gap-fail",
+            "rooms-header-computed-layout-fail",
+            "rooms-meta-computed-size-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ROOMS-PHOTO-SELECTION-016",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "description": "Before freezing and during validation, every Rooms image group records an actual visual review, all ordered source paths and SHA256 hashes, per-photo roles and reasons, layout crop observations, and the main-photo path for one/three-image layouts. Missing, stale or reordered evidence fails. Shared preflight covers single-store and Tongdui; standalone Rooms uses validate_photo_selection.py. This validates evidence consistency, not automated visual recognition.",
+      "regression_cases": [
+        "test_valid_review_passes",
+        "test_missing_review_fails",
+        "test_changed_order_fails",
+        "test_changed_source_fails",
+        "test_cross_room_and_wrong_main_fail",
+        "test_missing_crop_or_reason_fails",
+        "test_single_pair_and_stack_evidence",
+        "test_real_project_legacy_record_is_not_silently_approved"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "ROOMS-PHOTO-SELECTION-016",
+              "selection"
+            ]
+          },
+          {
+            "path": "references/photo-selection.md",
+            "contains": [
+              "ordered_images",
+              "crop_review"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "asset-harness",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "contains": [
+              "rooms_photo_selection_errors",
+              "ROOMS-PHOTO-SELECTION-016"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_rooms_photo_selection.py",
+          "cases": [
+            "test_valid_review_passes",
+            "test_missing_review_fails",
+            "test_changed_order_fails",
+            "test_changed_source_fails",
+            "test_cross_room_and_wrong_main_fail",
+            "test_missing_crop_or_reason_fails",
+            "test_single_pair_and_stack_evidence",
+            "test_real_project_legacy_record_is_not_silently_approved"
+          ]
+        }
+      }
+    }
+  ]
+}

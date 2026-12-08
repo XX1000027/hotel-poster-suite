@@ -1,0 +1,45 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "A",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790589102113841000,
+  "base_asset_read": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-A-yuemushan.html",
+  "base_sha256": "a6c1dc35a17041f3c3d471df8ad85cedf2cbd0af723b1137e021d46e5dcd496b",
+  "selection": {
+    "source": "user-current-turn",
+    "quote": "从a开始"
+  },
+  "content_source": "Exact base asset sample copy; template authoring, not a sourced sales poster. No PDF supplied.",
+  "registration": "pending-user-style-review",
+  "preserve": [
+    "42/58 price-room columns",
+    "stacked price rows share one room group",
+    "complete A benefits and rules",
+    "canonical room fitting script"
+  ],
+  "property_overrides": {
+    "card": "radius12, border1.5 #344c43, fill#fffbf2",
+    "header": "height79, continuous gradient, no inner stroke",
+    "benefits": "independent cream outlined card, preserve A content hierarchy",
+    "rules": "standalone outside card, left inset12, key27/35 WildJun; body25/35 PingFang400",
+    "title": "shared full-poster wild theme"
+  },
+  "user_amendments": {
+    "quote": "间距之类的你就按照原来的layout来 具体样式你就参考野奢的来",
+    "spacing": "Preserve base A category gap32, item gap12, tag-content gap12; no B spacing transfer",
+    "category": "WildJun 26px/36px, dark category text and green brackets",
+    "brackets": "Use registered H WildSemi: Alibaba PuHuiTi2.0 75SemiBold26px/36px as recorded substitute for Figma3.0; category WildJun unchanged",
+    "category_restore": {
+      "quote": "修改",
+      "action": "Revert fixed40px label and absolute corner marks; natural WildSemi26px brackets + WildJun26px word; preserve A12px tag-content gap and40px left padding"
+    },
+    "benefits_left_padding": {
+      "value": "24px",
+      "previous": "40px",
+      "quote": "你就不只缩短左侧的边距",
+      "scope": "Only benefits container padding-left; preserve label typography and12px content gap"
+    }
+  },
+  "revised_before_css_ns": 1790589593841349000
+}

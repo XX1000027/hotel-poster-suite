@@ -1,0 +1,3 @@
+@font-face{font-family:HeroFliggy;src:url(title.ttf);font-weight:700}@font-face{font-family:HeroChill;src:url(body.otf);font-weight:400 500}@font-face{font-family:HeroChill;src:url(bold.otf);font-weight:700}[data-html-hero-layout="html-hero-05"]{width:750px;max-width:100%;margin:auto;overflow:hidden}[data-html-hero-layout="html-hero-05"]>svg{display:block;width:100%;height:auto}
+/* Unified English subtitle opacity */
+[data-html-hero-layout="html-hero-05"] :is(.highlight-en){opacity:.6}

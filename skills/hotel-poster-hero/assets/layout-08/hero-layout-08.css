@@ -1,0 +1,31 @@
+@font-face{font-family:Hero08Song;src:url('title.ttf');font-weight:400;font-display:block}
+body{margin:0}
+.hero08{position:relative;width:100%;max-width:790px;aspect-ratio:790/930;margin:auto;overflow:hidden;background:#152e23;color:var(--hero08-ink,#fff)}
+.hero08 *{box-sizing:border-box}
+.hero08__canvas{position:absolute;left:0;top:0;width:790px;height:930px;transform:scale(var(--hero08-scale,1));transform-origin:top left}
+.hero08__photo{position:absolute;left:-229px;top:-452px;width:1058px;height:1410px;object-fit:cover}
+.hero08__readability{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgb(70 70 70 / var(--hero08-top-scrim,0)),rgb(70 70 70 / var(--hero08-title-scrim,0)) 32%,rgb(70 70 70 / 0) 65%,rgb(70 70 70 / var(--hero08-highlight-scrim,0)) 90%,rgb(70 70 70 / 0) 100%)}
+.hero08__fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 75%,rgba(0,0,0,.35) 87%,var(--hero08-ground,#000) 100%)}
+.hero08 .hero__top{position:absolute;top:48px;left:36px;right:40px;z-index:5;display:flex;align-items:center;justify-content:space-between}
+.hero08 .hero__logo{display:block;width:auto;height:36px;filter:none;box-shadow:none}
+.hero08 .hero__addr{color:#fff;opacity:1;text-shadow:none;filter:none;font:400 28px/1 "PingFang SC",sans-serif;white-space:nowrap}
+.hero08__heading{position:absolute;top:126px;left:70px;width:650px;text-align:center}
+.hero08__title{margin:0;min-height:145px;display:flex;align-items:center;justify-content:center;font:400 128px/1.1 Hero08Song,serif;white-space:nowrap}
+.hero08__title-text{display:block;flex-shrink:0;filter:url(#hero08-title-shadow)}
+.hero08__title-line{display:block;width:max-content;margin:0 auto;font:inherit;white-space:nowrap}
+.hero08[data-title-line-count="2"] .hero08__heading{top:var(--hero08-heading-top,90px)}
+.hero08[data-title-line-count="2"] .hero08__title{min-height:0;font-size:100px;line-height:1.08}
+.hero08[data-title-line-count="2"] .hero08__photo{top:var(--hero08-photo-top,-412px)}
+.hero08[data-bottom-fade="off"] .hero08__fade{display:none}
+.hero08__offer{display:flex;align-items:stretch;justify-content:center;margin:16px auto 0;width:max-content;max-width:650px;height:55px;white-space:nowrap;font:400 24px/1 "PingFang SC",sans-serif;filter:drop-shadow(0 4px 2px #0004)}
+.hero08__location{position:relative;display:flex;align-items:center;justify-content:center;min-width:189px;padding:0 39px 0 13px;border-radius:13px;background:var(--hero08-location-bg,linear-gradient(90deg,#000,#3b3939))}
+.hero08__location::before{content:"";position:absolute;inset:0;border-radius:13px;padding:1px;background:linear-gradient(90deg,#fff,#9990);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;pointer-events:none}
+.hero08__price{position:relative;display:flex;align-items:baseline;justify-content:center;gap:3px;min-width:191px;margin-left:-26px;border-radius:15px;padding:12px 10px 13px;background:var(--hero08-price-bg,linear-gradient(90deg,#e77400,#ffb300));font-size:24px}
+.hero08__price span,.hero08__price strong{text-shadow:-1px 4px 4px #0003}
+.hero08__price strong{font:400 30px/1 "PingFang SC",sans-serif}
+.hero08__highlights{position:absolute;top:780px;left:0;right:0;display:flex;justify-content:space-around;gap:0;text-align:center}
+.hero08__highlight{flex:266;min-width:0}
+.hero08__highlight:nth-child(2){flex:258}
+.hero08__highlight:nth-child(3){flex:266}
+.hero08__english{display:block;font:400 33px/1.15 "Times New Roman",serif;white-space:nowrap}
+.hero08__chinese{display:block;margin-top:14px;font:400 34px/1.06 Hero08Song,serif}

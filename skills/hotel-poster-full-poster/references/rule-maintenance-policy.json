@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "policy_name": "hotel-poster-rule-maintenance",
+  "principles": [
+    "Do not rewrite or delete existing SKILL.md rules during incremental maintenance unless a zero-loss migration has been separately approved.",
+    "Do not append new date-labelled supplement sections. Update the current owning section and the owning machine contract instead.",
+    "Every new hard rule requires a unique Rule ID, a machine checker, an executable assert when applicable, paired pass/fail regression cases, and consistency-audit coverage for affected assets.",
+    "A replacement rule must declare supersedes with the replaced Rule ID. The replaced rule remains traceable and is marked superseded; it is not silently deleted.",
+    "The generated current-rule-index.json is navigation metadata only. Contract descriptions remain authoritative and must be copied without paraphrase."
+  ],
+  "required_chain": [
+    "rule-id",
+    "owning-contract",
+    "machine-checker",
+    "paired-regression",
+    "asset-or-golden-example-audit"
+  ],
+  "legacy_final_check_migration": {
+    "scope": "Only retained title-wrap and canonical Package N title-state corrections.",
+    "title_wrap_migration": "Legacy check 5 now reuses poster-module-validator.check_title_wrap instead of its regex. It remains active. Canonical opener is checked by its dedicated full-poster rule; ordinary headings and body subheadings retain forced-break checks. validate_poster_theme_and_titles additionally rejects br descendants in standard module-title carriers, including nested markup and English subtitles, in both themes. Tests: tests/test_module_title_wrap_scope.py.",
+    "package_n_title_handoff": "The harness supplies internal --package-title-none only when preceding validation has no errors, the plan declares package title none, and all selected Package modules resolve to the exact canonical generic N or Oriental N asset. Only legacy check 7's Package CN/EN presence requirement is omitted. Rooms/Notice, normal Package title requirements, and the modern none-state rejection of unexpected titles remain active. HTML data-layout or comments alone cannot authorize this handoff. Standalone legacy calls without this flag remain unchanged. Tests: tests/test_legacy_check_delegation.py.",
+    "withdrawn": "Width/black/middledot skip flags and visible-font browser migration were withdrawn by user decision. Legacy font list and pre-browser legacy execution order are restored. Existing role-specific font checks are unchanged.",
+    "regression": "tests/test_legacy_check_delegation.py; tests/test_module_title_wrap_scope.py"
+  },
+  "human_visual_scope": [
+    "image crop quality",
+    "overall color harmony",
+    "cross-module transitions, whitespace and visual rhythm"
+  ]
+}

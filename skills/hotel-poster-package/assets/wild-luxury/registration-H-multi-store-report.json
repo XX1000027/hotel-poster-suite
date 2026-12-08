@@ -1,0 +1,50 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "H",
+  "branch": "multi-store",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "登记",
+  "base_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-H-heikuang.html",
+  "scope": "Same-layout complete multi-store branch including price-room, benefits and rules; does not replace single-store asset. Sample copy only.",
+  "title_owner": "full-poster",
+  "module_title_count": 0,
+  "resource_paths_checked": true,
+  "package_role_subtrees_unchanged": true,
+  "render": {
+    "roles": [
+      "price-room",
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "moduleTitles": 0,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "unloaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "unloaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "ChillDINGothic",
+        "status": "loaded"
+      }
+    ]
+  },
+  "validation_limit": "Resources/DOM/render checked. Unused title fonts remain unloaded. Not source-PDF sales-content verification.",
+  "asset_sha256": "ee42c765714320c6a2987d21fd4f1d58a32b1135426afd5a2acf062326d07758",
+  "css_sha256": "b1918f0825416e682a100969e33231f37e8d242610806eec1341a2d90165be80"
+}

@@ -1,0 +1,1755 @@
+{
+  "version": 2,
+  "skill": "hotel-poster-package",
+  "consistency_audit": {
+    "required_rule_ids": [
+      "PACKAGE-N-FLOW-041",
+      "PACKAGE-N-RULE-SCOPE-042",
+      "PACKAGE-BENEFIT-TAG-SOURCE-008",
+      "PACKAGE-BENEFIT-ITEM-GAP-028",
+      "PACKAGE-B-ASSET-FILL-029",
+      "PACKAGE-COMPLETE-ROLES-033",
+      "PACKAGE-ROUTE-SELECTION-036",
+      "PACKAGE-BASE-FAMILY-IDENTITY-037",
+      "PACKAGE-A-ROOM-FIT-030",
+      "PACKAGE-L-ROOM-FIT-035"
+    ]
+  },
+  "rules": [
+    {
+      "id": "PACKAGE-N-RULE-SCOPE-042",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "package-n-rule-merge-pass",
+        "package-n-rule-coverage-fail"
+      ],
+      "description": "Equal source policy rows with equal conditions merge once with exact SKU coverage; different policies remain bound without loss.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-n-flow.md",
+            "contains": [
+              "PACKAGE-N-RULE-SCOPE-042"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "regression",
+            "path": "scripts/package_rule_merge.py",
+            "contains": [
+              "merge_rules",
+              "validate_rule_coverage"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_rule_merge.py",
+          "cases": [
+            "package-n-rule-merge-pass",
+            "package-n-rule-coverage-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-N-FLOW-041",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "package-n-flow-pass",
+        "package-n-flow-fail"
+      ],
+      "description": "N price summary wraps by semantic group before shrinking; price atoms stay intact, carrier grows, benefits are vertically centered and items stack.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/layout-n-flow.md",
+            "contains": [
+              "PACKAGE-N-FLOW-041"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "regression",
+            "path": "scripts/validate_n_s1.cjs",
+            "contains": [
+              "inspect",
+              "PACKAGE-N-FLOW-041"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_n_flow.cjs",
+          "cases": [
+            "package-n-flow-pass",
+            "package-n-flow-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-ASCII-PARENS-038",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_manyuan_selection_copy.Regression.test_parens"
+      ],
+      "description": "Effective package business copy uses ASCII parentheses; source evidence and non-package decorations are not rewritten."
+    },
+    {
+      "id": "PACKAGE-GROUP-CANDIDATES-039",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_manyuan_selection_copy.Regression.test_unnamed_groups_allow_f_without_rewriting_source",
+        "test_manyuan_selection_copy.Regression.test_private_benefits_do_not_gain_f",
+        "test_manyuan_selection_copy.Regression.test_no_blanket_override"
+      ],
+      "description": "Unnamed same-room multi-price groups with shared or absent benefits and rules admit F without changing source grouping; explicit choices remain compatibility checked."
+    },
+    {
+      "id": "PACKAGE-ASSET-FAMILY-001",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-family-oriental-pass",
+        "package-family-oriental-cross-layout-fail",
+        "package-family-unregistered-oriental-fail",
+        "package-family-semantic-role-pass",
+        "package-family-class-only-fail",
+        "test_oriental_registry_matches_verified_manifest_exactly",
+        "test_route_model_resolves_every_registered_family",
+        "test_unregistered_oriental_layout_requires_new_full_asset",
+        "test_every_registered_oriental_asset_self_declares_three_role_roots",
+        "test_route_uses_registered_oriental_family_asset",
+        "test_freeze_uses_registered_oriental_family_core",
+        "test_oriental_b_core_is_derived_from_b_asset_not_generic_list",
+        "test_manual_layout_core_class_registry_is_removed",
+        "test_default_freeze_derives_core_from_selected_asset",
+        "test_complete_default_assets_derive_core_from_themselves",
+        "test_incomplete_default_assets_fail_when_missing_present_roles",
+        "test_store_header_family_self_declares_complete_roles",
+        "test_route_rejects_missing_style_variant"
+      ],
+      "description": "Each package_group selects one family asset. For Oriental output the selected file must be the matching assets/oriental/package-{layout}-oriental.html. Family capabilities come only from explicit data-package-role markers and cover price-room, benefits and rules; layout names or CSS classes cannot imply missing roles. Final output always renders price-room, renders benefits/rules when their state is present, and may omit their empty visible block when their source-backed state is explicit-none. Missing or unknown state is unresolved and fails closed. Cross-layout DOM borrowing, base-layout-plus-skin substitution and standalone benefits assets are forbidden. Standalone Package demos must freeze and validate the complete derived candidate comparison and selected-asset fidelity with package_demo_harness.py."
+    },
+    {
+      "id": "PACKAGE-SOURCE-COPY-025",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_source_copy_gate_accepts_verbatim_rooms_and_structural_tag",
+        "test_source_copy_gate_rejects_invented_room_summary"
+      ],
+      "description": "Every visible Package business phrase must occur in the source PDF. Only registered structural labels may be supplied by the layout. Room names rendered under [住] remain verbatim source room names; invented summaries and rewritten rules are forbidden."
+    },
+    {
+      "id": "PACKAGE-SOURCE-COMPLETENESS-034",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_missing_source_rule_is_rejected",
+        "test_schema_style_override_fields_are_accepted_by_harness"
+      ],
+      "description": "Standalone Package validation runs the independent PDF route validator and rejects any source-backed benefit or rule item declared in source_facts_v2 that is missing from final HTML. Present rules must be itemized or bound; explicit-none remains allowed without a visible role."
+    },
+    {
+      "id": "PACKAGE-ASSET-STRUCTURE-035",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_structure_keeps_deep_classes",
+        "test_structure_rejects_flattened_siblings"
+      ],
+      "description": "Standalone Package freeze derives every class in each required role subtree and records direct parent-child class signatures. Final HTML may repeat or add content units, but cannot flatten or detach the selected asset's structural children while merely retaining their class names."
+    },
+    {
+      "id": "PACKAGE-RULE-BULLET-002",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Rendered package rules omit the source bullet prefix.",
+      "assert": {
+        "type": "text-pattern",
+        "selector": ".rules",
+        "pattern": "●",
+        "mode": "forbid",
+        "required": false
+      }
+    },
+    {
+      "id": "PACKAGE-DENSITY-003",
+      "level": "visual",
+      "checker": [
+        "human-visual"
+      ],
+      "description": "Price-room density and wrapping require visual review."
+    },
+    {
+      "id": "PACKAGE-L-GEOMETRY-004",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Layout L uses the shared 710px full-poster content width.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".single-price-roomlist",
+        "required": false,
+        "styles": {
+          "width": "710px",
+          "height": "155px",
+          "grid-template-columns": "202px 486px"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-L-BREATHING-005",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Layout L default and Oriental retain 34px internal card bottom padding, independently of the 100px external module gap; later CSS overrides must not erase it.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".single-price-roomlist + .combined-block, [data-package-family=\"L-default\"] .combined-block, [data-package-family=\"L-oriental\"] .combined-block",
+        "required": false,
+        "styles": {
+          "padding-bottom": "34px"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-L-ROOM-TYPE-006",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Layout L room-list text stays one weight lighter and uses the expanded text width.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".single-price-roomlist__rooms p",
+        "required": false,
+        "styles": {
+          "font-weight": "500",
+          "max-width": "464px"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-L-STACKED-RULE-007",
+      "level": "hard",
+      "checker": [
+        "render-validator"
+      ],
+      "description": "Layout L long rule rows stack the key above the value with a compact 4px title-to-content gap.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".single-price-roomlist ~ .combined-block .rule--stack",
+        "required": false,
+        "styles": {
+          "flex-direction": "column",
+          "gap": "4px"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-BENEFIT-TAG-SOURCE-008",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_distributed_alias_categories_are_rejected",
+        "test_source_aliases_may_be_recorded_after_visible_merge",
+        "test_duplicate_canonical_category_in_one_scope_is_rejected",
+        "test_same_category_in_distinct_scopes_is_allowed"
+      ],
+      "description": "Across every Package family, benefit items are grouped inside their existing source scope before rendering. Visible categories use the canonical groups 住, 食 and 享; source labels 游, 娱, 礼, 赠, 玩 and 行 merge into one visible 享 carrier. Each canonical category has exactly one visible carrier per source scope; the same category may repeat only in genuinely distinct price, room, store or package scopes. The item copy and price/room/store/package binding remain source-faithful and must not be merged across scopes. data-benefit-source-tag may retain the original labels as evidence.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "类别归并（所有 asset 强制）",
+              "游/娱/礼/赠/玩/行→享"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_html.py",
+            "kind": "asset-harness",
+            "contains": [
+              "validate_benefit_category_normalization",
+              "BENEFIT_CATEGORY_ALIASES"
+            ]
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_benefit_category_normalization.py",
+            "contains": [
+              "test_distributed_alias_categories_are_rejected",
+              "test_source_aliases_may_be_recorded_after_visible_merge",
+              "test_duplicate_canonical_category_in_one_scope_is_rejected",
+              "test_same_category_in_distinct_scopes_is_allowed"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-RULE-CONTINUATION-038",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_continuation_inside_value_is_allowed",
+        "test_empty_key_continuation_row_is_rejected"
+      ],
+      "description": "Across every Package family, an untitled clause that continues the preceding named rule stays inside that rule's value carrier. A second shared-rule row with a missing or empty key is forbidden; multiple clauses may use block children inside the same value so every continuation shares the named rule's hanging indent.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "无标题补充说明另起空 key 行",
+              "同一 `.shared-rule__value`"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_html.py",
+            "kind": "module-validator",
+            "contains": [
+              "SharedRuleParser",
+              "不能使用空标题"
+            ]
+          }
+        ],
+        "tests": [
+          {
+            "path": "tests/test_shared_rule_continuations.py",
+            "contains": [
+              "test_continuation_inside_value_is_allowed",
+              "test_empty_key_continuation_row_is_rejected"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-L-SEMICOLON-LINES-009",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-l-semicolon-lines-pass",
+        "package-l-semicolon-lines-fail-direction"
+      ],
+      "description": "Layout L long semicolon-delimited voucher rules render each source clause on its own line.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".rule__value--semicolon-lines",
+        "required": false,
+        "styles": {
+          "display": "flex",
+          "flex-direction": "column"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-A-STATE-010",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression",
+        "asset-harness"
+      ],
+      "regression_cases": [
+        "package-a-breathing-pass",
+        "package-a-edge-unauthorized-fail",
+        "package-a-edge-authorized-pass",
+        "package-a-state-mismatch-fail",
+        "package-a-header-structure-fail"
+      ],
+      "description": "Package A preserves the 价格|房型 header relationship, defaults to synchronized 42/58 header/body columns, 24px/1.5 left-aligned room copy with half-width parentheses, and 34px bottom breathing. Edge state is allowed only with a frozen user-current-turn quote and must match the rendered data-package-state.",
+      "assert": {
+        "type": "package-a-state",
+        "selector": ".combined-block[data-package-state]"
+      }
+    },
+    {
+      "id": "PACKAGE-ORIENTAL-STYLE-011",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-oriental-pass",
+        "package-oriental-header-path-fail",
+        "package-oriental-header-font-pass",
+        "package-oriental-header-font-fail",
+        "package-oriental-icon-fail",
+        "package-oriental-font-scope-fail",
+        "package-oriental-n-family-pass",
+        "package-oriental-l-headerless-pass",
+        "package-oriental-content-increment-pass",
+        "package-oriental-minimum-role-fail",
+        "test_repeat_counts_follow_normalized_content_not_asset_demo",
+        "test_selected_asset_icon_browser_cases",
+        "test_selected_asset_header_browser_cases",
+        "test_harness_group_cases",
+        "test_oriental_group_browser_cases"
+      ],
+      "description": "Oriental package variants preserve the approved curved path wherever the selected layout actually has a header; headerless Layout L must not invent one. Non-repeatable structural role counts come from the selected asset. Repeatable benefit tag/body counts come from source categories after same-scope normalization, and repeatable rule key/body counts come from named source rules after untitled continuations are folded into the preceding rule; an asset demo's repeated item count must never force content splitting. PingFang SC is used for non-price header copy, Sky Heart for non-header store/package-group copy, category labels and rule keys, and PingFang for benefit and rule body copy. A/B and other non-N Oriental families require an icon after every benefit category tag, with the food icon rotated counter-clockwise by exactly 45 degrees. Layout N omits category icons because its high-density right column has insufficient space. The registered N family additionally remains project-neutral and removes the decorative white divider from its curved header; the structural column divider stays in the body.",
+      "assert": {
+        "type": "package-oriental-style",
+        "selector": "[data-package-style=oriental]",
+        "header_path": "M14 12C14 5.3726 19.3726 0 26 0H680C687.732 0 694 6.268 694 14C702.837 14 710 21.1634 710 30V74H0V26C0 18.268 6.268 12 14 12Z",
+        "role_selector": "[data-oriental-role]"
+      }
+    },
+    {
+      "id": "PACKAGE-ORIENTAL-STROKE-012",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_selected_asset_stroke_pass_cases",
+        "test_selected_asset_stroke_fail_cases"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/oriental-package-style.md",
+            "contains": [
+              "PACKAGE-ORIENTAL-STROKE-012"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/package_stroke_probe.js",
+            "contains": [
+              "validatePackageStrokes",
+              "package_stroke_references"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_package_stroke.py",
+          "cases": [
+            "test_selected_asset_stroke_pass_cases",
+            "test_selected_asset_stroke_fail_cases"
+          ]
+        }
+      },
+      "description": "For each frozen Oriental package group, compare rendered borders and non-pseudo box shadows against its selected complete asset CSS, allowing theme-color mapping and authorized property overrides. Preserve that asset's outer-frame and internal-divider placement; do not require a divider absent from the selected asset or forbid N's legitimate benefits-column/rules separators. Missing reference assets, roots or stroke carriers fail closed. Generic families are outside this Oriental rule.",
+      "assert": {
+        "type": "oriental-panel-stroke",
+        "selector": "[data-package-style=\"oriental\"]"
+      }
+    },
+    {
+      "id": "PACKAGE-ROUTE-EVIDENCE-013",
+      "status": "superseded",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-route-evidence-pass",
+        "package-route-evidence-layout-mismatch-fail",
+        "package-route-h-bias-fail"
+      ],
+      "description": "Every package_group freezes the three routing dimensions—price_room_binding, benefit_scope and container_relationship—and the selected layout must equal its package_family.layout. The selected layout must also belong to the machine allow-set for its price_room_binding; H is valid only for store_region_exchange and cannot act as a generic fallback for A/E/M or other bindings. A prose DECISION comment is not routing evidence."
+    },
+    {
+      "id": "PACKAGE-ROUTE-SOURCE-FACTS-018",
+      "status": "superseded",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-route-source-facts-pass",
+        "package-route-source-facts-missing-fail",
+        "package-route-derived-candidates-fail"
+      ],
+      "description": "Package routing freezes countable source facts before layout selection: SKU count, prices and room groups per SKU, tier/category presence, price-description presence, and whether benefits and rules are shared. The harness derives the complete small candidate pool from those facts; prose reasons cannot replace facts, executors cannot shrink the derived pool, and HTML assets are inspected only after registry-based filtering. For non-tier named SKU groups with one room group per SKU and at least one multi-price SKU, J, A and D are all structural candidates; J permits 1-N prices per group.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "source_facts",
+              "J/A/D"
+            ]
+          },
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/雨崩慢山-full-poster/asset-plan.json",
+            "kind": "golden-example",
+            "contains": [
+              "\"prices_per_sku\"",
+              "\"eligible_layouts\""
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_asset_harness.py",
+            "kind": "asset-harness",
+            "contains": [
+              "derived_eligible",
+              "source_facts is required"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+            "contains": [
+              "package-route-source-facts-pass",
+              "package-route-source-facts-missing-fail",
+              "package-route-derived-candidates-fail"
+            ]
+          },
+          {
+            "path": "tests/test_route_stability.py",
+            "contains": [
+              "derive_package_candidates",
+              "negative_mutations",
+              "real-plan-rain-collapse-manshan"
+            ]
+          },
+          {
+            "path": "tests/route-golden-cases.json",
+            "contains": [
+              "named-groups-two-prices",
+              "store-region-exchange"
+            ]
+          },
+          {
+            "path": "tests/test_pdf_route_replay.py",
+            "contains": [
+              "pdftotext",
+              "facts_from_pdf",
+              "derive_package_candidates"
+            ]
+          },
+          {
+            "path": "tests/pdf-route-golden-cases.json",
+            "contains": [
+              "丽江古城宽隅酒店.pdf",
+              "expected"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-ROUTE-INDEPENDENT-VALIDATOR-019",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-independent-route-pass",
+        "package-independent-route-wrong-selected-fail"
+      ],
+      "description": "The final Package route is independently rechecked from exact source-PDF evidence and the v2 relationship graph. The validator derives the relation signature and candidates from the declarative registry, and does not import the full-poster harness candidate function.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "独立路由门禁",
+              "不信任手填 route 字段"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_route_v2.py",
+            "kind": "route-validator",
+            "contains": [
+              "relation_signature",
+              "derive_candidates_v2",
+              "source evidence quote not found"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_route_validator.py",
+            "contains": [
+              "wrong selected layout was accepted",
+              "package-independent-route"
+            ]
+          }
+        ],
+        "assets": {
+          "glob": "assets/package-A-yuemushan.html",
+          "module": "scripts/audit_package_asset.py"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-SOURCE-FACTS-V2-020",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-v2-title-prices-pass",
+        "package-v2-bad-price-ref-fail",
+        "package-v2-room-options-do-not-change-relation-pass",
+        "package-v2-single-room-group-all-prices-cannot-be-tier-fail"
+      ],
+      "description": "New Package routing uses a v2 relationship graph: price nodes, room-group nodes and price_refs plus benefit/rule scope and grouping dimension. SKU and option counts are auxiliary and cannot select a layout by themselves. A single room group referencing every price is a same-room-group multi-price relationship and cannot be relabelled as tier or category.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "package-source-facts-v2.schema.json",
+              "不按 SKU 数量选择"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/package_route_model.py",
+            "kind": "asset-harness",
+            "contains": [
+              "validate_source_facts_v2",
+              "relation_signature",
+              "derive_candidates_v2"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_package_route_v2.py",
+            "contains": [
+              "package-v2-title-prices-pass",
+              "package-v2-bad-price-ref-fail",
+              "package-v2-room-options-do-not-change-relation-pass",
+              "package-v2-single-room-group-all-prices-cannot-be-tier-fail"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-BENEFIT-OWNERSHIP-021",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-v2-shared-plus-per-price-benefits-route-m-pass",
+        "package-v2-sku-benefits-mislabeled-shared-fail",
+        "package-benefit-ownership-shared-items-missing-fail"
+      ],
+      "description": "Benefit ownership is reconstructed by PDF region. Shared items must be evidenced inside the common-benefits region; per-price items must be evidenced inside the SKU block containing the referenced price. A package may contain both shared and bound benefits and must then use scope mixed. SKU-local benefits cannot be collapsed into shared_all. Items already placed in the source common-benefits region remain in one unified benefits carrier, including store-specific or stay-conditional items; retain their conditions in text. Split into SKU-local carriers only when the source already separates benefits inside that individual SKU. Wording alone does not authorize splitting.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "benefits.shared_items",
+              "benefits.bindings",
+              "scope:mixed"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_route_v2.py",
+            "kind": "route-validator",
+            "contains": [
+              "extract_benefit_ownership",
+              "validate_benefit_ownership",
+              "SKU-local benefits"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_package_route_v2.py",
+            "contains": [
+              "package-v2-shared-plus-per-price-benefits-route-m-pass",
+              "package-v2-sku-benefits-mislabeled-shared-fail"
+            ]
+          },
+          {
+            "path": "tests/test_route_validator.py",
+            "contains": [
+              "package-benefit-ownership-shared-items-missing-fail"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-RELATION-RECHECK-022",
+      "supersedes": [
+        "PACKAGE-ROUTE-EVIDENCE-013",
+        "PACKAGE-ROUTE-SOURCE-FACTS-018"
+      ],
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-v2-store-as-tier-e-pass",
+        "package-real-pdf-html-benchmark-pass",
+        "test_route_rejects_legacy_priority",
+        "test_route_rejects_ranked_candidate_order_mismatch",
+        "test_route_rejects_retired_eligible_layouts",
+        "test_route_rejects_retired_recommended_layout",
+        "test_route_rejects_retired_assessment_status"
+      ],
+      "description": "The independent validator reconstructs price/night signatures and room membership from PDF SKU blocks. source_facts_v2 plus the v2 registry are the sole route authority. Freeze generates relation_signature, ranked_candidates, candidate_assessment and selected_layout; candidate asset paths are opened and hashed by the harness. Legacy source_facts, price_room_binding, benefit_scope, container_relationship, eligible_layouts, recommended_layout, assessment status and priority are rejected.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "freeze 自动生成",
+              "test_pdf_html_benchmark.py",
+              "priority"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_route_v2.py",
+            "kind": "route-validator",
+            "contains": [
+              "validate_price_room_ownership",
+              "candidate_assessment must be the harness-generated v2 assessment",
+              "priority is retired"
+            ]
+          },
+          {
+            "path": "scripts/package_demo_harness.py",
+            "kind": "asset-harness",
+            "contains": [
+              "materialize_route",
+              "candidate_asset_paths",
+              "priority is retired"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_package_route_v2.py",
+            "contains": [
+              "package-v2-store-as-tier-e-pass"
+            ]
+          },
+          {
+            "path": "tests/test_pdf_html_benchmark.py",
+            "contains": [
+              "HTML gold changed",
+              "absent from candidates"
+            ]
+          },
+          {
+            "path": "tests/test_package_demo_harness.py",
+            "contains": [
+              "test_route_rejects_legacy_priority",
+              "test_route_rejects_ranked_candidate_order_mismatch",
+              "test_route_rejects_retired_eligible_layouts",
+              "test_route_rejects_retired_recommended_layout",
+              "test_route_rejects_retired_assessment_status"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-ROUTE-SELECTION-036",
+      "supersedes": [
+        "PACKAGE-RELATION-RECHECK-022"
+      ],
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "test_route_accepts_recorded_non_first_override",
+        "test_route_rejects_unrecorded_non_first_selection",
+        "test_candidate_reasons_are_source_and_asset_specific"
+      ],
+      "description": "Package v2 freeze derives the complete ordered candidate pool and source-aware candidate assessments. The first candidate is the default selection. A non-first candidate may be selected only through a recorded selection_override containing a compatible selected_layout, an allowed authority source, a concrete reason and the exact authorizing quote; an unrecorded or incompatible choice fails closed.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "selection_override",
+              "默认推荐",
+              "每条理由"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/package_route_model.py",
+            "kind": "asset-harness",
+            "contains": [
+              "candidate_assessment_v2",
+              "selection_override_errors",
+              "selected_layout_v2"
+            ]
+          },
+          {
+            "path": "scripts/package_demo_harness.py",
+            "kind": "asset-harness",
+            "contains": [
+              "selection_override",
+              "candidate_assessment_v2",
+              "valid recorded selection_override"
+            ]
+          },
+          {
+            "path": "scripts/validate_package_route_v2.py",
+            "kind": "route-validator",
+            "contains": [
+              "candidate_assessment_v2",
+              "selected_layout_v2"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_package_demo_harness.py",
+            "contains": [
+              "test_route_accepts_recorded_non_first_override",
+              "test_route_rejects_unrecorded_non_first_selection",
+              "test_candidate_reasons_are_source_and_asset_specific"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-BASE-FAMILY-IDENTITY-037",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-v2-store-header-local-benefits-pass",
+        "package-v2-exact-layout-family-map-pass",
+        "test_store_header_family_self_declares_complete_roles"
+      ],
+      "description": "Every structural layout resolves to one exact registered base family asset. H is the price-header plus store-room-row family; H-STORE-HEADER is the distinct store/package-header plus room-price-row family. Category membership cannot cause one layout to inherit another layout's asset.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "H-STORE-HEADER",
+              "不是同一个 layout",
+              "package-H-store-header.html"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/package_route_model.py",
+            "kind": "asset-harness",
+            "contains": [
+              "baseFamilyAssets",
+              "default_family_assets",
+              "H-STORE-HEADER"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_package_route_v2.py",
+            "contains": [
+              "package-v2-store-header-local-benefits-pass",
+              "package-v2-exact-layout-family-map-pass"
+            ]
+          },
+          {
+            "path": "tests/test_default_asset_semantics.py",
+            "contains": [
+              "test_store_header_family_self_declares_complete_roles"
+            ]
+          }
+        ],
+        "assets": {
+          "glob": "assets/package-H*.html",
+          "module": "scripts/audit_package_asset.py"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-HTML-BENEFIT-BINDING-023",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-v2-shared-plus-per-price-benefits-route-m-pass",
+        "package-v2-html-benefit-price-binding-fail"
+      ],
+      "description": "Per-price benefits render in a marked HTML binding block whose data-price-refs exactly equal the source relationship. The bound item must render inside that block; selecting M alone is insufficient.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "data-benefit-binding-id",
+              "data-price-refs"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_route_v2.py",
+            "kind": "route-validator",
+            "contains": [
+              "validate_html_benefit_bindings",
+              "HTML benefit binding"
+            ]
+          }
+        ],
+        "regression": [
+          {
+            "path": "tests/test_package_route_v2.py",
+            "contains": [
+              "package-v2-html-benefit-price-binding-fail"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-RENDER-OVERFLOW-014",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-render-overflow-pass",
+        "package-render-overflow-fail"
+      ],
+      "description": "Rendered price-room, benefits and rules stay within their family root and role carriers. Fixed-width headers and rows may use a family-declared font fallback, but no text or child geometry may overflow after rendering.",
+      "assert": {
+        "type": "package-role-overflow",
+        "selector": "[data-package-group]",
+        "tolerance_px": 1
+      }
+    },
+    {
+      "id": "PACKAGE-CARRIER-WIDTH-ALIGNMENT-027",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-carrier-width-pass",
+        "package-carrier-width-fail"
+      ],
+      "description": "Within each rendered package group, distinct top-level carriers that own price-room, benefits or rules must share the same final browser-rendered left edge, right edge and width. This catches auto-width and shrink-to-fit differences that static CSS checks cannot see; roles already sharing one carrier are compared only once.",
+      "assert": {
+        "type": "package-carrier-width-alignment",
+        "selector": "[data-package-group]",
+        "role_selector": "[data-package-role]",
+        "roles": [
+          "price-room",
+          "benefits",
+          "rules"
+        ],
+        "tolerance_px": 1
+      }
+    },
+    {
+      "id": "PACKAGE-RULE-HOTEL-ENTITY-015",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-rule-hotel-entity-pass",
+        "package-rule-hotel-entity-missing-semantic-fail",
+        "package-rule-hotel-entity-style-fail"
+      ],
+      "description": "When policy copy distinguishes named hotels, every source-backed hotel name uses .pkg-rule-hotel[data-rule-entity=hotel], is bold, and shares --pkg-rule-key-color with the policy key. The rule applies to both generic and Oriental package families and never authorizes invented hotel names.",
+      "validation": "validate_package_asset.py::validate_rule_hotel_entity"
+    },
+    {
+      "id": "PACKAGE-A-ROOM-ATOMIC-016",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-a-room-atomic-pass",
+        "package-a-room-multi-name-span-fail",
+        "package-a-room-nowrap-missing-fail"
+      ],
+      "description": "Layout A treats each complete room name as one unbreakable semantic unit. Every room occupies its own .room-text > span with display:block and white-space:nowrap; line breaks may occur only between room names, never inside one room name. A trailing source separator may stay at the end of the preceding room span.",
+      "status": "superseded",
+      "superseded_by": "PACKAGE-A-ROOM-FLOW-045",
+      "legacy_assert": {
+        "type": "computed-style",
+        "selector": "[data-layout=\"A\"] .room-text > span",
+        "required": false,
+        "styles": {
+          "display": "block",
+          "white-space": "nowrap"
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-ORIENTAL-CELL-GEOMETRY-017",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-oriental-cell-padding-pass",
+        "package-oriental-cell-padding-fail"
+      ],
+      "description": "Oriental price-room data cells inherit the common package breathing contract: at least 20px visible padding on both horizontal sides. Complete room names remain atomic and use the measured 32px to 30px to 28px fallback ladder before any structural wrap; Oriental styling cannot create a separate tighter spacing system.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-package-style=\"oriental\"] .oriental-table-row--data .oriental-cell",
+        "required": false,
+        "styles": {
+          "padding-left": {
+            "min": 20
+          },
+          "padding-right": {
+            "min": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-L-ROOM-FIT-026",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-l-room-fit-contract-pass",
+        "package-l-room-fit-contract-missing-attr-fail"
+      ],
+      "description": "Legacy Layout L width/gap metadata. The 32px-first edge-filling policy is superseded by PACKAGE-L-ROOM-FIT-035; retain 464px/22px attributes for source compatibility.",
+      "assert": {
+        "type": "attribute",
+        "selector": ".single-price-roomlist__rooms",
+        "required": false,
+        "attributes": {
+          "data-room-fit-mode": "edge-balanced",
+          "data-room-text-width": "464",
+          "data-room-side-gap": "22"
+        }
+      },
+      "superseded_by": "PACKAGE-L-ROOM-FIT-035"
+    },
+    {
+      "id": "PACKAGE-BENEFIT-ITEM-GAP-028",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "benefit-item-gap-pass",
+        "benefit-item-gap-fail"
+      ],
+      "description": "Package B preserves the selected family asset's 12px gap between items inside one benefit category; additional content grows the carrier instead of compressing this gap.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "12px",
+              "oriental-benefit__content"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "scripts/validate_package_html.py",
+            "contains": [
+              "同类别权益正文项目必须保持 asset 的 gap:12px"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_generic_hardening.py",
+          "cases": [
+            "benefit-item-gap-pass",
+            "benefit-item-gap-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-B-ASSET-FILL-029",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-b-asset-fill-pass",
+        "package-b-asset-fill-fail",
+        "package-b-asset-fill-theme-pass",
+        "package-b-asset-fill-theme-inherited-fail",
+        "package-b-asset-fill-gradient-missing-fail",
+        "package-b-asset-fill-gradient-solid-fail"
+      ],
+      "description": "Oriental Package B price-room and benefits block fills match the selected complete family asset. Theme adaptation is allowed only through an exact property-level asset-plan override with a non-empty reason. Package fill tokens are scoped locally rather than inherited from the poster ground; the benefits gradient preserves its direction, stops and transparent endpoint.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "Package B",
+              "填充"
+            ]
+          },
+          {
+            "path": "assets/oriental/package-B-oriental.html",
+            "contains": [
+              "PACKAGE-B-ASSET-FILL-029",
+              "--oriental-paper:#f5f1ed",
+              "--oriental-paper-alt:#e9e1dc"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "package-b-asset-fill",
+              "block fill"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "package-b-asset-fill-pass",
+            "package-b-asset-fill-fail",
+            "package-b-asset-fill-theme-pass",
+            "package-b-asset-fill-theme-inherited-fail",
+            "package-b-asset-fill-gradient-missing-fail",
+            "package-b-asset-fill-gradient-solid-fail"
+          ]
+        }
+      },
+      "assert": {
+        "type": "package-b-asset-fill",
+        "selector": "[data-package-group]",
+        "row_colors_rgb": [
+          [
+            245,
+            241,
+            237
+          ],
+          [
+            233,
+            225,
+            220
+          ],
+          [
+            245,
+            241,
+            237
+          ]
+        ],
+        "benefits_start_rgb": "rgb(244,239,234)",
+        "benefits_gradient": "linear-gradient(rgb(244, 239, 234) 0%, rgba(244, 239, 234, 0) 100%)"
+      }
+    },
+    {
+      "id": "PACKAGE-B-PRICE-SEMANTICS-030",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-b-price-stay-semantic-pass",
+        "package-b-price-stay-bare-span-fail",
+        "test_package_b_scope_browser_cases"
+      ],
+      "description": "Oriental Package B price phrases use explicit stay, number and unit roles. A source-backed night count may not inherit the default font from an unclassified span; stay and unit render at 30px/1 while the price number remains 40px/.9.",
+      "assert": {
+        "type": "package-price-semantics",
+        "package_scope": {
+          "layout": "B",
+          "variant": "oriental"
+        },
+        "selector": "[data-layout=\"B\"] .oriental-price",
+        "roles": {
+          "stay": ".oriental-price__stay",
+          "number": ".oriental-price__number",
+          "unit": ".oriental-price__unit"
+        },
+        "styles": {
+          ".oriental-price__stay": {
+            "font-size": "30px",
+            "line-height": "30px"
+          },
+          ".oriental-price__number": {
+            "font-size": "40px",
+            "line-height": "36px"
+          },
+          ".oriental-price__unit": {
+            "font-size": "30px",
+            "line-height": "30px"
+          }
+        },
+        "forbid_unclassified_night_span": true
+      }
+    },
+    {
+      "id": "PACKAGE-B-ROOM-TOKEN-WRAP-031",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-b-room-token-wrap-pass",
+        "package-b-room-token-wrap-fail",
+        "test_package_b_scope_browser_cases"
+      ],
+      "description": "Layout B room copy wraps only between complete room-name tokens. Frozen generic B uses .cell--room p; Oriental B uses .oriental-cell .oriental-room. Each .room-token is nowrap and stays inside its corresponding cell. The Oriental asset's plain single-room paragraph is also valid only when its rendered text occupies one line and stays within the cell; multiple room names require explicit tokens. Missing selected structures still fail.",
+      "assert": {
+        "type": "package-room-token-wrap",
+        "package_scope": {
+          "layout": "B"
+        },
+        "selector": "[data-layout=\"B\"] .cell--room p",
+        "oriental_selector": "[data-layout=\"B\"] .oriental-cell .oriental-room",
+        "oriental_cell_selector": ".oriental-cell",
+        "token_selector": ".room-token"
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "完整房型名 token",
+              "只允许在房型边界换行"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "Package room token",
+              "unclassified direct text"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "package-b-room-token-wrap-pass",
+            "package-b-room-token-wrap-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-B-MULTILINE-BREATHING-032",
+      "level": "hard",
+      "checker": [
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-b-multiline-breathing-pass",
+        "package-b-multiline-breathing-fail",
+        "test_package_b_scope_browser_cases"
+      ],
+      "description": "A Layout B room cell that renders room-name tokens on multiple visual lines preserves at least 12px of measured top and bottom breathing space; increase the row height instead of shrinking the canonical room font.",
+      "assert": {
+        "type": "package-multiline-breathing",
+        "package_scope": {
+          "layout": "B"
+        },
+        "selector": "[data-layout=\"B\"] .cell--room p",
+        "oriental_selector": "[data-layout=\"B\"] .oriental-cell .oriental-room",
+        "oriental_cell_selector": ".oriental-cell",
+        "token_selector": ".room-token",
+        "cell_selector": ".cell--room",
+        "minimum_vertical_space_px": 12
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "12px 的实测上下呼吸间距",
+              "优先增高数据行"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "Package multiline room breathing space"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "package-b-multiline-breathing-pass",
+            "package-b-multiline-breathing-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-COMPLETE-ROLES-033",
+      "level": "hard",
+      "checker": [
+        "asset-harness",
+        "module-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-family-oriental-pass",
+        "package-family-missing-role-fail",
+        "package-family-explicit-none-pass",
+        "package-family-missing-state-unresolved-fail",
+        "package-family-source-state-mismatch-fail",
+        "test_store_is_an_entity_inside_price_room_not_a_fourth_role",
+        "test_store_cannot_replace_price_room_role",
+        "package-v2-explicit-none-pass",
+        "package-v2-unsupported-none-fail",
+        "package-v2-missing-benefits-object-fail",
+        "package-v2-missing-rules-object-fail"
+      ],
+      "description": "Every package_group confirms price-room, benefits and rules states. price-room is the always-present sales-relationship root and may contain region/store/package-group to room to price hierarchy; store is an entity, not a fourth role and not a room. A present benefits/rules state requires its role, explicit-none may omit an empty visible block, and missing or unknown state remains unresolved and fails closed.",
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "Package 三类状态完整性",
+              "explicit-none"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "scripts/validate_package_html.py",
+            "contains": [
+              "validate_final_package_semantics",
+              "explicit-none"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/run_regression_tests.py",
+          "cases": [
+            "package-family-oriental-pass",
+            "package-family-oriental-cross-layout-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-A-ROOM-FIT-030",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-a-fit-short-pass",
+        "package-a-fit-long-pass",
+        "package-a-fit-overflow-fail",
+        "package-a-fit-runtime-missing-fail"
+      ],
+      "description": "Generic and Oriental Layout A include the canonical room-fit runtime and use the largest uniform fitting 28/26/24px (maximum 28px) step within each package group after fonts load. Keep 1.5 line height, 18px side padding and atomic room names. Overflow at 24px fails; composition must preserve the runtime.",
+      "assert": {
+        "type": "package-a-room-fit",
+        "selector": ".room-text",
+        "required": false
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "PACKAGE-A-ROOM-FIT-030",
+              "package-a-room-fit.js"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/scripts/validate_package_html.py",
+            "contains": [
+              "package_a_runtime_errors"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "package-a-room-fit",
+              "largest uniform fitting step"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_layout_a_room_fit.py",
+          "cases": [
+            "package-a-fit-short-pass",
+            "package-a-fit-long-pass",
+            "package-a-fit-overflow-fail",
+            "package-a-fit-runtime-missing-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/package-A-yuemushan.html",
+            "contains": [
+              "28px/1.5",
+              "package-a-room-fit.js",
+              "min-width:0"
+            ]
+          },
+          {
+            "path": "assets/oriental/package-A-oriental.html",
+            "contains": [
+              "28px/1.5",
+              "package-a-room-fit.js",
+              "min-width:0"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-L-ROOM-FIT-035",
+      "supersedes": [
+        "PACKAGE-L-ROOM-FIT-026"
+      ],
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "regression_cases": [
+        "package-l-balanced-pass",
+        "package-l-overflow-fail",
+        "package-l-runtime-missing-fail"
+      ],
+      "description": "Layout L measures loaded text using 28/42, 26/40, 24/38px steps. Choose the largest fitting step up to 28px within 464px width and 155px height with at least 12px top/bottom air. Preserve atomic room names, source breaks and zero tracking; never enlarge short copy to fill width. Unresolved overflow at 24px requires review. Preserve canonical runtime in both families.",
+      "assert": {
+        "type": "package-l-room-fit",
+        "selector": ".single-price-roomlist__rooms",
+        "required": false
+      },
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "PACKAGE-L-ROOM-FIT-035",
+              "package-l-room-fit.js"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "scripts/validate_package_html.py",
+            "contains": [
+              "package_l_runtime_errors",
+              "PACKAGE-L-ROOM-FIT-035"
+            ]
+          },
+          {
+            "kind": "render-validator",
+            "path": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "contains": [
+              "package-l-room-fit",
+              "PACKAGE-L-ROOM-FIT-035"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_layout_l_balanced_fit.py",
+          "cases": [
+            "package-l-balanced-pass",
+            "package-l-overflow-fail",
+            "package-l-runtime-missing-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/package-L-p10-single-price-roomlist.html",
+            "contains": [
+              "data-room-name",
+              "package-l-room-fit.js"
+            ]
+          },
+          {
+            "path": "assets/oriental/package-L-oriental.html",
+            "contains": [
+              "data-room-name",
+              "package-l-room-fit.js"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-BENEFIT-SCOPE-040",
+      "level": "hard",
+      "checker": [
+        "module-validator",
+        "regression"
+      ],
+      "description": "Shared benefits render once regardless of price tier count; exclusive benefits retain source bindings. Price-specific rules do not force duplicate common benefits.",
+      "regression_cases": [
+        "shared-once-pass",
+        "shared-duplicated-fail",
+        "shared-missing-fail",
+        "exclusive-bound-pass",
+        "exclusive-merged-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/selection-and-copy.md",
+            "contains": [
+              "PACKAGE-BENEFIT-SCOPE-040"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "kind": "module-validator",
+            "path": "scripts/package_benefit_scope.py",
+            "contains": [
+              "PACKAGE-BENEFIT-SCOPE-040",
+              "validate_benefit_scope"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_benefit_scope.py",
+          "cases": [
+            "shared-once-pass",
+            "shared-duplicated-fail",
+            "shared-missing-fail",
+            "exclusive-bound-pass",
+            "exclusive-merged-fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "PACKAGE-E-CONFIRMED-044",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "description": "Generic Package E uses centered 600 26px/1.4 store names with a line break before the parenthetical suffix, a dark-left/light-right 78px price header, and one 72%-to-transparent gradient on the complete benefits-and-rules carrier with one 32px bottom padding; tier-rules has zero bottom padding, removing the obsolete 80px tail. Theme colors remain adaptable; Oriental E and other families are unchanged.",
+      "regression_cases": [
+        "package-e-confirmed-pass",
+        "package-e-old-style-fail"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "references/selection-and-copy.md",
+            "contains": [
+              "PACKAGE-E-CONFIRMED-044"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_e_confirmed_style.py",
+          "cases": [
+            "package-e-confirmed-pass",
+            "package-e-old-style-fail"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/package-E-shanxuepan.html",
+            "contains": [
+              "package-e-name-break.js",
+              "PACKAGE-E-CONFIRMED-044"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-A-ROOM-FLOW-045",
+      "level": "hard",
+      "supersedes": [
+        "PACKAGE-A-ROOM-ATOMIC-016"
+      ],
+      "checker": [
+        "module-validator",
+        "render-validator",
+        "regression"
+      ],
+      "description": "Layout A generic and Oriental room lists flow inline first and wrap only between complete room-name spans. Each token uses inline-block and nowrap; do not force one room per line. Keep the existing centered block, left-aligned contents, column geometry and per-name 28/26/24 fit ladder. Shrink only when an individual token exceeds the available width, never to fit the entire list on one line.",
+      "assert": {
+        "type": "computed-style",
+        "selector": "[data-layout=\"A\"] .room-text > span",
+        "required": false,
+        "styles": {
+          "display": "inline-block",
+          "white-space": "nowrap"
+        }
+      },
+      "regression_cases": [
+        "test_package_a_room_atomic_pass",
+        "test_package_a_room_forced_block_fails",
+        "test_package_a_room_nowrap_missing_fails"
+      ],
+      "consistency": {
+        "documentation": [
+          {
+            "path": "SKILL.md",
+            "contains": [
+              "PACKAGE-A-ROOM-FLOW-045"
+            ]
+          }
+        ],
+        "validator": [
+          {
+            "path": "scripts/validate_package_html.py",
+            "kind": "module-validator",
+            "contains": [
+              "display:inline-block"
+            ]
+          },
+          {
+            "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py",
+            "kind": "render-validator",
+            "contains": [
+              "computed-style"
+            ]
+          }
+        ],
+        "regression": {
+          "path": "tests/test_layout_a_room_atomicity.py",
+          "cases": [
+            "test_package_a_room_atomic_pass",
+            "test_package_a_room_forced_block_fails",
+            "test_package_a_room_nowrap_missing_fails"
+          ]
+        },
+        "assets": [
+          {
+            "path": "assets/package-A-yuemushan.html",
+            "contains": [
+              "span{display:inline-block;white-space:nowrap"
+            ]
+          },
+          {
+            "path": "assets/oriental/package-A-oriental.html",
+            "contains": [
+              "span{display:inline-block;white-space:nowrap"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PACKAGE-BENEFIT-GROUP-SPACING-043",
+      "level": "hard",
+      "checker": [
+        "regression"
+      ],
+      "regression_cases": [
+        "tests/test_benefit_group_spacing.cjs"
+      ],
+      "description": "Category spacing has one owner and matches selected family target. Browser assert: scripts/check_benefit_group_spacing.cjs. Item spacing remains separate."
+    }
+  ]
+}

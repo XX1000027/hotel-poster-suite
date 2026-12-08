@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "rooms-oriental-reference-v1",
+  "kind": "style-reference",
+  "base_layout_policy": "retain-selected-rooms-layout",
+  "reference": "rooms-reference.html",
+  "required_components": [
+    "hotel-poster-full-poster/assets/oriental-theme.css",
+    "hotel-poster-full-poster/assets/oriental-module-title-accent.css"
+  ],
+  "locked_roles": {
+    "module_title": "canonical-oriental-title-with-accent",
+    "room_header": "710x72 ink header",
+    "room_name": "Sky Heart Clear Serif SC regular; default32px with ROOMS-NAME-FIT-015 measured content fit",
+    "room_meta": "PingFang SC 22px regular"
+  },
+  "preserve_from_base_layout": ["photo-count", "photo-geometry", "room-order", "spacing"]
+}

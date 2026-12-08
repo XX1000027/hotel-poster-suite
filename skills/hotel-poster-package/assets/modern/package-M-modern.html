@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Package Layout M · Modern v2 完整价益卡</title>
+<style>
+  /*
+    Package Layout M - p11 side benefits card
+    Source: Figma 独立模版 p11 / node 259:2
+
+    信息结构：
+    - 1 个房型组在 card header
+    - body 可包含 1-N 个 price+benefits pair block
+    - 每个 pair 左侧 = 1-N 个价格档，纵向排列
+    - 每个 pair 右侧 = 与该价格组绑定的权益，按类别分组
+    - price 与 benefits 同 card，因此需要 body 内纵向分隔线做区域划分
+
+    注意：
+    - 这是结构 asset，不锁定最终品牌色；完整海报中颜色跟随 poster theme
+    - 多价格档之间不用中线，用纵向间距区分
+    - 权益括号备注同色同字号，字重粗一档
+  */
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#e8e8e6}
+  body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+  .poster{width:790px;background:#fafaf8;padding:48px 0;box-shadow:0 12px 48px rgba(0,0,0,.16)}
+
+  :root{
+    --pkg-heading:#3a2818;
+    --pkg-body:#3a2818;
+    --pkg-accent:#ff9300;
+    --pkg-card-bg:#FFFFFF;
+    --pkg-head-bg:#f4ecdf;
+    --pkg-stroke:#6a4938;
+    --pkg-inner-stroke:rgba(106,73,56,.22);
+  }
+
+  .pkg-side-card{
+    width:712px;
+    min-height:424px;
+    margin:0 auto;
+    border:1px solid var(--pkg-stroke);
+    border-radius:12px;
+    overflow:hidden;
+    background:var(--pkg-card-bg);
+    color:var(--pkg-body);
+  }
+  .pkg-side-card__header{
+    height:92px;
+    padding:0 36px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--pkg-head-bg);
+    border-bottom:1px solid var(--pkg-inner-stroke);
+  }
+  .pkg-side-card__title{
+    font:600 36px/1.2 "PingFang SC",sans-serif;
+    color:var(--pkg-heading);
+    text-align:center;
+    white-space:nowrap;
+    letter-spacing:.01em;
+  }
+  .pkg-side-card__body{
+    min-height:330px;
+    display:flex;
+    flex-direction:column;
+    background:#FFFFFF;
+  }
+  .pkg-side-card__pair{
+    min-height:330px;
+    display:grid;
+    grid-template-columns:278px 1fr;
+    background:#FFFFFF;
+  }
+  .pkg-side-card__pair+.pkg-side-card__pair{
+    border-top:1px solid var(--pkg-inner-stroke);
+  }
+  .pkg-side-card__prices{
+    border-right:1px solid var(--pkg-inner-stroke);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:34px 28px;
+  }
+  .pkg-price-stack{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:34px;
+  }
+  .pkg-price{
+    display:inline-flex;
+    align-items:flex-end;
+    justify-content:flex-start;
+    gap:5px;
+    color:var(--pkg-heading);
+    white-space:nowrap;
+  }
+  .pkg-price__lab,
+  .pkg-price__unit{
+    display:block;
+    font:400 28px/1 "PingFang SC",sans-serif;
+  }
+  .pkg-price__num{
+    display:block;
+    font:700 43px/.88 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:var(--pkg-accent);
+    transform:translateY(1px);
+  }
+  .pkg-side-card__benefits{
+    padding:34px 8px 34px 32px;
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+  }
+  .pkg-benefit-group{
+    color:var(--pkg-body);
+  }
+  .pkg-benefit-group__tag{
+    font:600 26px/1 "PingFang SC",sans-serif;
+    color:var(--pkg-heading);
+    margin-bottom:12px;
+  }
+  .pkg-benefit-group__items{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    font:400 26px/1.35 "PingFang SC",sans-serif;
+  }
+  .pkg-benefit-group__paren{
+    font-weight:500;
+    color:var(--pkg-body);
+  }
+
+  /* M rules stay outside the price-benefits card, with the same 712px reading column. */
+  .pkg-rules{
+    width:712px;
+    margin:32px auto 0;
+    padding:0 24px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    color:var(--pkg-body);
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .pkg-rule{display:flex;align-items:flex-start}
+  .pkg-rule__key{flex-shrink:0;font-weight:600}
+  .pkg-rule__value{flex:1;min-width:0}
+  .pkg-rule__paren{color:inherit;font-size:inherit;font-weight:500}
+</style>
+<style>
+:root{--pkg-heading:#292d2a;--pkg-body:#292d2a;--pkg-accent:#E99A50;--pkg-card-bg:#f8f9f6;--pkg-head-bg:#292d2a;--pkg-stroke:#b7b7b7;--pkg-inner-stroke:#c8cdca}
+.pkg-side-card{width:710px;min-height:0;border-radius:0}
+.pkg-side-card+.pkg-side-card{margin-top:32px}
+.pkg-side-card__header{height:auto;min-height:92px;padding:24px 36px}
+.pkg-side-card__title{color:#fff;font-size:26px;line-height:1.5;letter-spacing:0;display:flex;flex-wrap:wrap;justify-content:center;column-gap:18px;row-gap:6px;white-space:normal;width:100%}
+.pkg-side-card__title .pkg-room-name{white-space:nowrap}
+.pkg-side-card__body,.pkg-side-card__pair{min-height:0;background:var(--pkg-card-bg)}
+.pkg-side-card__pair{grid-template-columns:260px 1fr}
+.pkg-side-card__prices{padding:24px 20px}
+.pkg-side-card__benefits{padding:24px;justify-content:center}
+.pkg-price{align-items:baseline}
+.pkg-price__lab,.pkg-price__unit{font:400 24px/1 "PingFang SC",sans-serif}
+.pkg-price__num{font:700 40px/1 ModernFliggy,sans-serif;color:#E99A50;transform:translateY(3px)}
+.pkg-benefit-group__items{font:400 24px/34px ModernPuHui3,"PingFang SC",sans-serif}
+.shared-benefit{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;width:710px;margin:32px auto 0;padding:36px 24px;border:1px solid var(--pkg-stroke);background:var(--pkg-card-bg)}
+.shared-benefit .pkg-benefit-group__tag{margin-bottom:0}
+.pkg-rules{width:710px}
+</style><link rel="stylesheet" href="../../../hotel-poster-full-poster/assets/modern/theme-v2.css"></head>
+<body>
+<!-- ASSET-SOURCE: reused: package-M-p11-side-benefits.html / Figma 独立模版 p11 node 259:2; adapted: structure asset for one room-group header + 1-N left price/right benefits pair blocks, theme colors/content may change per poster. -->
+<div class="poster">
+  <section class="pkg-side-card">
+    <div class="pkg-side-card__header">
+      <h3 class="pkg-side-card__title">隐山涧.知意大床房/晓青山.朴行双床房</h3>
+    </div>
+    <div class="pkg-side-card__body">
+      <div class="pkg-side-card__pair">
+        <div class="pkg-side-card__prices" data-package-role="price-room">
+          <div class="pkg-price-stack">
+            <div class="pkg-price">
+              <span class="pkg-price__lab">1晚</span>
+              <span class="pkg-price__num">599</span>
+              <span class="pkg-price__unit">元起</span>
+            </div>
+            <div class="pkg-price">
+              <span class="pkg-price__lab">2晚</span>
+              <span class="pkg-price__num">1299</span>
+              <span class="pkg-price__unit">元起</span>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-side-card__benefits" data-package-role="benefits">
+          <div class="pkg-benefit-group">
+            <div class="pkg-benefit-group__tag">食</div>
+            <div class="pkg-benefit-group__items">
+              <div>精选双人早餐</div>
+              <div>双人下午茶<span class="pkg-benefit-group__paren benefit__paren">(仅2晚套餐享)</span></div>
+            </div>
+          </div>
+          <div class="pkg-benefit-group">
+            <div class="pkg-benefit-group__tag">享</div>
+            <div class="pkg-benefit-group__items">
+              <div>云峰寺导览<span class="pkg-benefit-group__paren benefit__paren">(2晚套餐享寺庙讲解)</span></div>
+              <div>疗愈体验<span class="pkg-benefit-group__paren benefit__paren">(颂钵/冥想/抄经)</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Optional shared benefits: keep only when the source confirms all cards share these items. -->
+  <section class="pkg-benefit-group shared-benefit" data-package-role="benefits" data-benefit-scope="shared_all">
+    <div class="pkg-benefit-group__tag">共享权益</div>
+    <div class="pkg-benefit-group__items">
+      <div>共享权益内容(示例，按实际来源替换)</div>
+    </div>
+  </section>
+  <section class="pkg-rules" data-package-role="rules">
+    <div class="pkg-rule"><span class="pkg-rule__key">可使用日期：</span><span class="pkg-rule__value">即日起-2026/12/29</span></div>
+    <div class="pkg-rule"><span class="pkg-rule__key">加价规则：</span><span class="pkg-rule__value">平日每周六在线补差价100元/间夜<span class="pkg-rule__paren">（示例）</span></span></div>
+  </section>
+</div>
+</body>
+</html>

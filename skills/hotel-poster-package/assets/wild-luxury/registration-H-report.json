@@ -1,0 +1,54 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "H",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "没啥问题，登入",
+  "base_asset": "../package-H-heikuang.html",
+  "scope": "Complete H single-store family: price header and room cards, outside shared benefits and rules. Multi-store branch not adapted. Historic sample copy only.",
+  "price_number_transform": "translateY(1px)",
+  "validation": {
+    "roles": [
+      "price-room",
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 710,
+    "left": 40,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "ChillDINGothic",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "163da782a0863bf7da7308c1c2b78c957aa044db76d89f76443176a693bb4c98",
+  "css_sha256": "320935192de5f78ab339ab074733047f398270914e981b1906dbffae7ebdcf21",
+  "validation_limit": "Template resources and render checked; not source-PDF sales-content validation.",
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

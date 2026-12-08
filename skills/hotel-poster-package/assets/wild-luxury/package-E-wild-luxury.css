@@ -1,0 +1,18 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+@font-face{font-family:WildChill;src:url('authoring-reference/fonts/ChillDINGothicVF.ttf');font-weight:100 900}
+html,body{background:#dce5d8}.poster{box-shadow:none;--tier-body-bg:#fffbf2}
+.tier__header{background:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65))}
+.tier__price .lab{font-family:WildChill,sans-serif}.tier__price .num{color:#8fcb45}
+.tier__name,.tier__rooms,.benefit{color:#344c43}
+.tier__name-line::before{background:linear-gradient(90deg,rgba(52,76,67,0),#344c43)}
+.tier__name-line::after{background:linear-gradient(90deg,#344c43,rgba(52,76,67,0))}
+.benefits{background:linear-gradient(180deg,#fffbf2 0%,#fffbf2 72%,rgba(255,251,242,0) 100%)}
+.benefit+.benefit{border-color:rgba(52,76,67,.3)}
+.benefit__tag{font:400 26px/36px WildSemi,sans-serif;color:#8fcb45}.benefit__word{font-family:WildJun,sans-serif;color:#032c13}.benefit__note{color:#032c13}
+.tier-rules{color:#032c13}.tier-rules::before{background:rgba(52,76,67,.3)}.shared-rules{font:400 25px/35px 'PingFang SC',sans-serif}.shared-rule__key{font:27px/35px WildJun,sans-serif}.shared-rule__value{font-weight:400}
+
+.tier__price .num{transform:translateY(0px)}
+
+/* Align benefit copy with the visible left edge of the opening corner bracket. */
+.benefit__items{padding-left:15.86px}

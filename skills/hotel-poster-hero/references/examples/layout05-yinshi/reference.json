@@ -1,0 +1,25 @@
+{
+  "layout": "html-hero-05",
+  "reference_role": "user-confirmed visual adaptation example; not reusable production asset",
+  "name": "隐世高黎贡温泉疗愈庄园",
+  "title_lines": [
+    "隐世高黎贡",
+    "温泉疗愈庄园"
+  ],
+  "source_project": "/__HOTEL_POSTER_SUITE__/home/Downloads/腾冲高黎贡-现代完整海报",
+  "source_preview": "/__HOTEL_POSTER_SUITE__/home/Downloads/腾冲高黎贡-现代完整海报/hero-review.png",
+  "preview_sha256": "6769c186c9dbede1f01f18be0a1c6d757e65ff0e31eb1f581a479a41089b02c7",
+  "confirmation_scope": "User confirmed the Yinshi two-line style in this chat; no claim that every export version or old contract passed",
+  "implementation_note": "Old project preflight uses visible_title=隐世高黎贡 and subtitle=温泉疗愈庄园. New projects must use formal long-name-two-line with complete visible_title and matching title_lines.",
+  "reuse": [
+    "Two equally prominent name lines",
+    "Price centered below both lines",
+    "Clear building field below price",
+    "Photo-dependent sky and water gradients"
+  ],
+  "do_not_copy": [
+    "Old content contract",
+    "Sample price or benefits",
+    "Exact photo crop, coordinates, gradient strength"
+  ]
+}

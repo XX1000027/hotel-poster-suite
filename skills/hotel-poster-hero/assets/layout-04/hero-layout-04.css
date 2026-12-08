@@ -1,0 +1,5 @@
+@font-face{font-family:SkyHeartClearSerifSC-Regular;src:url(clear-serif.ttf)}@font-face{font-family:ChillDINGothic_Medium;src:url(chill-din.otf)}[data-layout04-frame]{position:relative;width:790px;margin:auto}[data-html-hero-layout="html-hero-04"]{width:790px;height:1000px;overflow:hidden;transform-origin:top left}[data-html-hero-layout="html-hero-04"] .hero-art{display:block;width:790px;height:1000px}
+[data-html-hero-layout="html-hero-04"]{position:relative}[data-html-hero-layout="html-hero-04"] .hero-logo{position:absolute;right:40px;top:24px;width:156px;height:39px;object-fit:contain;z-index:5}
+
+/* Unified English subtitle opacity */
+[data-html-hero-layout="html-hero-04"] :is([id="oriental-esthetics"],[id="scenic-area"],[id="no-markup"],[id="YUNNAN·LIJIANG"]){opacity:.6}

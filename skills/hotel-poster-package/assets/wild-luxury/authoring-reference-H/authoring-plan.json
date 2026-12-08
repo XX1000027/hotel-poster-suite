@@ -1,0 +1,23 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "H",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790652450717653000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-H-heikuang.html",
+  "sha256": "0789b192aca5828d09c19866c3657e4f33cfb020d15cdf2917173439a4c0a047",
+  "request": "下一个layout？",
+  "content": "Original H single-store group sample, including historic dates; template only, not sales content",
+  "preserve": [
+    "710px card,79px header,89px room row,24px card gap",
+    "outside horizontal benefits:24px top margin,24px group gap,10px item/category gap",
+    "outside rules with divider and original spacing"
+  ],
+  "overrides": {
+    "visual": "wild title/background/header gradient/cream fill/deep text/green price; bracket categories26px;rulekey27px/body25px",
+    "scope": "select original second single-store group only"
+  },
+  "registration": "registered-user-confirmed",
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-H-wild-luxury.html",
+  "confirmation": "没啥问题，登入"
+}

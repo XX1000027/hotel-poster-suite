@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout D · 多套餐分块（样式预览）</title>
+<style>
+  
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+  
+  .title{
+    text-align:center;
+    margin-bottom:56px;
+  }
+  .title h2{
+    font:600 40px/1 "PingFang SC",sans-serif;
+    color:#000;
+  }
+
+  
+  .packages{
+    display:flex;
+    flex-direction:column;
+    gap:56px;
+    padding:0 40px;
+  }
+
+  .pkg-block{
+    width:710px;
+  }
+
+  
+  .pkg-block__card{
+    border-radius:12px;
+    border:1px solid rgb(49,144,201);
+    overflow:hidden;
+  }
+
+  
+  .pkg-block__header{
+    height:78px;
+    background:linear-gradient(to right,
+      rgb(49,144,201)  0%,
+      rgb(14,171,217)  100%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 24px;                              
+  }
+  .pkg-block__header h3{
+    font:500 30px/1 "PingFang SC",sans-serif;   
+    color:#fff;
+    text-align:center;
+    white-space:nowrap;                          
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  
+  .pkg-block__header--long h3{
+    font-size:26px;
+  }
+
+  
+  .pkg-block__price-bar{
+    height:98px;
+    background:rgba(255,255,255,0.6);
+    display:flex;
+  }
+  .pkg-block__price-bar > div{
+    flex:1 1 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  
+
+  .price-row{
+    display:flex;
+    align-items:flex-end;
+    gap:2px;
+    color:#151515;
+  }
+  .price-row .lab{
+    display:block;
+    font:400 26px/1 "PingFang SC",sans-serif;
+  }
+  .price-row .num{
+    display:block;
+    font:400 42px/.88 "Fliggy Sans 102","PingFang SC","Helvetica Neue",sans-serif;
+    color:#ff9d00;                            
+    transform:translateY(1px);
+  }
+  .price-row .sep{
+    
+    display:block;
+    font:400 42px/.88 "Fliggy Sans 102","PingFang SC","Helvetica Neue",sans-serif;
+    color:#151515;
+    margin:0 2px;
+    transform:translateY(1px);
+  }
+
+  
+  .pkg-block__benefits{
+    padding:32px 24px;
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+  }
+  .benefit{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    color:#151515;
+    font:400 26px/1.4 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    font-weight:600;
+    color:#2d94cb;                            
+    flex-shrink:0;
+  }
+  .benefit__items{
+    flex:1;
+    min-width:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px 24px;
+  }
+  .benefit__items .full{
+    grid-column:1 / -1;
+  }
+
+  
+  .rules{
+    margin:32px 40px 0;
+    padding-top:32px;
+    border-top:1px solid rgba(0,0,0,0.08);
+    color:#151515;
+    font:400 26px/1.2 "PingFang SC",sans-serif;
+  }
+  .rule{
+    display:flex;
+    align-items:flex-start;
+  }
+  .rule + .rule{
+    margin-top:12px;
+  }
+  .rule__key{
+    flex-shrink:0;                            
+  }
+  .rule__value{
+    font-weight:500;                          
+    flex:1;
+    min-width:0;
+    line-height:1.4;
+  }
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-D-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury"><section class="package-section" data-benefits-state="present" data-layout="D" data-package-family="D-wild-luxury" data-package-group="sample-D" data-package-style="wild-luxury" data-rules-state="present">
+
+<div class="packages" data-package-role="price-room">
+<!-- 套餐 1 -->
+<div class="pkg-block">
+<div class="pkg-block__card">
+<div class="pkg-block__header pkg-block__header--long">
+<h3>仕居观山·庭院双床房/竹溪·观山庭院套房</h3>
+</div>
+<div class="pkg-block__price-bar">
+<div>
+<div class="price-row">
+<span class="lab">1晚</span>
+<span class="num">399</span>
+<span class="lab">元起</span>
+</div>
+</div>
+<div>
+<div class="price-row">
+<span class="lab">2晚</span>
+<span class="num">699</span>
+<span class="sep">/</span>
+<span class="num">799</span>
+<span class="lab">元起</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pkg-block__benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">食</span>」</span>
+<div class="benefit__items">
+<div>精选双人早餐</div>
+<div>首日欢迎水果</div>
+<div class="full">家庭正餐两份（仅799套餐可享）</div>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag" data-benefit-source-tag="玩,享">「<span class="benefit__word">享</span>」</span>
+<div class="benefit__items">
+<div>双人大唐贡茶院门票</div>
+<div>室内棋牌麻将KTV</div>
+<div class="full">竹林挖笋及采茶体验（采茶挖笋是季节性活动，且采茶体验活动在大唐贡茶院）</div>
+<div>免费停车</div>
+<div>免费WIFI</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 套餐 2 -->
+<div class="pkg-block">
+<div class="pkg-block__card">
+<div class="pkg-block__header">
+<h3>隐士·观山独栋别墅</h3>
+</div>
+<div class="pkg-block__price-bar">
+<div>
+<div class="price-row">
+<span class="lab">1晚</span>
+<span class="num">699</span>
+<span class="lab">元起</span>
+</div>
+</div>
+<div>
+<div class="price-row">
+<span class="lab">2晚</span>
+<span class="num">1299</span>
+<span class="lab">元起</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pkg-block__benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">食</span>」</span>
+<div class="benefit__items">
+<div>精选三人早餐</div>
+<div>首日欢迎水果</div>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag" data-benefit-source-tag="玩,享">「<span class="benefit__word">享</span>」</span>
+<div class="benefit__items">
+<div>三人大唐贡茶院门票</div>
+<div>室内棋牌麻将KTV</div>
+<div class="full">竹林挖笋及采茶体验（采茶挖笋是季节性活动，且采茶体验活动在大唐贡茶院）</div>
+<div>免费停车</div>
+<div>免费WIFI</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="rules" data-package-role="rules">
+<div class="rule">
+<span class="rule__key">有效使用日期：</span>
+<span class="rule__value">即日起 - 2026/9/30</span>
+</div>
+<div class="rule">
+<span class="rule__key">加价政策：</span>
+<span class="rule__value">暑假期间 2026/7/15 - 8/23 每周日至周四线上补差价 100 元/间夜，每周五周六线上补差价 200 元/间夜</span>
+</div>
+</div>
+</section></div>
+</body>
+</html>

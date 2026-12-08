@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- ASSET-STATUS: superseded; replaced by zone1-triple-portrait.html and zone1-landscape-plus-triple-portrait.html -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>安合式·zone1 demo (Style E 顶图+三竖图+标题描述)</title>
+<style>
+  /* ============================================================
+     Zone1 Style E (安合式) — 顶图 + 三竖图 + 标题描述
+     来源：安合ANAHATA(大同古城店) 海报实践沉淀
+
+     形态：可重复的 section 单元，每 section 包含：
+     - 可选 top-photo (710×380)
+     - triple 三竖图 (3×1fr, height:350, gap:12)
+     - sec-footer: 标题 + body
+
+     特点：
+     - 标题字体：寒蝉德黑体 36px (区别于其他 style 的 Songti SC)
+     - section 间距 80px (margin-bottom)
+     - triple gap 12px (与房型介绍图片间距统一)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#f2ede6;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+  .gongqu{padding:0 40px}
+
+  /* zone1 section 单元 */
+  .z1-sec{position:relative;margin-bottom:80px}
+  .z1-sec:last-child{margin-bottom:0}
+  .z1-sec .top-photo{width:710px;height:380px;overflow:hidden}
+  .z1-sec .top-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .z1-sec .triple{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px}
+  .z1-sec .triple .ph{height:350px;overflow:hidden}
+  .z1-sec .triple .ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* sec-footer: 标题 + body */
+  .z1-sec .sec-footer{margin-top:26px}
+  .z1-sec .sec-footer .txt .title{font:700 36px/1 "寒蝉德黑体",serif;color:#3a2818;margin-bottom:20px;white-space:nowrap}
+  .z1-sec .sec-footer .txt .body{font:400 26px/1.6 "PingFang SC",sans-serif;color:#3a2818}
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <section class="gongqu">
+
+    <!-- Section A: 有顶图 + 三竖图 -->
+    <div class="z1-sec">
+      <div class="top-photo"><img src="img/demo-top.png" alt=""></div>
+      <div class="triple">
+        <div class="ph"><img src="img/demo-v1.png" alt=""></div>
+        <div class="ph"><img src="img/demo-v2.png" alt=""></div>
+        <div class="ph"><img src="img/demo-v3.png" alt=""></div>
+      </div>
+      <div class="sec-footer">
+        <div class="txt">
+          <div class="title">空山集设计出品</div>
+          <div class="body">以包豪斯几何秩序重构北魏历史厚土<br>呈现兼具现代理性与时光温度的中古风格居所</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section B: 仅三竖图（无顶图） -->
+    <div class="z1-sec">
+      <div class="triple">
+        <div class="ph"><img src="img/demo-v4.png" alt=""></div>
+        <div class="ph"><img src="img/demo-v5.png" alt=""></div>
+        <div class="ph"><img src="img/demo-v6.png" alt=""></div>
+      </div>
+      <div class="sec-footer">
+        <div class="txt">
+          <div class="title">宝藏咖啡吧</div>
+          <div class="body">供应意大利及亚洲融合料理<br>手冲咖啡、原叶茶、特调饮品、法式甜点与轻食一应俱全</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>东方 Package Layout N Asset</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+@font-face{font-family:"Sky Heart Clear Serif SC";src:url("../SkyHeartClearSerifSC-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Songti SC";src:url("../SourceHanSerifSC-VF.otf") format("opentype");font-style:normal;font-weight:200 900;font-display:block}
+:root{--oriental-ink:#25150a;--oriental-heading:#5d453e;--oriental-body:#88716a;--oriental-accent:#f65d06;--oriental-line:#946d59;--oriental-paper:#f5f1ed;--oriental-paper-alt:#e9e1dc;--oriental-content-font:"Sky Heart Clear Serif SC","Songti SC",serif;--oriental-title-font:"Songti SC","STSong",serif;--pkg-rule-key-color:var(--oriental-heading);--pkg-heading:var(--oriental-ink);--pkg-accent:var(--oriental-accent);--pkg-ink:var(--oriental-heading);--pkg-body:var(--oriental-body);--pkg-fill:var(--oriental-paper);--pkg-line:rgba(148,109,89,.24);--title:var(--oriental-content-font);--text:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+:root{--oriental-header-font:"PingFang SC",sans-serif}
+html,body{background:#e7e9e4}body{display:flex;justify-content:center;padding:24px 0;font-family:var(--text)}
+.poster{width:min(790px,100vw);background:#f5f1ed;color:var(--pkg-ink);padding:clamp(48px,9.1vw,72px) 0;font-family:var(--oriental-content-font)}
+.pkg-dense-section{padding:0 30px;container-type:inline-size}.pkg-dense-group{position:relative}.pkg-dense-group+.pkg-dense-group{margin-top:64px}
+.pkg-dense-price-title{margin-bottom:24px;text-align:center}.pkg-dense-price-text{display:flex;align-items:baseline;justify-content:center;gap:24px;color:var(--oriental-heading);font:700 36px/1.2 var(--oriental-title-font)}.pkg-dense-price-tiers{display:flex;align-items:baseline;gap:18px}.pkg-dense-price-text>span:not(.summary)+span:not(.summary){margin-left:-6px}.pkg-dense-price-text .summary{font-size:inherit;color:var(--oriental-heading)}
+.pkg-dense-card{width:min(730px,100%);overflow:hidden;background:var(--pkg-fill)}
+.pkg-dense-head{height:68px;display:grid;grid-template-columns:minmax(0,370fr) minmax(0,360fr);background:var(--pkg-heading)}
+.pkg-dense-head>div{display:flex;align-items:center;justify-content:center}.pkg-dense-head>div+div{border-left:0}.pkg-dense-head h3{font:500 26px/1 var(--oriental-header-font);color:#fff}
+.pkg-dense-head>.oriental-header-shape{display:none}
+.poster[data-style-variant="oriental"] .pkg-dense-head.package-b-header--oriental{position:relative;display:grid;height:74px;overflow:visible;color:#fff;background:transparent}
+.poster[data-style-variant="oriental"] .pkg-dense-head.package-b-header--oriental>.oriental-header-shape{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;pointer-events:none;background:var(--oriental-ink,#25150a);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 710 74' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M14 12C14 5.3726 19.3726 0 26 0H680C687.732 0 694 6.268 694 14C702.837 14 710 21.1634 710 30V74H0V26C0 18.268 6.268 12 14 12Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 710 74' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M14 12C14 5.3726 19.3726 0 26 0H680C687.732 0 694 6.268 694 14C702.837 14 710 21.1634 710 30V74H0V26C0 18.268 6.268 12 14 12Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.poster[data-style-variant="oriental"] .pkg-dense-head.package-b-header--oriental>div{position:relative;z-index:1;height:74px;background:transparent}
+.poster[data-style-variant="oriental"] .pkg-dense-head .oriental-header-copy{font:500 26px/1 var(--oriental-header-font);color:#fff}
+.poster[data-style-variant="oriental"] .pkg-dense-store-name,.poster[data-style-variant="oriental"] .pkg-dense-benefit__tag,.poster[data-style-variant="oriental"] .pkg-dense-rule__key{font-family:var(--oriental-content-font)}
+.poster[data-style-variant="oriental"] .pkg-dense-benefit__tag{color:var(--oriental-ink,#25150a)}
+.poster[data-style-variant="oriental"] .pkg-dense-entry,.poster[data-style-variant="oriental"] .pkg-dense-benefit__items,.poster[data-style-variant="oriental"] .pkg-dense-rule__value{font-family:"PingFang SC",sans-serif}
+.poster[data-style-variant="oriental"] .pkg-dense-card{overflow:visible;background:transparent}
+.poster[data-style-variant="oriental"] .pkg-dense-body{border-right:2px solid var(--oriental-ink,#25150a);border-bottom:2px solid var(--oriental-ink,#25150a);border-left:2px solid var(--oriental-ink,#25150a);background:var(--pkg-fill,#f7f8f4)}
+.poster[data-style-variant="oriental"] .pkg-dense-right{border-left:2px solid var(--oriental-ink,#25150a)}
+.poster[data-style-variant="oriental"] .pkg-dense-rules{background:transparent}
+.pkg-dense-body{display:grid;grid-template-columns:minmax(0,370fr) minmax(0,360fr);align-items:stretch}
+.pkg-dense-left{display:flex;flex-direction:column}.pkg-dense-right{border-left:1px solid var(--pkg-line);padding:25px 22px 26px;display:flex;align-items:center;min-width:0}
+.pkg-dense-store{flex:1 1 0;padding:22px 18px 22px 36px;display:flex;align-items:center}.pkg-dense-store+.pkg-dense-store{border-top:1px solid var(--pkg-line)}
+.pkg-dense-store-block{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:5px}
+.pkg-dense-store-name{display:block;padding:8px 10px;font:700 25px/1.2 var(--text);color:var(--pkg-ink);background:linear-gradient(90deg,rgba(93,69,62,.20),rgba(93,69,62,.06) 58%,rgba(93,69,62,0))}
+.pkg-dense-entry{padding:0 10px;font:400 23px/1.5 var(--text);color:var(--pkg-body)}
+.pkg-dense-benefits{width:100%;display:flex;flex-direction:column;gap:18px}.pkg-dense-benefit{display:flex;gap:9px;align-items:flex-start;color:var(--pkg-body);font:400 22px/1.5 var(--text)}.pkg-dense-benefit__tag{display:flex;align-items:center;flex-shrink:0;font-weight:400;color:var(--pkg-heading)}.oriental-benefit__label{font:400 26px/1 var(--oriental-content-font)}.pkg-dense-benefit__items{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;font-family:"PingFang SC",sans-serif}
+.oriental-benefit__content{font-family:"PingFang SC",sans-serif}.shared-rule{gap:8px}.shared-rule__key{font-family:var(--oriental-content-font);color:var(--pkg-rule-key-color)}.shared-rule__value{font-family:"PingFang SC",sans-serif}
+.benefit__paren{display:inline-block;white-space:nowrap;color:inherit;font-weight:500}
+.pkg-dense-rules{border-top:1px solid var(--pkg-line);padding:26px 28px 30px;background:linear-gradient(180deg,var(--pkg-fill) 0%,var(--pkg-fill) 55%,rgba(247,248,244,.18) 100%);display:flex;flex-direction:column;gap:12px}.pkg-dense-rule{display:flex;align-items:flex-start;color:var(--pkg-body);font:400 22px/1.5 var(--text)}.pkg-dense-rule__key{flex-shrink:0;font-weight:700;color:var(--pkg-rule-key-color);white-space:nowrap}.pkg-dense-rule__value{flex:1;min-width:0}.pkg-rule-hotel{font-weight:700;color:var(--pkg-rule-key-color)}
+.pkg-dense-head>div,.pkg-dense-left,.pkg-dense-right,.pkg-dense-store,.pkg-dense-store-block{min-width:0}
+.pkg-dense-price-text{font-size:clamp(18px,4.94cqw,36px);flex-wrap:wrap;row-gap:12px}
+.pkg-dense-price-tiers{min-width:0;max-width:100%;flex-wrap:wrap;justify-content:center}
+.pkg-dense-price-tiers>span{white-space:nowrap}
+.pkg-dense-store{padding-left:clamp(8px,4.94cqw,36px);padding-right:clamp(8px,2.47cqw,18px)}
+.pkg-dense-right{padding-left:clamp(8px,3.02cqw,22px);padding-right:clamp(8px,3.02cqw,22px)}
+.pkg-dense-rules{padding-left:clamp(12px,3.84cqw,28px);padding-right:clamp(12px,3.84cqw,28px)}
+.pkg-dense-entry,.pkg-dense-store-name,.pkg-dense-benefit__items,.pkg-dense-rule__value{overflow-wrap:anywhere}
+@media(max-width:789px){.pkg-dense-section{padding-inline:clamp(16px,3.8vw,30px)}}
+.pkg-dense-price-text{flex-wrap:wrap;row-gap:12px;height:auto}
+.pkg-dense-price-tiers{flex:0 1 auto;min-width:0;max-width:100%;flex-wrap:wrap;justify-content:center}
+.pkg-dense-price-tiers>span{white-space:nowrap}
+.pkg-dense-price-text .summary{flex:0 1 max-content;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.pkg-dense-benefit__items>div{display:block;text-align:left}
+.pkg-dense-rules--shared{margin-top:24px;border-top:0}
+</style>
+</head>
+<body>
+<main class="poster" data-style-variant="oriental">
+  <!-- ASSET-SOURCE: assets/package-N-dense-exchange-split.html | reused: external price summary, 370/360 two-column head/body, per-SKU store-room/benefits/rules closure | adapted: complete Oriental N family with canonical header, semantic font roles, theme tokens, text-only benefit category labels, stroke and transparent rules; demo copy is neutral and must be replaced from the current wireframe -->
+  <section class="pkg-dense-section" data-layout="N" data-package-style="oriental" data-package-family="N-oriental" data-package-group="asset-demo">
+    <article class="pkg-dense-group" data-sku-id="demo-standard" data-package-role="price-room">
+      <header class="pkg-dense-price-title"><p class="pkg-dense-price-text"><span class="pkg-dense-price-tiers" data-price-tier="demo-one"><span>1晚699元</span><span>2晚1099元</span></span><span class="summary">2店可选</span></p></header>
+      <div class="pkg-dense-card">
+        <div class="pkg-dense-head package-b-header--oriental" data-oriental-role="header" data-oriental-header-component="canonical-mask-v1"><i class="oriental-header-shape" aria-hidden="true"></i><div><h3 class="oriental-header-copy" data-oriental-role="price-room-copy">门店&amp;房型</h3></div><div><h3 class="oriental-header-copy" data-oriental-role="price-room-copy">权益</h3></div></div>
+        <div class="pkg-dense-body">
+          <div class="pkg-dense-left">
+            <section class="pkg-dense-store" data-inventory-ref="demo-store-a"><div class="pkg-dense-store-block"><h4 class="pkg-dense-store-name" data-oriental-role="price-room-copy">示例甲店</h4><div class="pkg-dense-entry" data-oriental-role="price-room-copy">庭院大床房</div><div class="pkg-dense-entry" data-oriental-role="price-room-copy">景观双床房</div></div></section>
+            <section class="pkg-dense-store" data-inventory-ref="demo-store-b"><div class="pkg-dense-store-block"><h4 class="pkg-dense-store-name" data-oriental-role="price-room-copy">示例乙店</h4><div class="pkg-dense-entry" data-oriental-role="price-room-copy">露台大床房</div><div class="pkg-dense-entry" data-oriental-role="price-room-copy">家庭亲子房</div></div></section>
+          </div>
+          <div class="pkg-dense-right" data-package-role="benefits"><div class="pkg-dense-benefits"><div class="pkg-dense-benefit"><span class="pkg-dense-benefit__tag" data-oriental-role="benefit-tag"><span class="oriental-benefit__label" data-benefit-source-tag="食">食</span></span><div class="pkg-dense-benefit__items oriental-benefit__content" data-oriental-role="benefit-body"><div>示例早餐权益</div><div>示例欢迎礼遇</div></div></div><div class="pkg-dense-benefit"><span class="pkg-dense-benefit__tag" data-oriental-role="benefit-tag"><span class="oriental-benefit__label" data-benefit-source-tag="享">享</span></span><div class="pkg-dense-benefit__items oriental-benefit__content" data-oriental-role="benefit-body"><div>示例体验权益</div><div>示例服务权益</div></div></div></div></div>
+        </div>
+        <div class="pkg-dense-rules" data-package-role="rules"><div class="pkg-dense-rule shared-rule"><span class="pkg-dense-rule__key shared-rule__key" data-oriental-role="rule-key">使用日期：</span><span class="pkg-dense-rule__value shared-rule__value" data-oriental-role="rule-body">按当前项目原文填写</span></div><div class="pkg-dense-rule shared-rule"><span class="pkg-dense-rule__key shared-rule__key" data-oriental-role="rule-key">加价规则：</span><span class="pkg-dense-rule__value shared-rule__value" data-oriental-role="rule-body">按当前项目原文填写</span></div></div>
+      </div>
+    </article>
+  </section>
+</main>
+</body>
+</html>

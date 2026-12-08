@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>楸野田园 · 套餐详情 (Layout B 多行表 + 悦慕山字体)</title>
+<style>
+  /* ============================================================
+     楸野田园 套餐详情 demo (修正版)
+     - 排版/风格 = 楸野田园（多行 1:1 表 / rounded-10 cells / 暖色系）
+     - 字体 = 悦慕山（Songti / ChillDIN / DIN / PingFang）
+     - 字重不擅自加粗（按悦慕山真实 weight 选）
+
+     悦慕山字体真实 weight 约定（不臆造）：
+       Songti Bold = 700
+       ChillDINGothic Bold = 700（数据真实是 Bold）
+       DIN Alternate Bold = 700（数据真实是 Bold）
+       PingFang Semibold = 600（用于 tag / key）
+       PingFang Regular = 400（用于正文）
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+  /* ============ 章节标题 ============ */
+  .section-title{
+    text-align:center;
+    margin-bottom:32px;
+  }
+  .section-title h2{
+    /* 悦慕山字体: Songti SC Bold 44px (= 悦慕山套餐详情同字号) */
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#130808;
+    letter-spacing:0.02em;
+  }
+
+  /* ============ 表格区（楸野田园多行结构）============ */
+  .table{
+    margin:0 35px;
+    width:720px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .row{ display:flex; gap:8px; }
+
+  /* ⭐ 所有 cell 等宽：(720 - 8 gap) / 2 = 356 each */
+
+  /* 表头行 */
+  .row--head{ height:65px; }
+  .cell--price-head, .cell--room-head{
+    background:rgba(255,208,139,0.3);
+    border-radius:10px;
+    width:356px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .cell--price-head h3, .cell--room-head h3{
+    font:700 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    color:#130808;
+  }
+
+  /* 数据行 */
+  .row--data{ height:77px; }
+  /* ⭐ 文字在 cell 内整体居中（justify-content:center）
+     ⭐ 文字本身是左→右阅读（text-align:left，多行换行时也保持左排起步）*/
+  .cell--price, .cell--room{
+    background:#fff8ed;
+    border-radius:10px;
+    width:356px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  /* 价格 (2026-05-22 用户偏好更新):
+     - lab (1晚/元起): PingFang SC Regular 24px 同房型 cell (跟房型同字号同色, 不再 30 大一档)
+     - num (998): DIN Alternate Bold 35px accent 色 (保留之前样式的 accent 突出, 数字 letter-spacing 0.7)
+     - 内容居中 inline-flex flex-end + 字形视觉贴底 (取消旧 min-width + text-align:left 的"内容居左 cell 居中" trick)
+     - HTML 结构: <p><span class="lab">1晚</span><span class="num">998</span><span class="lab">元起</span></p>
+  */
+  .cell--price p{
+    display:inline-flex;
+    align-items:flex-end;
+    gap:6px;
+    font:400 24px/1 "PingFang SC",sans-serif;
+    color:#130808;
+    text-align:center;
+  }
+  .cell--price .lab{
+    display:block;
+    line-height:1;
+  }
+  .cell--price .num{
+    display:block;
+    font:700 35px/.88 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#a8754a;  /* accent 色, 跟图包气质调整 (asset default 暖色) */
+    letter-spacing:0.7px;
+    transform:translateY(1px);
+  }
+
+  /* 房型文字 (跟价格同居中处理, 不再 min-width 左对齐 trick) */
+  .cell--room p{
+    font:400 24px/1.4 "PingFang SC",sans-serif;
+    color:#130808;
+    text-align:center;
+  }
+
+  /* ============ 共享权益 + 规则 联合模块 ============
+     ⭐ combined-block 横向 padding 改为 0
+     权益内容自己加 50 padding；规则 card 撑满 720 与其他 bg 块等宽
+  */
+  .combined-block{
+    margin:24px 35px 0;
+    width:720px;
+    background:linear-gradient(180deg,
+      rgba(252,235,210,0.2)  0%,
+      rgba(255,241,220,0)   100%);
+    border-radius:10px;
+    padding:36px 0 0;        /* ⭐ 横向 padding 0; padding-bottom 0 让 rules 卡贴末缘 (用户 2026-05-22 规定: pkg→公区 100 间距不被内 padding 污染) */
+  }
+
+  /* sub-header "共享权益" */
+  .benefits-header{
+    text-align:center;
+    margin-bottom:32px;
+    padding:0 50px;          /* 权益区自己缩进 */
+  }
+  .benefits-header h3{
+    font:700 32px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#130808;
+  }
+
+  /* 权益条目 */
+  .benefits{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+    padding:0 50px;          /* 权益区自己缩进 */
+  }
+  .benefit{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+    color:#130808;
+    /* PingFang Regular 24px 默认；tag 单独 Semibold */
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    /* PingFang Semibold 600（悦慕山 tag 真实 weight）*/
+    font-weight:600;
+    flex-shrink:0;
+  }
+  .benefit__content{
+    flex:1;
+    min-width:0;
+  }
+  .benefit__content > div + div{
+    margin-top:12px;
+  }
+
+  /* 规则区 (combined-block 内独立 card, 撑满 720 与 .table / .combined-block 同宽 — 用户 2026-05-22 规定)
+     横向 padding 50 与 .benefits 横向 padding 50 对齐, 文字内缘对齐 */
+  .rules{
+    margin-top:36px;
+    background:#fff8ed;
+    border-radius:10px;
+    padding:26px 50px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    color:#130808;
+    /* PingFang Regular 24px（不加粗）*/
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  /* ⭐ 通用 hanging indent：key flex-shrink + value flex:1，wrap 后内容对齐 key 后首字 */
+  .rule{
+    display:flex;
+    align-items:baseline;
+  }
+  .rule__bullet{
+    flex-shrink:0;
+    margin-right:6px;
+  }
+  .rule__key{
+    flex-shrink:0;
+  }
+  .rule__value{
+    flex:1;
+    min-width:0;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- 章节标题 -->
+  <header class="section-title">
+    <h2>套餐详情</h2>
+  </header>
+
+  <!-- 表格区 -->
+  <section class="table" data-package-role="price-room">
+    <div class="row row--head">
+      <div class="cell--price-head"><h3>价格</h3></div>
+      <div class="cell--room-head"><h3>房型</h3></div>
+    </div>
+    <div class="row row--data">
+      <div class="cell--price"><p><span class="lab">1晚</span><span class="num">688</span><span class="lab">元起</span></p></div>
+      <div class="cell--room"><p>田园景观大床房、庭院双床房</p></div>
+    </div>
+    <div class="row row--data">
+      <div class="cell--price"><p><span class="lab">2晚</span><span class="num">1888</span><span class="lab">元起</span></p></div>
+      <div class="cell--room"><p>庭院榻榻米双床房</p></div>
+    </div>
+    <div class="row row--data">
+      <div class="cell--price"><p><span class="lab">2晚</span><span class="num">2998</span><span class="lab">元起</span></p></div>
+      <div class="cell--room"><p>山行轻奢榻榻米双床房</p></div>
+    </div>
+  </section>
+
+  <!-- 权益 + 规则 联合模块 -->
+  <section class="combined-block">
+
+    <header class="benefits-header">
+      <h3>共享权益</h3>
+    </header>
+
+    <div class="benefits" data-package-role="benefits">
+      <div class="benefit">
+        <span class="benefit__tag">【住】</span>
+        <div class="benefit__content">根据购买套餐选择指定房型入住1间1-2晚</div>
+      </div>
+      <div class="benefit">
+        <span class="benefit__tag">【食】</span>
+        <div class="benefit__content">
+          <div>早餐2份/天</div>
+          <div>离店伴手礼（仅2晚套餐享受）</div>
+          <div>双人下午茶与指定小吃一份（仅2998套餐享受）</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rules" data-package-role="rules">
+      <div class="rule">
+        <span class="rule__bullet">●</span>
+        <span class="rule__key">有效使用日期：</span>
+        <span class="rule__value">即日起 - 2026/12/31</span>
+      </div>
+      <div class="rule">
+        <span class="rule__bullet">●</span>
+        <span class="rule__key">加价政策：</span>
+        <span class="rule__value">周末清明端午中秋不加价！</span>
+      </div>
+      <div class="rule">
+        <span class="rule__bullet">●</span>
+        <span class="rule__key">不可用日期：</span>
+        <span class="rule__value">五一 2026/5/1-5/4、国庆 2026/10/1-10/6</span>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

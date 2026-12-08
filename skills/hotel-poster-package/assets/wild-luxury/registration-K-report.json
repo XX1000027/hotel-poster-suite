@@ -1,0 +1,52 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "K",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "登入，",
+  "base_asset": "../package-K-store-benefits-split.html",
+  "scope": "K source-family scope: store/address/room left and shared benefits right. Rules absent in source and preview; do not import another family. Sample copy only.",
+  "rules_state": "absent-in-source",
+  "outer_stroke": "1.5px #344c43 opaque",
+  "inner_dividers": "1px rgba(52,76,67,.3)",
+  "title_owner": "full-poster",
+  "module_title_count": 0,
+  "local_title_css_count": 0,
+  "card_header_preserved": true,
+  "package_role_subtrees_unchanged": true,
+  "resource_paths_checked": true,
+  "preview_render": {
+    "roles": [
+      "price-room",
+      "benefits"
+    ],
+    "overflow": [],
+    "card": 730,
+    "left": 30,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "unloaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "unloaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "ChillDINGothic",
+        "status": "loaded"
+      }
+    ]
+  },
+  "validation_limit": "Preview and asset omit module title. Unused WildFliggy/WildScript fonts are unloaded by design. Used fonts/resources, render and DOM checked; not source-PDF sales validation.",
+  "asset_sha256": "7d042f5c5e841d3e1544d9c3f7dc2655a74748406a7ef96ce41be7de54ff6af5",
+  "css_sha256": "a99564e734b64b4529dfc0f58bdc4e49c13f4b69fd42651840790993e82ef553"
+}

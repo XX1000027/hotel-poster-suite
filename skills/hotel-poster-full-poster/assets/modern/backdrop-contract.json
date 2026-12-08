@@ -1,0 +1,674 @@
+{
+  "version": 1,
+  "source_frame": "1:139",
+  "roles": {
+    "zone1": {
+      "node": "1:193",
+      "source_layers": [
+        {
+          "id": "1:194",
+          "name": "酒店外观-1 1",
+          "type": "RECTANGLE",
+          "x": -177,
+          "y": 0,
+          "width": 1145,
+          "height": 644,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.9999996423721313,
+                  0,
+                  2.7755575615628914e-16
+                ],
+                [
+                  0,
+                  0.7910556793212891,
+                  0.10054632276296616
+                ]
+              ],
+              "imageHash": "4de18206cfb7388f3c3654634ad2ddf3d91730d4"
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        },
+        {
+          "id": "1:195",
+          "name": "Rectangle 58",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": 296,
+          "width": 790,
+          "height": 1112,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "GRADIENT_LINEAR",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "gradientStops": [
+                {
+                  "color": {
+                    "r": 0.9333333373069763,
+                    "g": 0.9372549057006836,
+                    "b": 0.929411768913269,
+                    "a": 0
+                  },
+                  "position": 0.1583811491727829,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.9333333373069763,
+                    "g": 0.9372549057006836,
+                    "b": 0.929411768913269,
+                    "a": 1
+                  },
+                  "position": 0.31132403016090393,
+                  "boundVariables": {}
+                }
+              ],
+              "gradientTransform": [
+                [
+                  -3.0910185522259326e-09,
+                  0.9113875031471252,
+                  0.08861251920461655
+                ],
+                [
+                  -0.9113875031471252,
+                  -2.7235360633426353e-08,
+                  0.9556937217712402
+                ]
+              ]
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        },
+        {
+          "id": "1:196",
+          "name": "Rectangle 60",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": -19,
+          "width": 790,
+          "height": 569,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "GRADIENT_LINEAR",
+              "visible": true,
+              "opacity": 0.5,
+              "blendMode": "NORMAL",
+              "gradientStops": [
+                {
+                  "color": {
+                    "r": 0.6470588445663452,
+                    "g": 0.6470588445663452,
+                    "b": 0.6470588445663452,
+                    "a": 0.46000000834465027
+                  },
+                  "position": 0.11368780583143234,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.5
+                  },
+                  "position": 0.26722124218940735,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.800000011920929
+                  },
+                  "position": 0.4588390588760376,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.699999988079071
+                  },
+                  "position": 0.7787590026855469,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.6482930183410645,
+                    "g": 0.6482930183410645,
+                    "b": 0.6482930183410645,
+                    "a": 0.46000000834465027
+                  },
+                  "position": 0.9509649276733398,
+                  "boundVariables": {}
+                }
+              ],
+              "gradientTransform": [
+                [
+                  -1.0349047130375766e-07,
+                  0.9113875031471252,
+                  0.08861256390810013
+                ],
+                [
+                  -0.91138756275177,
+                  4.2196894867174706e-08,
+                  0.9556937217712402
+                ]
+              ]
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        }
+      ],
+      "foreground_start_px": 463,
+      "display_window_px": [
+        790,
+        644
+      ],
+      "foreground_start_semantics": "reference sample only; follows actual text height and module spacing"
+    },
+    "zone2": {
+      "node": "1:208",
+      "source_layers": [
+        {
+          "id": "1:209",
+          "name": "公区大厅 1",
+          "type": "RECTANGLE",
+          "x": -224,
+          "y": 0,
+          "width": 1238,
+          "height": 697,
+          "opacity": 0.800000011920929,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "FILL",
+              "scalingFactor": 0.5,
+              "rotation": 0,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "imageHash": "b0b5e50501a751abc911bb4c09582256c9f480f2"
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        },
+        {
+          "id": "1:210",
+          "name": "Rectangle 58",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": 315,
+          "width": 790,
+          "height": 1234,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "GRADIENT_LINEAR",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "gradientStops": [
+                {
+                  "color": {
+                    "r": 0.9333333373069763,
+                    "g": 0.9372549057006836,
+                    "b": 0.929411768913269,
+                    "a": 0
+                  },
+                  "position": 0.1583811491727829,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.9333333373069763,
+                    "g": 0.9372549057006836,
+                    "b": 0.929411768913269,
+                    "a": 1
+                  },
+                  "position": 0.31132403016090393,
+                  "boundVariables": {}
+                }
+              ],
+              "gradientTransform": [
+                [
+                  -3.0910185522259326e-09,
+                  0.9113875031471252,
+                  0.08861251920461655
+                ],
+                [
+                  -0.9113875031471252,
+                  -2.7235360633426353e-08,
+                  0.9556937217712402
+                ]
+              ]
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        },
+        {
+          "id": "1:211",
+          "name": "Rectangle 60",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": -19,
+          "width": 790,
+          "height": 559,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "GRADIENT_LINEAR",
+              "visible": true,
+              "opacity": 0.4000000059604645,
+              "blendMode": "NORMAL",
+              "gradientStops": [
+                {
+                  "color": {
+                    "r": 0.6470588445663452,
+                    "g": 0.6470588445663452,
+                    "b": 0.6470588445663452,
+                    "a": 0.36000001430511475
+                  },
+                  "position": 0.11368780583143234,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.4000000059604645
+                  },
+                  "position": 0.2805611193180084,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.800000011920929
+                  },
+                  "position": 0.4858109652996063,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.6000000238418579
+                  },
+                  "position": 0.7787590026855469,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.6482930183410645,
+                    "g": 0.6482930183410645,
+                    "b": 0.6482930183410645,
+                    "a": 0.36163419485092163
+                  },
+                  "position": 0.9509649276733398,
+                  "boundVariables": {}
+                }
+              ],
+              "gradientTransform": [
+                [
+                  -1.0349047130375766e-07,
+                  0.9113875031471252,
+                  0.08861256390810013
+                ],
+                [
+                  -0.91138756275177,
+                  4.2196894867174706e-08,
+                  0.9556937217712402
+                ]
+              ]
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        }
+      ],
+      "foreground_start_px": 483,
+      "display_window_px": [
+        790,
+        697
+      ],
+      "foreground_start_semantics": "reference sample only; follows actual text height and module spacing"
+    },
+    "rooms": {
+      "node": "1:224",
+      "source_layers": [
+        {
+          "id": "1:225",
+          "name": "DSCF8993-1 1",
+          "type": "RECTANGLE",
+          "x": -425,
+          "y": -117,
+          "width": 1283,
+          "height": 763,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "IMAGE",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "scaleMode": "CROP",
+              "scalingFactor": 0.5,
+              "filters": {
+                "exposure": 0,
+                "contrast": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0,
+                "highlights": 0,
+                "shadows": 0
+              },
+              "imageTransform": [
+                [
+                  0.9989283680915833,
+                  0,
+                  0.0005358130438253284
+                ],
+                [
+                  0,
+                  0.8982300758361816,
+                  0.10176990926265717
+                ]
+              ],
+              "imageHash": "d5b72d58f2889a632da86d82fc89d94571daf2b8"
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        },
+        {
+          "id": "1:226",
+          "name": "Rectangle 58",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": 290,
+          "width": 790,
+          "height": 2582,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "GRADIENT_LINEAR",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "gradientStops": [
+                {
+                  "color": {
+                    "r": 0.9215686321258545,
+                    "g": 0.9215686321258545,
+                    "b": 0.9137254953384399,
+                    "a": 0
+                  },
+                  "position": 0.1583811491727829,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.9215686321258545,
+                    "g": 0.9215686321258545,
+                    "b": 0.9137254953384399,
+                    "a": 1
+                  },
+                  "position": 0.20991791784763336,
+                  "boundVariables": {}
+                }
+              ],
+              "gradientTransform": [
+                [
+                  -3.0910185522259326e-09,
+                  0.9113875031471252,
+                  0.08861251920461655
+                ],
+                [
+                  -0.9113875031471252,
+                  -2.7235360633426353e-08,
+                  0.9556937217712402
+                ]
+              ]
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        },
+        {
+          "id": "1:227",
+          "name": "Rectangle 59",
+          "type": "RECTANGLE",
+          "x": 0,
+          "y": -19,
+          "width": 790,
+          "height": 617,
+          "opacity": 1,
+          "fills": [
+            {
+              "type": "GRADIENT_LINEAR",
+              "visible": true,
+              "opacity": 0.4000000059604645,
+              "blendMode": "NORMAL",
+              "gradientStops": [
+                {
+                  "color": {
+                    "r": 0.6470588445663452,
+                    "g": 0.6470588445663452,
+                    "b": 0.6470588445663452,
+                    "a": 0.46000000834465027
+                  },
+                  "position": 0.11368780583143234,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.699999988079071
+                  },
+                  "position": 0.23838865756988525,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.8999999761581421
+                  },
+                  "position": 0.4858109652996063,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.027450980618596077,
+                    "g": 0.027450980618596077,
+                    "b": 0.027450980618596077,
+                    "a": 0.699999988079071
+                  },
+                  "position": 0.7787590026855469,
+                  "boundVariables": {}
+                },
+                {
+                  "color": {
+                    "r": 0.6482930183410645,
+                    "g": 0.6482930183410645,
+                    "b": 0.6482930183410645,
+                    "a": 0.46000000834465027
+                  },
+                  "position": 0.9509649276733398,
+                  "boundVariables": {}
+                }
+              ],
+              "gradientTransform": [
+                [
+                  -1.0349047130375766e-07,
+                  0.9113875031471252,
+                  0.08861256390810013
+                ],
+                [
+                  -0.91138756275177,
+                  4.2196894867174706e-08,
+                  0.9556937217712402
+                ]
+              ]
+            }
+          ],
+          "strokes": [],
+          "strokeWeight": 1,
+          "cornerRadius": 0,
+          "effects": []
+        }
+      ],
+      "foreground_start_px": 503,
+      "display_window_px": [
+        790,
+        646
+      ],
+      "foreground_start_semantics": "reference sample only; follows actual text height and module spacing"
+    }
+  },
+  "composition": "backdrop photo -> ground fade -> darkening -> live title -> live foreground",
+  "size_policy": "Backdrop dimensions stay fixed; module height grows with foreground content. Clip decorative overflow inside backdrop, never text.",
+  "replacement": "Replace each role photo using project source; preserve module-level frame and independently adjust crop with recorded override. Sample images are reference material, not automatic photos for another hotel.",
+  "export_coordinate_policy": "Node export is clipped to the parent frame. Reference PNGs already contain the horizontal crop; display at x=0,y=0,width=790 with their actual PNG height. Original source-layer transform is for uncropped replacement photos only. Never reapply both.",
+  "adaptation_policy": {
+    "reference": "../../references/modern-style.md",
+    "window_basis": "layout-reference-not-forced-fill",
+    "zone1_spacing": {
+      "title_to_address_px": 16,
+      "address_to_content_px": 160,
+      "opener_height": "auto"
+    },
+    "image_fit": "Scale proportionally; preserve identifiable scenery in the composed visible window, including title, gradient and foreground occlusion. Crop tall images rather than lengthening modules. Early fade for short images is conditional on photo-backed text, visible subject and sufficient transition space.",
+    "shade_role": "current_defaults.shade for zone1/zone2/rooms; improve title readability; transparent before ground fade ends",
+    "fade_role": "blend to poster ground before image edge; no visible boundary",
+    "review": "human visual; begin with current_defaults, record photo-specific deviations",
+    "content_visibility_review": "Review original and final composition: recognizable scenery, legible text, natural transition. Human visual judgment, not automatic certification.",
+    "equal_margin_status": "Unresolved referent; do not infer equal title margins, subject centering or symmetrical crop. Preserve confirmed spacing."
+  },
+  "current_defaults": {
+    "scope": "modern zone1, zone2, rooms; not Hero or other styles",
+    "opener_name": {
+      "font_weight": 600,
+      "font_variation_settings": {
+        "wdth": 850,
+        "wght": 600
+      },
+      "font_size_px": 64,
+      "line_height_px": 75
+    },
+    "shade": {
+      "color": "#1E2328",
+      "rgb": [
+        30,
+        35,
+        40
+      ],
+      "angle_deg": 180,
+      "stops": [
+        {
+          "position_percent": 0,
+          "alpha": 0.26
+        },
+        {
+          "position_percent": 40,
+          "alpha": 0.52
+        },
+        {
+          "position_percent": 85,
+          "alpha": 0
+        }
+      ],
+      "layer_opacity": 1,
+      "css_background": "linear-gradient(180deg,rgba(30,35,40,.26) 0%,rgba(30,35,40,.52) 40%,transparent 85%)"
+    },
+    "authority": "用户要求把本次确认的Zone1 opener字重和每个模块垫图灰色渐变更新至对应规范。",
+    "adaptation": "Current shared defaults; record per-photo overrides when needed. source_layers retain original Figma evidence; do not use them as current shade values."
+  },
+  "composition_review_policy": {
+    "reference": "../../references/modern-style.md",
+    "zone2_heading_top_px": 160,
+    "zone2_heading_to_content_px": 180,
+    "english_extra_gap_px": 0,
+    "module_external_gap_px": 80,
+    "foreground_start": "derived from actual heading line boxes, not historical fixed483",
+    "no_crop": "explicit user branch; full rectangular frame, preserve aspect, no overflow clipping; re-evaluate fades against actual image edge",
+    "subject_review": "review final title + shade + fade + foreground together; readable title alone does not pass",
+    "unresolved_conflict": "record separately from reference geometry and PNG technical status",
+    "scope": "normal modern backdrops; Zone1 cutout uses dedicated contract"
+  }
+}

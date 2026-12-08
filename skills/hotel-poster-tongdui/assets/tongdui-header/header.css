@@ -1,0 +1,8 @@
+@font-face{font-family:HYRuiYiSong;src:url("./HYRuiYiSong.ttf") format("truetype");font-weight:400;font-style:normal;font-display:block}
+/* Apply this overlay after atomic assets, only within default Tongdui. */
+[data-tongdui-header="ruiyi-numbered"] .section-title>h2,
+[data-tongdui-header="ruiyi-numbered"] .td-store-header .opener__name{font-family:HYRuiYiSong; font-weight:400;font-synthesis:none}
+.td-store-header{position:relative;width:710px;min-height:200px;box-sizing:border-box;padding:90px 30px 0;text-align:center;isolation:isolate}
+.td-store-header__number{position:absolute;inset:0;width:710px;height:200px;z-index:-1;pointer-events:none}
+.td-store-header .opener__name{margin:0;font-size:46px;line-height:60px;color:var(--td-header-ink,#272323)}
+.td-store-header .heading__addr{margin:13px 0 0;font:300 23px/30px "PingFang SC",sans-serif;color:var(--td-header-address,rgba(0,0,0,.6))}

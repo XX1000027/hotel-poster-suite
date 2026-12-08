@@ -1,0 +1,22 @@
+{
+  "images": [],
+  "overflow": false,
+  "title": "44px",
+  "frames": [
+    {
+      "id": "F1",
+      "width": 710,
+      "padding": "0px"
+    }
+  ],
+  "fonts": [
+    {
+      "family": "WildFliggy",
+      "status": "loaded"
+    },
+    {
+      "family": "WildScript",
+      "status": "loaded"
+    }
+  ]
+}

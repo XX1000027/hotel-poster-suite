@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "entrypoint": "scripts/deliver_poster.cjs",
+  "delivery_report_suffix": ".delivery.json",
+  "ready_field": "deliveryStatus",
+  "ready_value": "ready",
+  "quality_failures": "production-stage",
+  "unsupported_checks": "not-run at export",
+  "diagnostics_block_export": false,
+  "legacy_harness_status_is_diagnostic": true,
+  "candidate_capture_allowed": true,
+  "source_basis": "current rendered HTML",
+  "limitations": [
+    "Export readiness confirms capture integrity, not content correctness or visual approval."
+  ],
+  "tests": "scripts/tests/test_delivery_policy.cjs",
+  "mode": "export-only",
+  "production_checks": "During creation or modification; not repeated on export",
+  "strict_harness": "Only on explicit audit request",
+  "content_contract_required_for_export": false
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>楸野田园 · 房型介绍 (Style B 厚重式 + 内容自适应)</title>
+<style>
+  /* ============================================================
+     楸野田园 房型介绍 demo (Style B 厚重式)
+     线框：figma frame 2:88 (4 rooms)
+     图包：悦慕山图包（替代）
+
+     验证两个独立维度：
+     - Style B 视觉气质（决定字体/装饰）
+       * Section opener: 大背景图 + "宿于楸野" 大字标题 + 装饰线
+       * 房型名 50px Songti / 床型 34px PingFang
+     - 内容自适应（决定布局规模）
+       * 4 个房型（线框给的）
+       * 每房型图片数变化（图包给的）：
+         - Room 1/2: 3 张 → 1 主 + 2 双
+         - Room 3/4: 4 张 → 2 主 + 2 双
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding-top:0;
+  }
+
+  [data-bg]{
+    background-size:cover;
+    background-position:center bottom;
+    background-repeat:no-repeat;
+  }
+
+  /* ============ Section title （跟悦慕山 demo 同款，不加未验证元素）============ */
+  .section-title{
+    text-align:center;
+    padding:48px 40px 0;       /* demo 顶部呼吸 */
+    margin-bottom:32px;        /* 章节标题 → 内容: 32 */
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#3a3a3a;
+    letter-spacing:0.02em;
+  }
+
+  /* ============ 房型 cards 容器 ============ */
+  .rooms{
+    display:flex;
+    flex-direction:column;
+    gap:60px;             /* room → room */
+    padding:0 0 80px;     /* 顶部间距已由 section-title margin-bottom 给 32 */
+  }
+
+  /* ============ 单个 room card ============ */
+  .room{
+    display:flex;
+    flex-direction:column;
+    gap:20px;             /* header → photos */
+  }
+
+  .room__header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;       /* 标准 40 padding（同悦慕山）*/
+    color:#3a3a3a;
+  }
+  .room__name{
+    /* figma 真实值: 32px ChillDINGothic Medium（跟悦慕山一样）
+       bounding box height=50 是 line-height 1.5 算出来的，不是 font-size */
+    font-family:"ChillDINGothic","寒蝉德黑体","Helvetica Neue",Arial,sans-serif;
+    font-size:32px;
+    line-height:1.4;
+    font-weight:500;
+    font-variation-settings:"wght" 500,"wdth" 850;
+    letter-spacing:0.02em;
+    white-space:nowrap;
+  }
+  .room__meta{
+    font:400 22px/1.4 "PingFang SC",sans-serif;
+    white-space:nowrap;
+  }
+
+  .room__photos{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:0 40px;
+  }
+  .poster[data-style-variant="oriental"] .room__header{
+    width:710px;
+    height:72px;
+    margin-left:40px;
+    margin-right:40px;
+    padding:0 22px 0 20px;
+  }
+  .room__main{
+    width:710px;
+    height:400px;
+  }
+  .room__pair{
+    display:flex;
+    gap:12px;
+    height:223px;
+  }
+  .room__pair > div{
+    flex:1 1 0;
+    min-width:0;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- Section title（删除 hero bg + 装饰线，与悦慕山 demo 同款简约） -->
+  <header class="section-title">
+    <h2>宿于楸野</h2>
+  </header>
+
+  <!-- Rooms -->
+  <div class="rooms">
+
+    <!-- Room 1: 3 photos (1 main + 2 paired) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">田园景观大床</h3>
+        <p class="room__meta">1张2.4米特大床｜25m²</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r1-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r1-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r1-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Room 2: 3 photos (1 main + 2 paired) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">庭院双床房</h3>
+        <p class="room__meta">2张1.2米双人床｜25m²</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r2-main.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r2-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r2-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Room 3: 4 photos (2 main + 2 paired) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">庭院榻榻米双床房</h3>
+        <p class="room__meta">2张1.2米双人床｜30m²</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r3-main1.jpg')"></div>
+        <div class="room__main" data-bg style="background-image:url('img/r3-main2.jpg')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r3-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r3-b.png')"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Room 4: 4 photos (2 main + 2 paired) -->
+    <article class="room">
+      <div class="room__header">
+        <h3 class="room__name">山行·轻奢榻榻米双床房</h3>
+        <p class="room__meta">2张1.5米特大床｜75m²</p>
+      </div>
+      <div class="room__photos">
+        <div class="room__main" data-bg style="background-image:url('img/r4-main1.png')"></div>
+        <div class="room__main" data-bg style="background-image:url('img/r4-main2.png')"></div>
+        <div class="room__pair">
+          <div data-bg style="background-image:url('img/r4-a.jpg')"></div>
+          <div data-bg style="background-image:url('img/r4-b.jpg')"></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "policy": "Each owner must execute its own regression commands. File or case-name discovery is not execution evidence. Owner test_*.py files use unittest TestCase or load_tests; standalone main scripts and function tests must be exposed through load_tests, with assertions and nonzero exit status propagated. Missing benchmark source files remain failures, not passes.",
+  "owners": [
+    {
+      "id": "full-poster",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/references/full-poster-contract.json",
+      "commands": [
+        {
+          "id": "full-poster-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "hero",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "hero-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        },
+        {
+          "id": "hero-layout08-browser",
+          "argv": [
+            "node",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-hero/tests/test_layout08.cjs"
+          ],
+          "proof_regex": "passed",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "package-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        },
+        {
+          "id": "package-a-flow-browser",
+          "argv": [
+            "node",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/tests/test_layout_a_flow.cjs"
+          ],
+          "proof_regex": "PASS: generic and Oriental A",
+          "minimum_tests": 1
+        },
+        {
+          "id": "package-c-content-browser",
+          "argv": [
+            "node",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-full-poster/tests/test_package_c_content_fit.cjs"
+          ],
+          "proof_regex": "PASS: natural width",
+          "minimum_tests": 1
+        },
+        {
+          "id": "package-n-flow-browser",
+          "argv": [
+            "node",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/tests/test_n_flow.cjs"
+          ],
+          "proof_regex": "PASS: both N assets",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "public-area",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "public-area-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "zone1",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "zone1-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "zone2",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "zone2-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "rooms",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "rooms-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-rooms/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "notice",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/references/gate-contract.json",
+      "commands": [
+        {
+          "id": "notice-unittest",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-notice/tests",
+            "-p",
+            "test_*.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    },
+    {
+      "id": "tongdui-room-selection",
+      "contract": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-tongdui/references/tongdui-render-contract.json",
+      "commands": [
+        {
+          "id": "tongdui-single-room-inventory",
+          "argv": [
+            "python3",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-tongdui/tests",
+            "-p",
+            "test_single_room_inventory.py"
+          ],
+          "proof_regex": "Ran ([0-9]+) tests?",
+          "minimum_tests": 1
+        }
+      ]
+    }
+  ]
+}

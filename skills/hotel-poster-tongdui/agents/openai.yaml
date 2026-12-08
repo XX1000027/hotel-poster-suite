@@ -1,0 +1,6 @@
+interface:
+  display_name: "酒店通兑完整海报"
+  short_description: "按多店通兑关系编排完整酒店海报并强制校验资产与交付结果"
+  default_prompt: "Use $hotel-poster-tongdui to build a multi-property exchange poster, bind the v1.1 manifest to the full-poster contracts, pass preflight before freeze/render, and pass the Tongdui fail-closed harness."
+policy:
+  allow_implicit_invocation: true

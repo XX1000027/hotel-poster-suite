@@ -1,0 +1,271 @@
+@font-face{font-family:"ChillDINGothic";src:url("./ChillDINGothicVF.ttf") format("truetype");font-style:normal;font-weight:400 700;font-display:block}
+.zone2-demo-page{
+  margin:0;
+  padding:32px 0;
+  background:#f4f1eb;
+  color:#2f261d;
+  font-family:"PingFang SC","Helvetica Neue",Arial,sans-serif;
+}
+
+.zone2-demo-shell{
+  width:790px;
+  margin:0 auto;
+}
+
+.zone2-demo-title{
+  margin:0 0 24px;
+  text-align:center;
+  font-family:"Songti SC","STSong","SimSun",serif;
+  font-size:28px;
+  font-weight:700;
+  letter-spacing:0;
+}
+
+.zone2-frame{
+  width:710px;
+  margin:0 auto;
+}
+
+.facility{
+  width:710px;
+  margin:0 auto;
+}
+
+.facility-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  width:710px;
+}
+
+.facility-grid .cell,
+.frame-photo{
+  position:relative;
+  overflow:hidden;
+  background:#d8d0c5;
+}
+
+.facility-grid .cell img,
+.frame-photo img,
+.f3a img,
+.f3b img,
+.f3c img,
+.f6 img,
+.f8 img,
+.facility-4p1 img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.facility-grid .cell{
+  height:240px;
+}
+
+.zone2-copy{
+  width:540px;
+  margin:28px auto 0;
+  color:#2f261d;
+  font:400 24px/1.6 "PingFang SC","Helvetica Neue",Arial,sans-serif;
+  text-align:center;
+}
+
+.facility-overlay-label{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  padding:14px 12px 12px;
+  background:linear-gradient(180deg,rgba(15,15,15,0),rgba(15,15,15,.62));
+  color:#fff;
+  text-align:center;
+  font-family:"Songti SC","STSongti-SC-Black","STSong",serif;
+  font-size:24px;
+  font-weight:500;
+  letter-spacing:4px;
+}
+
+/* S1 Chill overlay: facility small labels only; never applies to the Zone2 module title. */
+.zone2-label-s1-chill .label{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  padding:28px 8px 12px;
+  background:linear-gradient(180deg,rgba(15,15,15,0),rgba(15,15,15,.62));
+  color:#fff;
+  text-align:center;
+  font-family:"ChillDINGothic","寒蝉德黑体","PingFang SC",sans-serif;
+  font-size:22px;
+  line-height:1;
+  font-weight:500;
+  letter-spacing:4px;
+  white-space:nowrap;
+}
+
+.facility-4p1{
+  width:710px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.facility-4p1 .grid4{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.facility-4p1 .photo{
+  position:relative;
+  height:240px;
+  overflow:hidden;
+}
+
+.facility-4p1 .last .photo{
+  height:320px;
+}
+
+.f3a{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:8px;
+  height:240px;
+}
+
+.f3a .cell,
+.f3b .big,
+.f3b .cell,
+.f3c .top,
+.f3c .cell,
+.f6 .cell,
+.f8 .cell{
+  overflow:hidden;
+}
+
+.f3b{
+  display:grid;
+  grid-template-columns:460px 1fr;
+  gap:8px;
+  height:360px;
+}
+
+.f3b .stack{
+  display:grid;
+  grid-template-rows:1fr 1fr;
+  gap:8px;
+}
+
+.f3c .top{
+  height:320px;
+}
+
+.f3c .bottom{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin-top:8px;
+  height:200px;
+}
+
+.f6{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.f6 .top2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.f6 .top2 .cell{
+  height:250px;
+}
+
+.f6 .bot3{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:12px;
+}
+
+.f6 .bot3 .cell{
+  height:300px;
+}
+
+.f8{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  height:240px;
+}
+
+.facility__label{
+  font-family:"Songti SC","STSongti-SC-Black","STSong",serif;
+  font-size:26px;
+  font-weight:500;
+  letter-spacing:6px;
+  color:#3a2818;
+}
+
+.facility__label--bottom{
+  margin-top:16px;
+  text-align:center;
+}
+
+.facility__label--top{
+  margin-bottom:16px;
+  text-align:left;
+}
+
+.facility__label--quoted::before{
+  content:"「";
+  margin-right:2px;
+  color:#8b6f47;
+}
+
+.facility__label--quoted::after{
+  content:"」";
+  margin-left:2px;
+  color:#8b6f47;
+}
+
+.facility__label--dot::before{
+  content:"·-";
+  margin-right:6px;
+  color:#8b6f47;
+}
+
+.facility__label--bar::before{
+  content:"｜";
+  margin-right:6px;
+  color:#8b6f47;
+}
+
+.tone-warm-a{background:linear-gradient(135deg,#8d6d54,#d3b79a);}
+.tone-warm-b{background:linear-gradient(135deg,#b18965,#ead9c2);}
+.tone-warm-c{background:linear-gradient(135deg,#6f4f3f,#ceb29b);}
+.tone-forest-a{background:linear-gradient(135deg,#4f6a44,#b8cab1);}
+.tone-forest-b{background:linear-gradient(135deg,#6e7a51,#d7dfc3);}
+.tone-forest-c{background:linear-gradient(135deg,#394531,#a5b39c);}
+.tone-blue-a{background:linear-gradient(135deg,#4d6f8e,#d0deea);}
+.tone-blue-b{background:linear-gradient(135deg,#6988a3,#e7f0f6);}
+.tone-blue-c{background:linear-gradient(135deg,#2f4e67,#b4cadb);}
+.tone-neutral-a{background:linear-gradient(135deg,#8f857a,#ebe5dc);}
+.tone-neutral-b{background:linear-gradient(135deg,#b9afa2,#f7f1e8);}
+.tone-neutral-c{background:linear-gradient(135deg,#6f675f,#d7d0c8);}
+
+.placeholder-tag{
+  position:absolute;
+  top:16px;
+  left:16px;
+  padding:5px 10px;
+  border-radius:999px;
+  background:rgba(255,255,255,.72);
+  color:#3a2818;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.5px;
+}

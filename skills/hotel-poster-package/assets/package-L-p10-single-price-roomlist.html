@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=790, initial-scale=1">
+<title>Package Layout L · p10 左价右房型卡</title>
+<style>
+  :root{
+    --heading:#4d4036;
+    --body:#665b51;
+    --muted:#82776d;
+    --accent:#b37a33;
+    --slab-bg:linear-gradient(180deg, rgba(211,191,170,.72) 0%, rgba(232,223,213,.92) 100%);
+    --stroke:rgba(77,64,54,.22);
+    --card:#fff;
+    --p10-ink:#091819;
+    --p10-bg:#fff;
+    --p10-slab-start:#6afbf6;
+    --p10-slab-end:#c9fffd;
+  }
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#ece9e6}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#faf8f5;
+    box-shadow:0 14px 44px rgba(0,0,0,.16);
+    padding:48px 0 80px;
+  }
+  .section-title{
+    text-align:center;
+    margin-bottom:48px;
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Bold","STSong",serif;
+    color:var(--heading);
+  }
+  .section-title__en{
+    margin-top:12px;
+    font:400 22px/1 "Helvetica Neue",Arial,sans-serif;
+    color:#dad3d1;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+
+  .single-price-roomlist{
+    width:710px;
+    height:155px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:202px 486px;
+    column-gap:22px;
+    align-items:stretch;
+    background:var(--p10-bg);
+    border-radius:20px;
+    overflow:hidden;
+  }
+  .single-price-roomlist__price{
+    position:relative;
+    z-index:1;
+    height:155px;
+    min-height:155px;
+    background:linear-gradient(56deg,var(--p10-slab-start) 0%,var(--p10-slab-end) 100%);
+    border:1px solid rgba(255,255,254,.96);
+    border-radius:20px;
+    padding:0;
+  }
+  .single-price-roomlist__nights{
+    position:absolute;
+    top:32px;
+    left:0;
+    right:0;
+    text-align:center;
+    font:500 29px/1 "PingFang SC",sans-serif;
+    color:var(--p10-ink);
+    white-space:nowrap;
+  }
+  .single-price-roomlist__amount{
+    position:absolute;
+    top:78px;
+    left:50%;
+    transform:translateX(-50%);
+    display:inline-flex;
+    align-items:flex-end;
+    justify-content:center;
+    gap:3px;
+    color:var(--p10-ink);
+    white-space:nowrap;
+  }
+  .single-price-roomlist__num{
+    display:block;
+    font:700 46px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:var(--p10-ink);
+    letter-spacing:0;
+  }
+  .single-price-roomlist__unit{
+    display:block;
+    font:500 29px/1 "PingFang SC",sans-serif;
+    color:var(--p10-ink);
+  }
+  .single-price-roomlist__rooms{
+    height:155px;
+    min-height:155px;
+    display:flex;
+    align-items:center;
+    padding:0 0 0 0;
+  }
+  /* PACKAGE-L-ROOM-FIT-035: 28/42 → 26/40 → 24/38; fit width and height, preserve 12px vertical air on each side. */
+  .single-price-roomlist__rooms p{
+    color:var(--p10-ink);
+    font:500 28px/42px "PingFang SC",sans-serif;
+    text-align:left;
+    width:464px;
+    max-width:464px;
+  }
+  .single-price-roomlist__rooms[data-room-fit-size="24"] p{font-size:24px;line-height:38px}
+  .single-price-roomlist__rooms[data-room-fit-size="26"] p{font-size:26px;line-height:40px}
+
+  .combined-block{
+    margin:24px 40px 0;
+    padding:32px 40px 34px;
+    background:linear-gradient(180deg, #fff 35.99%, rgba(255,255,255,.12) 101.72%);
+  }
+  .benefits{
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+  }
+  .benefit{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    color:var(--body);
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    flex-shrink:0;
+    color:var(--heading);
+    font-weight:600;
+  }
+  .benefit__content{
+    flex:1;
+    min-width:0;
+  }
+  .benefit__content > div + div{
+    margin-top:10px;
+  }
+  .rules{
+    margin-top:32px;
+    padding-top:32px;
+    border-top:1px solid rgba(77,64,54,.18);
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    color:var(--heading);
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .rule{
+    display:flex;
+    align-items:baseline;
+  }
+  .rule.rule--stack{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:4px;
+  }
+  .rule__key{
+    flex-shrink:0;
+    color:var(--muted);
+  }
+  .rule__value{
+    flex:1;
+    min-width:0;
+  }
+  .rule__value.rule__value--semicolon-lines{
+    display:flex;
+    flex-direction:column;
+  }
+.single-price-roomlist__rooms [data-room-name]{display:inline-block;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="poster">
+  <header class="section-title">
+    <h2>套餐详情</h2>
+    <div class="section-title__en">PACKAGE DETAILS</div>
+  </header>
+
+  <section class="single-price-roomlist" data-package-role="price-room">
+    <div class="single-price-roomlist__price">
+      <div class="single-price-roomlist__nights">1晚</div>
+      <div class="single-price-roomlist__amount">
+        <span class="single-price-roomlist__num">888</span>
+        <span class="single-price-roomlist__unit">元起</span>
+      </div>
+    </div>
+    <div class="single-price-roomlist__rooms" data-room-fit-mode="edge-balanced" data-room-text-width="464" data-room-side-gap="22">
+      <p><span data-room-name>枕溪庭院大/双床、</span><span data-room-name>园景露台大/双床、</span><span data-room-name>竹影私汤大床房</span></p>
+    </div>
+  </section>
+
+  <section class="combined-block">
+    <div class="benefits" data-package-role="benefits">
+      <div class="benefit">
+        <span class="benefit__tag" data-benefit-source-tag="住">[住]</span>
+        <div class="benefit__content">
+          <div>根据购买套餐选择指定房型入住1间1晚</div>
+        </div>
+      </div>
+      <div class="benefit">
+        <span class="benefit__tag" data-benefit-source-tag="食">[食]</span>
+        <div class="benefit__content">
+          <div>双人早餐</div>
+          <div>欢迎茶点1份</div>
+        </div>
+      </div>
+      <div class="benefit">
+        <span class="benefit__tag" data-benefit-source-tag="享">[享]</span>
+        <div class="benefit__content">
+          <div>特色体验1次</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rules" data-package-role="rules">
+      <div class="rule">
+        <span class="rule__key">有效使用日期：</span>
+        <span class="rule__value">即日起-2026/12/31</span>
+      </div>
+      <div class="rule">
+        <span class="rule__key">加价政策：</span>
+        <span class="rule__value">周末及节假日按门店规则补差</span>
+      </div>
+      <div class="rule rule--stack">
+        <span class="rule__key">赠送免费房券使用规则：</span>
+        <span class="rule__value rule__value--semicolon-lines">
+          <span class="rule__line">房券需在主套餐核销后使用，不可单独兑现；</span>
+          <span class="rule__line">请至少提前3天致电民宿预约，预约结果以门店实际房态为准；</span>
+          <span class="rule__line">不接受现场临时续住，如需连住请提前询问；</span>
+        </span>
+      </div>
+    </div>
+  </section>
+</div>
+<script data-package-l-room-fit src="package-l-room-fit.js"></script></body>
+</html>

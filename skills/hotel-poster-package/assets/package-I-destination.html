@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Package Layout I 变体 — 目的地通兑 门店|套餐内容|加价规则</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e8e8e6}
+body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,sans-serif}
+.poster{width:750px;background:#fafaf8;overflow:hidden}
+
+.section-title{text-align:center;margin-bottom:16px}
+.section-title h2{font:400 50px/1 "houzunsongti","Songti SC","STSongti-SC-Regular",serif;color:#2c2c2c}
+
+.pkg-section{padding:0}
+
+.pkg-section+.pkg-section{margin-top:48px}
+
+/* ── Card: 750px full width, no outer border ── */
+.pkg-card{
+  width:750px;
+  border-radius:0;
+  overflow:hidden;
+}
+.pkg-card+.pkg-card{margin-top:24px}
+
+/* ── Column sub-headers: 门店 | 套餐内容 | 加价规则 ── */
+.pkg-card__col-head{
+  display:flex;height:72px;
+  background:var(--pkg-col-head-bg, #2c2c2c);
+}
+.pkg-card__col-head>div{
+  display:flex;align-items:center;justify-content:center;
+  font:500 28px/1 "PingFang SC",sans-serif;color:#fff;
+}
+.pkg-card__col-head .col-store{width:240px;flex-shrink:0}
+.pkg-card__col-head .col-benefits{width:350px;flex-shrink:0}
+.pkg-card__col-head .col-rules{flex:1}
+
+/* ── Body rows ── */
+.pkg-row{
+  display:flex;align-items:stretch;
+}
+
+/* 奇数行: 白色 (默认) */
+.pkg-body .pkg-row{background:#fff}
+/* 偶数行: 主题色 20% */
+.pkg-body .pkg-row:nth-child(even){background:rgba(108,52,31,0.2)}
+
+/* Store: 240px, left-aligned, bold, · break */
+.pkg-store{
+  width:240px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:flex-start;
+  font:600 26px/1.4 "PingFang SC",sans-serif;color:var(--pkg-heading, #6C341F);
+  text-align:left;padding:12px 16px;
+  border-right:2px solid var(--pkg-divider, #6C341F);
+}
+
+/* Benefits: 350px, grouped by category */
+.pkg-benefits-cell{
+  width:350px;flex-shrink:0;
+  padding:12px 16px;
+  display:flex;flex-direction:column;justify-content:center;gap:4px;
+  border-right:2px solid var(--pkg-divider, #6C341F);
+}
+.benefit-group{
+  display:flex;align-items:flex-start;gap:4px;
+}
+.benefit-group .benefit-tag{font:600 24px/1.5 "PingFang SC",sans-serif;color:#333;flex-shrink:0;width:48px;padding-top:1px}
+.benefit-group .benefit-items{flex:1;min-width:0;display:flex;flex-direction:column}
+.benefit-item{font:400 24px/1.5 "PingFang SC",sans-serif;color:#333}
+
+/* Rules: flex:1, left-aligned */
+.pkg-rules-cell{
+  flex:1;
+  display:flex;align-items:center;justify-content:flex-start;
+  font:400 22px/1.5 "PingFang SC",sans-serif;color:#333;
+  text-align:left;padding:12px 12px;
+}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <section class="pkg-section" data-package-role="price-room">
+    <div class="pkg-card">
+      <div class="pkg-card__col-head">
+        <div class="col-store">门店</div>
+        <div class="col-benefits">套餐内容</div>
+        <div class="col-rules">加价规则</div>
+      </div>
+      <div class="pkg-body">
+
+      <div class="pkg-row">
+        <div class="pkg-store">云上草原·<br>安吉故渊居民宿</div>
+        <div class="pkg-benefits-cell" data-package-role="benefits">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">轩遇大床房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">两份早餐</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">免费停车</div><div class="benefit-item">全屋地暖</div></div></div>
+        </div>
+        <div class="pkg-rules-cell" data-package-role="rules"></div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉一安民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">1号/2号</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">两份早餐</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">免费停车</div></div></div>
+        </div>
+        <div class="pkg-rules-cell"></div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉悦馨谷民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">舒适家庭房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">两份早餐</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">免费停车</div><div class="benefit-item">烧烤炉/烧烤架免费使用</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">周五周六加价100元/间夜</div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉·<br>山野心居民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">青衫烟雨·山景地暖大床房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">早餐2份</div><div class="benefit-item">双人下午茶套餐1份</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">棋牌室/KTV2选1畅玩2小时</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">非暑期（5.18-6.30、9.1-10.30）周五周六加价200元/间夜；暑期（7.1-8.31）周五周六加价400元/间夜</div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉静雅和风民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">云图·星空大床房/天枢·山景大床房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">欢迎水果1份</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">双人花舞江南游览1份</div><div class="benefit-item">管家式服务1份</div><div class="benefit-item">露天电影1份</div><div class="benefit-item">嗨唱KTV1份</div><div class="benefit-item">畅玩麻将机1份</div><div class="benefit-item">开心街机爽玩1份</div><div class="benefit-item">神来之笔台球嘉年华1份</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">暑期（7.1-8.31）加价400元/间夜</div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉林中隐居民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">遥远的山/山中隐居</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">早餐两份</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">ktz欢唱</div><div class="benefit-item">棋牌室使用</div><div class="benefit-item">溯溪工具借用</div><div class="benefit-item">管家服务</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">暑期（7.1-8.31）周日至周四加价480元/间夜，周五周六加价580元/间夜</div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">夏沫山居·<br>极白设计师梦幻亲子野奢林间隐宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">缦夏/夏桐</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">早餐两份</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">ktz欢唱</div><div class="benefit-item">棋牌室使用</div><div class="benefit-item">溯溪工具借用</div><div class="benefit-item">管家服务</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">暑期（7.1-8.31）周日至周四加价280元/间夜，周五周六加价400元/间夜</div>
+      </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="pkg-section">
+    <div class="pkg-card">
+      <div class="pkg-card__col-head">
+        <div class="col-store">门店</div>
+        <div class="col-benefits">套餐内容</div>
+        <div class="col-rules">加价规则</div>
+      </div>
+      <div class="pkg-body">
+
+      <div class="pkg-row">
+        <div class="pkg-store">归莳慢居民宿<br>(安吉余村两山景区店)</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">栖梧·院景舒适大床房/陌野·山景豪华大床房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">早餐四份</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">专属停车场</div><div class="benefit-item">围炉煮茶1份</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">周五周六加价200元/间夜</div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">云上草原·<br>安吉故渊居民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">闻竹大床房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">两份早餐</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">免费停车</div><div class="benefit-item">全屋地暖</div></div></div>
+        </div>
+        <div class="pkg-rules-cell"></div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉悦馨谷民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">舒适家庭房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">两份早餐</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">免费停车</div><div class="benefit-item">烧烤炉/烧烤架免费使用</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">周五周六加价100元/间夜</div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉有初静客栈</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">飞猪林间卧虎藏龙</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">享：</span><div class="benefit-items"><div class="benefit-item">专属停车位</div></div></div>
+        </div>
+        <div class="pkg-rules-cell"></div>
+      </div>
+
+      <div class="pkg-row">
+        <div class="pkg-store">安吉听涧山川设计民宿</div>
+        <div class="pkg-benefits-cell">
+          <div class="benefit-group"><span class="benefit-tag">住：</span><div class="benefit-items"><div class="benefit-item">烟渚大床/双床房</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag">食：</span><div class="benefit-items"><div class="benefit-item">每日2份精选早餐（价值96元）</div><div class="benefit-item">草坪露营观景双人下午茶套餐（价值118元）</div><div class="benefit-item">初春滋补晚安饮品（价值76元）</div><div class="benefit-item">+免费停车</div></div></div>
+          <div class="benefit-group"><span class="benefit-tag" data-benefit-source-tag="游,享,赠">享：</span><div class="benefit-items"><div class="benefit-item">竹林氧吧登山徒步</div><div class="benefit-item">汉服体验（价值99元）</div><div class="benefit-item">皮划艇体验（价值99元）</div><div class="benefit-item">动物喂养（价值58元）</div><div class="benefit-item">灯光秀打卡</div><div class="benefit-item">湖泊垂钓（渔具需自带，价值280元）</div><div class="benefit-item">私人管家服务</div><div class="benefit-item">听涧特色伴手礼（价值38元）</div></div></div>
+        </div>
+        <div class="pkg-rules-cell">非暑期（5.18-6.30、9.1-10.31）周五周六加价200元/间夜；暑期（7.1-8.31）周日至周四加价200元/间夜，周五周六加价400元/间夜</div>
+      </div>
+
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

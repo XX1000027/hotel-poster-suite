@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "policy_name": "hotel-poster-asset-first",
+  "theme_adaptable_properties": [
+    "color",
+    "background",
+    "background-color",
+    "background-image",
+    "border-color",
+    "outline-color",
+    "box-shadow",
+    "text-shadow",
+    "filter",
+    "fill",
+    "stroke"
+  ],
+  "protected_style_families": [
+    "display and layout mode",
+    "width and height",
+    "grid and flex relationships",
+    "gap, margin and padding",
+    "font family, size, weight and line-height",
+    "border width, style and radius",
+    "positioning, overflow and transform"
+  ],
+  "rules": [
+    "Every rendered hotel-poster module must be declared in a frozen asset plan before HTML is written. On refreeze, render_revision preserves the last render-requirements timestamp only when the requirements digest is unchanged. The digest excludes only freeze bookkeeping, top-level content source/user_updates/user_revision metadata and module provenance labels; effective content, source literals, layouts, permissions, assets and image inputs remain protected. Legacy plans without a digest retain the strict frozen_at_ns check; metadata-only refreeze never bypasses final content, style or PNG validation. Regression: tests/test_render_revision.py.",
+    "Every plan entry must point to an existing file inside a hotel-poster skill assets directory.",
+    "ASSET-SOURCE comments are trace evidence only; the harness verifies classes, DOM chains and the complete CSS selector closure of every reused class, including descendants and pseudo-elements.",
+    "Theme colors may change without an override unless the plan marks a selector/property in locked_css_properties. For background/background-image values, gradient angles, layer count, function type, stop count and stop positions are structural; only color tokens may map to the theme. Geometry, typography, spacing and information relationships may not change unless the plan contains a property-level override whose source is user-current-turn or full-poster-contract.",
+    "The default hero topbar address is an exception to theme adaptation: color stays opaque #fff, opacity stays 1, and text-shadow/filter stay none.",
+    "When a hero_prompt_contract is present, the prompt must forbid location/address overlays and a single highlight must be explicitly ordered between title and price.",
+    "A Touring-generated Hero must include a passed version 2 hero_touring_run evidence block; its run, report and selected output hashes are frozen, independently revalidated, and the final HTML must reference that exact selected output.",
+    "The final PNG may be delivered only after poster_asset_harness.py validate exits with status 0."
+  ]
+}

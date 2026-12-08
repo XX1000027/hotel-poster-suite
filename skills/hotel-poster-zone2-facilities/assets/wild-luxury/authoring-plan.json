@@ -1,0 +1,12 @@
+{
+  "module": "zone2",
+  "mode": "native-asset-layout-preview",
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/assets/f1-s1-chill-overlay.html",
+  "stylesheet": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone2-facilities/assets/zone2-layouts.css",
+  "layout": "F1",
+  "label_style": "s1-chill",
+  "preserved": "Exact entire article DOM including original four placeholders/labels; original layout CSS unchanged.",
+  "adaptation": "Preview shell and shared wild-luxury module heading only.",
+  "content": "Asset demo labels/colored placeholders, not hotel facts; no production photo assignment.",
+  "registration": "pending-review"
+}

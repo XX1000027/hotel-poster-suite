@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>从来漫·hero demo (Layout B 「」brackets 左上式)</title>
+<style>
+  /* ============================================================
+     Hero Layout B (从来漫式) — 「」brackets 品牌左上 + 价格紧邻 + 旋转地点右上 + 3 tags 底部
+     来源：figma 1R10JyyxblWkRoTnX95oN9 / node 227:3247
+
+     真实 token (cite get_design_context)：
+     - 标题: Inter Regular 110px #fffadc 包裹「」
+     - 价格 lab "1晚/元起": Inter Regular 34px #fffadc
+     - 价格 num "799": FliggyFont Bold 40px #fffadc
+     - 价格背景小色块: 红橙图形 (此处用 CSS 笔触渐变近似)
+     - 顶部右侧地点: Inter Regular 25px #fffadc 旋转 18deg + 装饰形状
+     - 3 tags:
+       - 外括号 ( ): Inter Regular 32px #fff9d8
+       - 中文 CN: Inter 28px #fffadc
+       - 英文 EN: PilGi Regular 32px #ff7736 (橙)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:1064px;
+    background:#19090a;overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:1064px;
+    background-image:url('img/conglaiman-bg.png');
+    background-size:cover;
+    background-position:center;
+  }
+
+  /* 顶部右侧：地点水平放置（不旋转）*/
+  /* 顶右地点统一模板 (cite hero SKILL § 2.8, 2026-05-25 用户规定)
+     替代旧 .hero__topbar/.hero__location/.hero__location__shape (菱形装饰已去除) */
+  .hero__loc{
+    position:absolute;
+    top:36px;right:56px;
+    color:#fff;
+    font:500 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* 「从来漫」 标题 — 居中 */
+  .hero__title{
+    position:absolute;
+    top:130px;left:50%;
+    transform:translateX(-50%);
+    color:#fffadc;
+    font:400 110px/1 "Songti SC","STSongti-SC-Regular","STSong",serif;
+    letter-spacing:0.02em;
+    text-shadow:0 4px 8px rgba(0,0,0,0.4);
+    z-index:2;
+    white-space:nowrap;
+  }
+
+  /* 价格条紧贴标题下方（也居中）*/
+  .hero__price{
+    position:absolute;
+    top:286px;left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    align-items:flex-end;
+    color:#fffadc;
+    z-index:2;
+    white-space:nowrap;
+  }
+  .hero__price .lab{
+    font:400 34px/1 "PingFang SC",sans-serif;
+  }
+  .hero__price .num-wrap{
+    position:relative;
+    margin:0 14px;                    /* ⭐ 字体（lab）与数字间距加大 */
+    display:inline-flex;
+    align-items:center;
+  }
+  /* ⭐ 红橙矩形色块（无圆角，四边一致超出）*/
+  .hero__price .num-wrap::before{
+    content:"";
+    position:absolute;
+    inset:-4px;                        /* ⭐ 四边一致 -4px 超出 */
+    background:linear-gradient(90deg,#ff7a3a 0%,#ff4800 100%);
+    border-radius:0;                   /* ⭐ 无圆角 */
+    z-index:0;
+  }
+  .hero__price .num{
+    font:700 40px/1 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#fffadc;
+    position:relative;
+    z-index:1;
+  }
+
+  /* 底部 3 tags（EN 右对齐 / CN 包裹圆括号）*/
+  .hero__tags{
+    position:absolute;
+    top:814px;left:0;right:0;
+    display:flex;
+    justify-content:space-between;
+    padding:0 50px;
+    color:#fffadc;
+    z-index:2;
+  }
+  .hero__tag{
+    display:flex;
+    flex-direction:column;
+  }
+  /* ⭐ 英文右对齐（口号配套 EN 居右）+ 与 CN 间距收紧 */
+  .hero__tag .en{
+    text-align:right;
+    font:400 32px/1 "PilGi","Brush Script MT","Lucida Handwriting",cursive;
+    color:#ff7736;
+    margin-bottom:0;                  /* ⭐ EN 与 CN 间距收紧到 0 */
+    letter-spacing:0.02em;
+  }
+  /* ⭐ 括号与 CN 文字 inline 对齐（同 line-box）*/
+  .hero__tag .cn-line{
+    display:inline-flex;
+    align-items:baseline;
+    gap:4px;
+    color:#fffadc;
+    white-space:nowrap;
+  }
+  .hero__tag .cn-line .bracket{
+    font:400 32px/1 "PingFang SC",sans-serif;
+    color:#fff9d8;
+  }
+  .hero__tag .cn-line .cn{
+    font:400 28px/1 "PingFang SC",sans-serif;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout B：从来漫式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+
+    <!-- 顶右地点（水平放置）-->
+    <div class="hero__loc">「丽江·白沙古镇」</div>
+
+    <!-- 「从来漫」标题 居中 -->
+    <h1 class="hero__title">「从来漫」</h1>
+
+    <!-- 价格条 -->
+    <div class="hero__price">
+      <span class="lab">1晚</span>
+      <span class="num-wrap"><span class="num">799</span></span>
+      <span class="lab">元起</span>
+    </div>
+
+    <!-- 底部 3 tags -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="en">Relax</div>
+        <div class="cn-line">
+          <span class="bracket">(</span>
+          <span class="cn">古道闲栖</span>
+          <span class="bracket">)</span>
+        </div>
+      </div>
+      <div class="hero__tag">
+        <div class="en">New</div>
+        <div class="cn-line">
+          <span class="bracket">(</span>
+          <span class="cn">新店开业</span>
+          <span class="bracket">)</span>
+        </div>
+      </div>
+      <div class="hero__tag">
+        <div class="en">View</div>
+        <div class="cn-line">
+          <span class="bracket">(</span>
+          <span class="cn">纳西遗韵</span>
+          <span class="bracket">)</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

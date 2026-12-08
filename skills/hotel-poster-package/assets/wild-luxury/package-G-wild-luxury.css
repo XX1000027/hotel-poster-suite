@@ -1,0 +1,14 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+html,body{background:#dce5d8}.poster{box-shadow:none}.card{background:#fffbf2}
+.room-row,.room-row__price,.benefits{color:#344c43}.room-row__price .num{font-family:'DIN Alternate',sans-serif;color:#8fcb45}
+.divider{border-color:rgba(52,76,67,.3)}
+.benefit__tag{font:400 28px/36px WildSemi,sans-serif;color:#8fcb45}.benefit__tag .accent{font:400 28px/36px WildJun,sans-serif;color:#032c13;margin:0}
+.rules{color:#032c13;font:400 25px/35px 'PingFang SC',sans-serif}.rule__key{font:27px/35px WildJun,sans-serif;color:#032c13}.rule__value{font-weight:400;color:#032c13}
+
+/* Align benefit copy with the room names and rules above/below. */
+.benefit{flex-direction:column;align-items:flex-start;gap:12px}
+.benefit__items{width:100%}
+
+/* WildSemi opening bracket has a 0.61em left sidebearing. Align its ink edge to the body copy. */
+.benefit__tag{margin-left:-.61em}

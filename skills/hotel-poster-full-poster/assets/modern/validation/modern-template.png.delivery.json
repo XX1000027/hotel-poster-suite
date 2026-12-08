@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "deliveryStatus": "ready",
+  "quality": {
+    "errors": [],
+    "checks": [
+      "poster geometry",
+      "image elements loaded; background resources also checked by capture",
+      "confirmed contract prices present (not a fresh PDF interpretation)",
+      "visible text container overflow"
+    ],
+    "manualReview": [],
+    "mode": "single",
+    "stores": [],
+    "status": "passed"
+  },
+  "diagnostics": {
+    "status": "previous-report-available",
+    "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/harness-report.json",
+    "blocksExport": false,
+    "note": "Historical diagnostics; not represented as current validation."
+  },
+  "html": {
+    "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/index.html",
+    "sha256": "e952eaa2737e76ca014f43c18f53b19490acf70814b7a252a903a51adafa741a"
+  },
+  "png": {
+    "path": "/__HOTEL_POSTER_SUITE__/home/Downloads/现代模板登记/modern-template.png",
+    "width": 790,
+    "height": 6869,
+    "sha256": "41d4393c739b07c6b9a6a1c2694c34fa64cc8ddf2fbf3ad619eb2a6e80c9e824"
+  }
+}

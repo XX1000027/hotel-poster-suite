@@ -1,0 +1,12 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+html,body{background:#dce5d8}.poster{box-shadow:none;--heading:#032c13;--body:#344c43;--muted:#032c13;--p10-ink:#344c43;--p10-bg:#fffbf2;--p10-slab-start:#2b4248;--p10-slab-end:rgba(43,66,72,.65)}
+
+.single-price-roomlist__nights,.single-price-roomlist__unit{color:#fff}.single-price-roomlist__num{color:#8fcb45}.single-price-roomlist__price{border-color:rgba(52,76,67,.3)}
+.combined-block{background:linear-gradient(180deg,#fffbf2 35.99%,rgba(255,251,242,.12) 101.72%)}
+.benefit__tag{font:400 28px/36px WildSemi,sans-serif;color:#8fcb45;white-space:nowrap}.benefit__tag .accent{font:400 28px/36px WildJun,sans-serif;color:#032c13}
+.rules{border-color:rgba(52,76,67,.3);font:400 25px/35px 'PingFang SC',sans-serif;color:#032c13}.rule__key{font:27px/35px WildJun,sans-serif}.rule__value{font-weight:400}
+
+/* Keep category at its existing inset; align copy below to the opening bracket ink. */
+.benefit{flex-direction:column;align-items:flex-start;gap:12px}
+.benefit__content{width:100%;padding-left:17.08px}

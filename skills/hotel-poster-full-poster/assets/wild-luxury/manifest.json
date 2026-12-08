@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "style": "wild-luxury",
+  "name": "度假风",
+  "scope": "single-store-and-tongdui-theme",
+  "theme_component": "theme.css",
+  "module_title": {
+    "status": "implemented",
+    "component": "theme.css",
+    "selector": ".section-title[data-module-title]",
+    "excludes": [
+      "zone1-opener"
+    ],
+    "decoration_layer": "below-title-copy"
+  },
+  "reference": "../../references/wild-luxury-style.md",
+  "source": {
+    "fileKey": "WZK9K1obCTXOFz8b5nHnVJ",
+    "nodeId": "3:2",
+    "preview": "figma-reference.png"
+  },
+  "modules": {
+    "package": {
+      "skill": "hotel-poster-package",
+      "nodeId": "3:3",
+      "status": "registered-family-available",
+      "registered_layouts": [
+        "H-STORE-HEADER",
+        "B",
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "J",
+        "L",
+        "M",
+        "N",
+        "K"
+      ],
+      "manifest": "../../../hotel-poster-package/assets/wild-luxury/manifest.json",
+      "registered_branches": {
+        "H": [
+          "single-store",
+          "multi-store"
+        ],
+        "N": [
+          "single-store",
+          "multi-store"
+        ]
+      }
+    },
+    "zone1": {
+      "skill": "hotel-poster-zone1-narrative",
+      "nodeId": "3:78",
+      "status": "registered-style-overlay",
+      "manifest": "../../../hotel-poster-zone1-narrative/assets/wild-luxury/manifest.json",
+      "confirmed_s1_layouts": [
+        "double-stack"
+      ],
+      "layout_policy": "existing per-section routing; S1 independent copy and fixed art/card decoration"
+    },
+    "zone2": {
+      "skill": "hotel-poster-zone2-facilities",
+      "nodeId": null,
+      "status": "registered-style-adaptation",
+      "note": "Figma未包含Zone2；原生F1+S1与统一野奢模块标题已确认登记，其它组合按需适配。",
+      "manifest": "../../../hotel-poster-zone2-facilities/assets/wild-luxury/manifest.json",
+      "registered_combinations": [
+        "F1+s1-chill"
+      ]
+    },
+    "rooms": {
+      "skill": "hotel-poster-rooms",
+      "nodeId": "3:112",
+      "status": "registered-style-overlay",
+      "manifest": "../../../hotel-poster-rooms/assets/wild-luxury/manifest.json",
+      "render_verified_layouts": [
+        "single",
+        "pair",
+        "main-plus-pair"
+      ]
+    },
+    "notice": {
+      "skill": "hotel-poster-notice",
+      "nodeId": "3:141",
+      "status": "registered-style-overlay",
+      "manifest": "../../../hotel-poster-notice/assets/wild-luxury/manifest.json"
+    },
+    "hero": {
+      "skill": "hotel-poster-hero",
+      "status": "use-existing-hero-routing",
+      "note": "No dedicated wild-luxury Hero approved. Reuse existing Hero routing and policies; theme coordination does not authorize a new layout."
+    }
+  },
+  "background_source": {
+    "file": "figma-background-fill.json",
+    "nodeId": "3:2",
+    "direction": "top-to-bottom",
+    "status": "implemented-shared-theme"
+  },
+  "completion_scope": "Registered single-store modules and H/N multi-store package branches; Tongdui wild theme profile implemented. Real poster source and composition validation remain project-specific.",
+  "tongdui": {
+    "skill": "hotel-poster-tongdui",
+    "theme_profile": "wild-luxury",
+    "status": "theme-contract-and-browser-regression-implemented",
+    "validation_scope": "theme/typography/component integration; full production source/manifest checks still required",
+    "regression": "../../../hotel-poster-tongdui/tests/test_wild_luxury_theme.py"
+  },
+  "aliases": [
+    "度假风",
+    "度假风格",
+    "野奢",
+    "野奢风",
+    "野奢风格"
+  ],
+  "variants": {
+    "winter": {
+      "name": "度假风·冬季",
+      "manifest": "variants/winter/manifest.json",
+      "stylesheet": "variants/winter/theme.css",
+      "reference": "variants/winter/approved-reference.png",
+      "aliases": [
+        "度假风冬季版",
+        "冬季度假风",
+        "雪季度假风"
+      ],
+      "status": "user-approved-theme-overlay"
+    },
+    "spring": {
+      "name": "度假风·春季",
+      "status": "existing-default-theme-renamed",
+      "manifest": "variants/spring/manifest.json",
+      "stylesheet": "theme.css",
+      "aliases": [
+        "度假风春季版",
+        "春季度假风",
+        "春季度假",
+        "度假风",
+        "度假风格"
+      ],
+      "note": "原有度假风样式，不改变颜色、字体、布局或默认调用行为。"
+    }
+  },
+  "default_variant": "spring",
+  "seasonal_variants": [
+    "spring",
+    "winter"
+  ]
+}

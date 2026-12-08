@@ -1,0 +1,75 @@
+{
+  "status": "registered-user-confirmed",
+  "layout": "C",
+  "style": "wild-luxury",
+  "user_visual_approval": true,
+  "quote": "现在没问题了，登记为变体",
+  "base_asset": "../package-C-feizhu.html",
+  "scope": "Complete C family: left room/price sections and right shared benefits; outside rules. Sample content only.",
+  "validation": {
+    "roles": [
+      "price-room",
+      "benefits",
+      "rules"
+    ],
+    "overflow": [],
+    "card": 730,
+    "left": 295,
+    "fonts": [
+      {
+        "name": "WildFliggy",
+        "status": "loaded"
+      },
+      {
+        "name": "WildScript",
+        "status": "loaded"
+      },
+      {
+        "name": "WildJun",
+        "status": "loaded"
+      },
+      {
+        "name": "WildSemi",
+        "status": "loaded"
+      },
+      {
+        "name": "WildChill",
+        "status": "loaded"
+      }
+    ]
+  },
+  "resource_paths_checked": true,
+  "asset_sha256": "365968572df679dc6d6548736314134ced6143f5520cb6ddde90299058cf5984",
+  "css_sha256": "9065ff8bb352e2af63caa552778878600f5cd7ecbc4eb576ecadf4506d845781",
+  "room_name_gradient": {
+    "rgb": [
+      191,
+      198,
+      200
+    ],
+    "stops": [
+      [
+        0,
+        0.85
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "text": "#2b4248"
+  },
+  "validation_limit": "Template resource and render checks; not source-PDF sales-content validation.",
+  "header_font_size": 34,
+  "title_ownership_correction": {
+    "owner": "full-poster",
+    "module_title_removed": true,
+    "package_role_subtrees_unchanged": true,
+    "prior_render_scope": "Previous screenshot includes preview-shell title; retained as historical visual evidence, not a new render.",
+    "css_braces_balanced": true
+  }
+}

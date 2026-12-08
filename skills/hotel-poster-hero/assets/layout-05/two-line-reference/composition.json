@@ -1,0 +1,112 @@
+{
+  "scope": "confirmed-visual-reference; not a registered freeze variant",
+  "coordinate_space": {
+    "width": 750,
+    "height": 937,
+    "display_width": 790,
+    "scale": 1.0533333333333332
+  },
+  "topbar_display_px": {
+    "top": 36,
+    "left": 40,
+    "right": 40,
+    "logo_height": 36,
+    "address_font": "400 28px/1 PingFang SC",
+    "address_color": "#fff"
+  },
+  "title": {
+    "main_baseline_y": 195,
+    "main_font": "HeroFliggy bold; runtime fits from100 to max width650",
+    "main_one_line": true,
+    "secondary_center_x": 375,
+    "secondary_baseline_y": 289,
+    "secondary_size": 68,
+    "secondary_letter_spacing": 3,
+    "fill": "#FFFCDF → #FFFFFF",
+    "secondary_shadow": {
+      "blur": 6,
+      "dx": 2,
+      "dy": 2,
+      "color": "#1B2623",
+      "opacity": 0.3,
+      "region": [
+        "-40%",
+        "-60%",
+        "180%",
+        "240%"
+      ]
+    }
+  },
+  "price": {
+    "wrapper_translate_y": 50,
+    "runtime_translate_y": 266,
+    "effective_origin_y": 316,
+    "number_size": 44,
+    "side_size": 30,
+    "color": "#FDFF6B",
+    "gap": 3,
+    "band": {
+      "color": "#e8e0d9",
+      "stop_offsets": [
+        0,
+        0.65,
+        1
+      ],
+      "stop_opacities": [
+        0.6,
+        0.4,
+        0
+      ],
+      "padding_x": 12,
+      "y": 6,
+      "height": 48
+    }
+  },
+  "curve": {
+    "source": "../hero-layout-05.html#路径",
+    "d_sha256": "5be2f365f1bded45e2dd0da5a825f95f1a3982e94e06043832389613f2fe0243",
+    "change": "translation only; append translate(0,30) to original transform",
+    "width": 6,
+    "color": "same as price number #FDFF6B",
+    "stop_offsets": [
+      0,
+      0.396302083,
+      0.560784805,
+      0.883220986,
+      1
+    ],
+    "stop_opacities": [
+      0,
+      1,
+      1,
+      0.501309279,
+      0
+    ]
+  },
+  "photo_example": {
+    "x": 0,
+    "y": -143,
+    "width": 810,
+    "height": 1080,
+    "source": "sky-outpaint.png",
+    "real_outpaint": true,
+    "subject_head_y_approx": 448,
+    "person_axis_x_approx": 375
+  },
+  "highlights": {
+    "outer_translate": [
+      74,
+      829
+    ],
+    "chinese_size": 30,
+    "english_size": 13,
+    "english_opacity": 0.6,
+    "ink_gap": 10,
+    "layout": "three columns; shared runtime measures centers"
+  },
+  "validation_status": {
+    "visual": "user-confirmed",
+    "freeze_integration": "not-supported-yet for mixed Latin/Han titles",
+    "not_a_hard_rule": true
+  }
+}

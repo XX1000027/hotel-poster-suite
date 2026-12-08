@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Hero Topbar - 小猪民宿 Logo + 地址</title>
+<style>
+.hero{position:relative}
+.hero--topbar-scrim::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:112px;
+  z-index:4;
+  pointer-events:none;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--hero-title-color,#1d2945) 46%,transparent) 0%,color-mix(in srgb,var(--hero-title-color,#1d2945) 20%,transparent) 58%,transparent 100%);
+}
+.hero__top{
+  position:absolute;
+  top:36px;
+  left:40px;
+  right:40px;
+  z-index:5;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.hero__logo{
+  display:block;
+  width:auto;
+  height:36px;
+  filter:none;
+  box-shadow:none;
+}
+.hero__addr{
+  color:#fff;
+  opacity:1;
+  text-shadow:none;
+  filter:none;
+  font:400 28px/1 "PingFang SC",sans-serif;
+  white-space:nowrap;
+}
+.hero__top--logo-only{justify-content:flex-end}
+</style>
+</head>
+<body>
+<section class="hero">
+  <!-- ASSET-SOURCE: hotel-poster-hero/assets/hero-topbar-pig-logo.html | reused: hero__top,hero__logo,hero__addr | adapted: address text -->
+  <div class="hero__top">
+    <img class="hero__logo" src="img/logo.png" alt="小猪民宿">
+    <div class="hero__addr">浙江·嵊州</div>
+  </div>
+</section>
+</body>
+</html>

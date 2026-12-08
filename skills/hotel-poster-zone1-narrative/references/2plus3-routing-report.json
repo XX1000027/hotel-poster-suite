@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "routing": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/references/canonical-asset-routing.json",
+  "registry": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-public-area/assets/public-area-photo-layout-registry.json",
+  "checks": [
+    {
+      "registry_id": "single-full",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-single-landscape.html",
+      "identity": {
+        "data-zone1-layout": "single-full"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "double-stack",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-double-landscape-stack.html",
+      "identity": {
+        "data-zone1-layout": "double-stack"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "layout-1l2s1l",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-four-landscape-1l2s1l.html",
+      "identity": {
+        "data-zone1-layout": "layout-1l2s1l"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "top1-bottom2",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-top1-bottom2.html",
+      "identity": {
+        "data-zone1-layout": "top1-bottom2"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "top2-bottom1",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-top2-bottom1.html",
+      "identity": {
+        "data-zone1-layout": "top2-bottom1"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "layout-triple",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-triple-portrait.html",
+      "identity": {
+        "data-zone1-layout": "layout-triple"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "landscape-plus-triple-portrait",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-landscape-plus-triple-portrait.html",
+      "identity": {
+        "data-zone1-recipe": "landscape-plus-triple-portrait"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "split3",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-split3.html",
+      "identity": {
+        "data-zone1-layout": "layout-split3"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "style5-1p1l-embedded-copy",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-style5-embedded-copy.html",
+      "identity": {
+        "data-zone1-layout": "style5-1p1l-embedded-copy"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "style5-1p1l-embedded-copy-mirror",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-style5-embedded-copy-mirror.html",
+      "identity": {
+        "data-zone1-layout": "style5-1p1l-embedded-copy-mirror"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "layout-5mosaic-3p2l",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-5mosaic-mixed-orientation.html",
+      "identity": {
+        "data-zone1-layout": "layout-5mosaic-3p2l"
+      },
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "registry_id": "overlap-two-plus-three",
+      "asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-zone1-narrative/assets/zone1-overlap-two-plus-three.html",
+      "identity": {
+        "data-zone1-layout": "overlap-two-plus-three"
+      },
+      "status": "passed",
+      "errors": []
+    }
+  ],
+  "errors": []
+}

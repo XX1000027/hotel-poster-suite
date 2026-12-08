@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>zone1 文段 asset: 居中式 (Frame 71)</title>
+<style>
+  /* ============================================================
+     Zone1 文段原子: 居中式 (cite Frame 71, figma 570:61)
+     适用: 禅意/自然/安静主题，标题+body 居中排列
+
+     规范:
+     - 标题: Songti SC Medium 32px, 居中, white-space:nowrap
+       (不允许换行，字多缩字号: 32→28→24)
+     - body: PingFang SC Regular 24px/1.6, 居中, 固定宽 540px
+     - 间距: 标题→body 16px
+     - 颜色: 跟图包气质 (暖棕 #3a2818 / 冷蓝 #1d2945 / 中性 #3a3a3a 等)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#e8e8e6}
+  body{display:flex;justify-content:center;padding:24px 0;font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif}
+  .poster{width:790px;background:#fafaf8;box-shadow:0 12px 48px rgba(0,0,0,.18);overflow:hidden}
+  .gongqu{padding:0 40px}
+
+  /* 居中式文段 */
+  .sec-center{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+  .sec-center .title{font:500 32px/1 "Songti SC","STSongti-SC-Black",serif;color:#3a2818;white-space:nowrap}
+  .sec-center .body{font:400 24px/1.6 "PingFang SC",sans-serif;color:#3a2818;width:540px}
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <section class="gongqu">
+
+    <div class="sec-center">
+      <div class="title">自然之境·雪山的寂静之悦</div>
+      <div class="body">ANANDA尊重土地的记忆，融合当地藏传哲学或山地文明的智慧。从建筑采用的天然石材，到以唐卡纹样为灵感的室内细节</div>
+    </div>
+
+  </section>
+</div>
+
+</body>
+</html>

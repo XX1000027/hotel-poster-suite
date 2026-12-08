@@ -1,0 +1,27 @@
+/* 度假风·冬季：load after complete base module assets. Color-only overlay. */
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .section-title[data-module-title]>h2{color:#29475b}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .wild-title-accent{border-color:#7ca9c7}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .section-title[data-module-title]>.section-title__en{color:#687f90}
+.poster[data-style-variant="wild-luxury"][data-season="winter"]{--wild-poster-background:linear-gradient(180deg,#f1f6fa 17.662221%,#e8f0f6 23.796344%,#f1f6fa 100%)}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .pkg-block__card{border-color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .pkg-block__header{background:linear-gradient(90deg,#304e64 30.753%,rgba(48,78,100,.70))}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .pkg-block__price-bar{background:#ffffff}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] :is(.price-row,.benefit){color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .price-row .num{color:#7ca9c7}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .price-row .sep{color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .benefit__tag{color:#7ca9c7}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .benefit__word{color:#29475b}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .rules{color:#29475b;border-color:rgba(52,78,97,.3)}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .public-section[data-zone1-style="wild-luxury"] .opener__name{color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .public-section[data-zone1-style="wild-luxury"] .opener__address{color:#687f90}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .public-section[data-zone1-style="wild-luxury"] .wild-card{background:#ffffff}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .public-section[data-zone1-style="wild-luxury"] .sec-center .body{color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .public-section[data-zone1-style="wild-luxury"] .sec-center .body::before{border-color:#7ca9c7}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .public-section[data-zone1-style="wild-luxury"] .grp .right .body{color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] :is(.pa-style5__body,.grp .right .body,.grp-mirror .left .body)::before{border-color:#7ca9c7}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .room__header{background:linear-gradient(90deg,#304e64 30.753%,rgba(48,78,100,.70))}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .notice-list .item{color:#29475b}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .zone2-copy{color:#344e61}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .hero08{--hero08-ground:#f1f6fa;--hero08-top-scrim:0;--hero08-title-scrim:0;--hero08-highlight-scrim:0;--hero08-location-bg:linear-gradient(90deg,#29475b,#486b86);--hero08-price-bg:linear-gradient(90deg,#b98649,#d8b17b)}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .hero08 .hero08__fade{background:linear-gradient(180deg,rgba(241,246,250,0) 68%,rgba(241,246,250,.70) 81%,#f1f6fa 96%)}
+.poster[data-style-variant="wild-luxury"][data-season="winter"] .hero08 .hero08__highlights{color:#29475b}

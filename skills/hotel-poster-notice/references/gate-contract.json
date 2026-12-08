@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "skill": "hotel-poster-notice",
+  "rules": [
+    {
+      "id": "NOTICE-ASSET-001",
+      "level": "hard",
+      "checker": ["asset-harness"],
+      "description": "Selected notice asset DOM and protected CSS are frozen."
+    },
+    {
+      "id": "NOTICE-HANGING-INDENT-002",
+      "level": "hard",
+      "checker": ["render-validator"],
+      "description": "Notice rows use baseline-aligned flex hanging indentation.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".notice-list .item",
+        "styles": {
+          "display": "flex",
+          "align-items": "baseline"
+        }
+      }
+    },
+    {
+      "id": "NOTICE-TAG-SHRINK-003",
+      "level": "hard",
+      "checker": ["render-validator"],
+      "description": "Notice labels do not shrink.",
+      "assert": {
+        "type": "computed-style",
+        "selector": ".notice-list .tag",
+        "styles": {
+          "flex-shrink": "0"
+        }
+      }
+    },
+    {
+      "id": "NOTICE-STRUCTURE-CLOSED-004",
+      "level": "hard",
+      "checker": ["render-validator", "regression"],
+      "regression_cases": [
+        "notice-structure-pass",
+        "notice-footer-mark-fail"
+      ],
+      "description": "Notice allows only the standard module title and notice list as direct children; ad-hoc footer marks, signatures and extra copy are forbidden.",
+      "assert": {
+        "type": "module-direct-children-closed",
+        "selector": ".notice-section",
+        "allowed_direct_children": [
+          "[data-module-title=\"notice\"]",
+          ".notice-list"
+        ]
+      }
+    },
+    {
+      "id": "NOTICE-REQUIRED-REFUND-TAIL-005",
+      "level": "hard",
+      "checker": ["render-validator", "regression", "module-validator"],
+      "regression_cases": [
+        "notice-refund-tail-pass",
+        "notice-refund-tail-missing-fail",
+        "notice-refund-tail-not-last-fail",
+        "test_notice_ascii_pass_and_fullwidth_fail_in_both_styles",
+        "test_parser_uses_existing_contract_sentence",
+        "test_parser_normalizes_without_duplicating_refund",
+        "test_parser_defaults_and_preserves_other_source_copy",
+        "test_parser_preserves_additional_refund_information",
+        "test_refund_render_pass_and_fail_in_both_styles",
+        "test_required_default_provenance_pass_and_fail_in_both_styles"
+      ],
+      "description": "Every purchase-notice list ends with the mandatory refund rule using ASCII parentheses in both styles. The parser and module validator read required_content from this assertion. Normalize source round parentheses before checking or appending the default sentence, preserving extra source information and avoiding duplicate fixed sentences; final-output validation remains strict. Freeze records this rule in notice.required_default_rules; existing provenance checks resolve this same sentence only inside Notice content, require the whole sentence, and keep additional copy bound to Notice source_literals without relabeling defaults as PDF copy.",
+      "assert": {
+        "type": "notice-required-refund-tail",
+        "selector": ".notice-list",
+        "item_selector": ":scope > .item",
+        "tag_selector": ".tag",
+        "content_selector": ".content",
+        "required_tag": "【退改规则】",
+        "required_content": "本套餐支持有效期内未预约使用随时退，过期自动退；一经预约或部分预约即视为核销，将不退不改，敬请合理安排您的出行时间(其他具体套餐预约规则详见底部购买须知)"
+      },
+      "consistency": {
+        "documentation": [{"path": "SKILL.md", "contains": ["required_default_rules", "不冒充 PDF 原文"]}],
+        "validator": [
+          {"kind": "asset-harness", "path": "../hotel-poster-full-poster/scripts/poster_asset_harness.py", "contains": ["bind_required_notice_default(plan)"]},
+          {"kind": "integrity-validator", "path": "../hotel-poster-full-poster/scripts/validate_integrity_contract.py", "contains": ["def required_default_copy", "default_indices"]},
+          {"kind": "render-validator", "path": "../hotel-poster-full-poster/scripts/poster_render_validator.py", "contains": ["notice_required_default", "const defaultMatch", "notice-required-refund-tail"]},
+          {"kind": "module-validator", "path": "../../hooks/poster-module-validator.py", "contains": ["NOTICE-REQUIRED-REFUND-TAIL-005"]}
+        ],
+        "regression": {"path": "../hotel-poster-full-poster/tests/test_module_copy_contract.py", "cases": ["test_required_default_provenance_pass_and_fail_in_both_styles"]},
+        "assets": {"glob": "assets/notice-yuemushan.html", "module": "notice"}
+      }
+    },
+    {
+      "id": "NOTICE-ORIENTAL-REFERENCE-006",
+      "level": "hard",
+      "checker": ["asset-harness", "render-validator"],
+      "description": "Oriental notice modules declare the canonical reference asset, retain PingFang copy, and compute labels to #88716A and body copy to #5D453E.",
+      "assert": {
+        "type": "oriental-notice-reference",
+        "selector": "[data-oriental-notice-asset=\"reference-v1\"]",
+        "required": false
+      }
+    }
+  ]
+}

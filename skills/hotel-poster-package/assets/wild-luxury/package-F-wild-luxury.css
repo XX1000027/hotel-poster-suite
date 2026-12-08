@@ -1,0 +1,9 @@
+@font-face{font-family:WildJun;src:url('authoring-reference/fonts/FZJunHJW_Cu.TTF')}
+@font-face{font-family:WildSemi;src:url('authoring-reference/fonts/AlibabaPuHuiTi-2-75-SemiBold.ttf')}
+@font-face{font-family:WildChill;src:url('authoring-reference/fonts/ChillDINGothicVF.ttf');font-weight:100 900}
+html,body{background:#dce5d8}.poster{box-shadow:none}
+.tier{border-color:#344c43}.tier__header{background:linear-gradient(90deg,#2b4248 30.753%,rgba(43,66,72,.65))}
+.tier__price .lab{font-family:WildChill,sans-serif}.tier__price .num{color:#8fcb45}
+.tier__body{background:#fffbf2}.tier__row,.benefit{color:#344c43}
+.benefit__tag{font:400 26px/36px WildSemi,sans-serif;color:#8fcb45;white-space:nowrap}.benefit__tag .accent{font-family:WildJun,sans-serif;color:#032c13}
+.pkg__divider{border-color:rgba(52,76,67,.3)}.rules{color:#032c13;font:400 25px/35px 'PingFang SC',sans-serif}.rule__key{font:27px/35px WildJun,sans-serif;color:#032c13}.rule__value{color:#032c13;font-weight:400}

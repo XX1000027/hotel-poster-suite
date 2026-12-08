@@ -1,0 +1,33 @@
+{
+  "roles": [
+    "price-room",
+    "price-room",
+    "benefits",
+    "rules"
+  ],
+  "overflow": [],
+  "card": 710,
+  "moduleTitles": 0,
+  "fonts": [
+    {
+      "name": "WildFliggy",
+      "status": "unloaded"
+    },
+    {
+      "name": "WildScript",
+      "status": "unloaded"
+    },
+    {
+      "name": "WildJun",
+      "status": "loaded"
+    },
+    {
+      "name": "WildSemi",
+      "status": "loaded"
+    },
+    {
+      "name": "ChillDINGothic",
+      "status": "loaded"
+    }
+  ]
+}

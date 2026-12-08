@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "notice-oriental-reference-v1",
+  "kind": "style-reference",
+  "base_layout_policy": "retain-selected-notice-layout",
+  "reference": "notice-reference.html",
+  "required_components": [
+    "hotel-poster-full-poster/assets/oriental-theme.css",
+    "hotel-poster-full-poster/assets/oriental-module-title-accent.css"
+  ],
+  "locked_roles": {
+    "module_title": "canonical-oriental-title-with-accent",
+    "notice_label": "#88716A PingFang SC",
+    "notice_body": "#5D453E PingFang SC",
+    "row_relation": "baseline flex hanging indent"
+  },
+  "preserve_from_base_layout": ["item-order", "required-refund-tail", "copy", "spacing"]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "registered-user-approved",
+  "scope": "F1+s1-chill native layout with shared wild-luxury title and poster background",
+  "source_asset_sha256": "80f7cd6bf7a2fcab4562fb81e23c6cd644b8ee69ec005108f31dbaf914a9e51b",
+  "source_css_sha256": "1f1ffc04046b391e612b7518da2c0edbfb0f7ca89538b41e8bf924a113444d33",
+  "checks": {
+    "article_dom": "identical-to-native-asset",
+    "layout_css": "unmodified-native-file-reference",
+    "module_validator": "passed-on-approved-desktop-preview",
+    "render": "render-report.json"
+  },
+  "limits": [
+    "Native colored placeholders, no real-photo crop verification.",
+    "ChillDINGothic font stack remains native; actual fallback may be PingFang SC if font unavailable.",
+    "Other layouts are not marked verified."
+  ]
+}

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>野奢 Layout C · 双列纵分（样式预览）</title>
+<style>
+  
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;
+  }
+
+  
+  .title{
+    text-align:center;
+    margin-bottom:56px;
+  }
+  .title h2{
+    font:600 40px/1 "PingFang SC",sans-serif;
+    color:#000;
+  }
+
+  
+  .card{
+    margin:0 30px;
+    width:730px;
+    background:#fdfaef;        
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+  }
+
+  
+  .card__head{
+    height:78px;
+    background:#a8d8e5;
+    display:flex;
+  }
+  .card__head > div:first-child{
+    flex:0 0 295px;             
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .card__head > div:last-child{
+    flex:1;                     
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-left:1px solid rgba(255,255,255,0.6);
+  }
+  .card__head h3{
+    font:600 30px/1 "PingFang SC",sans-serif;
+    color:#fff;
+  }
+
+  
+  .card__body{
+    display:flex;
+    min-height:545px;
+  }
+  .card__body > .left{
+    flex:0 0 295px;       
+    display:flex;
+    flex-direction:column;
+  }
+  .card__body > .right{
+    flex:1;
+    border-left:1px solid rgba(0,0,0,0.1);
+    padding:32px 36px;
+    
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+  }
+  
+  .right__content{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  
+  .room-section{
+    flex:1 1 0;
+    padding:20px 0;
+    display:flex;
+    justify-content:center;          
+    align-items:center;
+  }
+  .room-section + .room-section{
+    border-top:1px solid rgba(0,0,0,0.12);
+  }
+  
+  .room-block{
+    display:inline-flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:16px;
+  }
+  .room-name{
+    display:block;
+    font:600 30px/1 "PingFang SC",sans-serif;
+    color:#151515;
+    background:linear-gradient(to right,
+      rgba(189,230,245,0.85) 0%,
+      rgba(189,230,245,0.5)  50%,
+      rgba(189,230,245,0)    100%);
+    padding:10px 14px;
+    
+  }
+  .price-row{
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;          
+    gap:2px;
+    color:#151515;
+  }
+  .price-row .lab{
+    display:block;
+    font:400 26px/1 "PingFang SC",sans-serif;
+  }
+  .price-row .num{
+    
+    display:block;
+    font:700 42px/.88 "Fliggy Sans 102","PingFang SC","Helvetica Neue",sans-serif;
+    color:#f78c34;
+    transform:translateY(1px);
+  }
+
+  
+  .benefits{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+  }
+  .benefit{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    color:#151515;
+    font:400 26px/1.2 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    font-weight:600;
+    flex-shrink:0;
+  }
+  .benefit__items{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    flex:1;
+    min-width:0;
+  }
+  .note{
+    margin-top:24px;
+    font:400 22px/1.2 "PingFang SC",sans-serif;
+    color:rgba(0,0,0,0.6);
+    width:383px;
+  }
+
+  
+  .rules{
+    margin:32px 0 0 56px;
+    color:#151515;
+    font:400 26px/1.2 "PingFang SC",sans-serif;     
+  }
+  .rule + .rule{margin-top:12px;}
+  .rule{
+    display:flex;
+    align-items:flex-start;
+  }
+  .rule__key{
+    opacity:0.7;                  
+    flex-shrink:0;
+  }
+  .rule__value{
+    
+  }
+  .rule__value-multiline{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .rule__value-multiline > div{
+    line-height:1.4;              
+  }
+</style>
+<link href="../../../hotel-poster-full-poster/assets/wild-luxury/theme.css" rel="stylesheet"/><link href="package-C-wild-luxury.css" rel="stylesheet"/></head>
+<body>
+<div class="poster" data-style-variant="wild-luxury"><section class="package-section" data-benefits-state="present" data-layout="C" data-package-family="C-wild-luxury" data-package-group="sample-C" data-package-style="wild-luxury" data-rules-state="present">
+<!-- 章节标题 -->
+
+<!-- 卡片 -->
+<div class="card">
+<div class="card__head">
+<div><h3>房型&amp;价格</h3></div>
+<div><h3>权益</h3></div>
+</div>
+<div class="card__body" data-package-role="price-room">
+<!-- 左列：房型&价格 -->
+<div class="left">
+<div class="room-section">
+<div class="room-block">
+<span class="room-name">漪然大床房</span>
+<div class="price-row">
+<span class="lab">1晚</span>
+<span class="num">1588</span>
+<span class="lab">元起</span>
+</div>
+<div class="price-row">
+<span class="lab">2晚</span>
+<span class="num">2888</span>
+<span class="lab">元起</span>
+</div>
+</div>
+</div>
+<div class="room-section">
+<div class="room-block">
+<span class="room-name">观源双床房</span>
+<div class="price-row">
+<span class="lab">1晚</span>
+<span class="num">2588</span>
+<span class="lab">元起</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 右列：权益（内容居中放置在 cell）-->
+<div class="right">
+<div class="right__content">
+<div class="benefits" data-package-role="benefits">
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">住</span>」</span>
+<div class="benefit__items">
+<p>选择指定房型入住1间1/2晚</p>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">食</span>」</span>
+<div class="benefit__items">
+<p>次日双人特色早餐</p>
+<p>入住欢迎茶/糕点1次</p>
+<p>欢迎水果1次</p>
+<p>免费迷你吧1次</p>
+<p>也宋双人鸡尾酒品鉴1份</p>
+</div>
+</div>
+<div class="benefit">
+<span class="benefit__tag">「<span class="benefit__word">享</span>」</span>
+<div class="benefit__items">
+<p>世遗景点-开元寺导览</p>
+<p>也宋限定款文创1份</p>
+<p>非遗手作体验1份</p>
+</div>
+</div>
+</div>
+<p class="note">注：以上活动具体开放及日程安排，以酒店每日安排为准，敬请提前1天预约。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 规则区 -->
+<div class="rules" data-package-role="rules">
+<div class="rule">
+<span class="rule__key">有效使用日期：</span>
+<span class="rule__value">即日起 - 2026/9/29</span>
+</div>
+<div class="rule">
+<span class="rule__key">加价政策：</span>
+<div class="rule__value-multiline">
+<div class="rule__value">周末不加价；</div>
+<div>端午6/18-6/20、中秋9/24-9/26 漪然大床房在线补差1000元/间夜；</div>
+<div>观源双床房在线补差1500元/间夜。</div>
+</div>
+</div>
+</div>
+</section></div>
+</body>
+</html>

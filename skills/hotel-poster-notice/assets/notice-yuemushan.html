@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>悦慕山 · 购买须知</title>
+<style>
+  /* ============================================================
+     悦慕山 购买须知 demo
+     线框：海螺沟悦慕山.xlsx row 87
+     图包：无图（纯文字模块）
+
+     核心两条规则（来自 SKILL.md hotel-poster-notice）：
+     1. 【XX】小标题加粗 (Semibold 600)
+     2. hanging indent: 用 flex baseline 实现，第二行与首字对齐
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0 0;       /* 顶部呼吸（demo 模拟前面有内容衔接）*/
+  }
+
+  /* ============ 章节标题 (44px Songti Bold 居中) ============ */
+  .section-title{
+    text-align:center;
+    margin-bottom:48px;       /* 跟 full-poster section title 统一 */
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#3a3a3a;
+    letter-spacing:0.02em;
+  }
+
+  /* ============ 列表容器 ============ */
+  .notice-section{
+    padding:0 40px 84px;
+  }
+  .notice-list{
+    display:flex;
+    flex-direction:column;
+    gap:12px;                 /* 列表项之间 12 */
+    padding:0;
+  }
+
+  /* ============ 单条须知（hanging indent 核心） ============ */
+  .item{
+    display:flex;             /* 把 tag 与 content 排一行 */
+    align-items:baseline;     /* 基线对齐 */
+    gap:0;                    /* tag 直接贴 content */
+    color:#3a3a3a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .item .tag{
+    font-weight:600;          /* ⭐ 规则 1：【XX】Semibold */
+    flex-shrink:0;            /* 不让 tag 被挤压 */
+    white-space:nowrap;       /* 不让【XX】标签折行 */
+  }
+  .item .content{
+    flex:1;                   /* ⭐ 规则 2：占余下宽度，自动换行 hanging indent */
+    min-width:0;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <section class="notice-section">
+    <header class="section-title">
+      <h2>购买须知</h2>
+    </header>
+
+    <div class="notice-list">
+      <div class="item">
+        <span class="tag">【入住人数】</span>
+        <span class="content">可入住2大，至多加2位儿童(12岁以下)</span>
+      </div>
+      <div class="item">
+        <span class="tag">【加床政策】</span>
+        <span class="content">不可以加床；</span>
+      </div>
+      <div class="item">
+        <span class="tag">【宠物规则】</span>
+        <span class="content">不可携带宠物</span>
+      </div>
+      <div class="item">
+        <span class="tag">【门店联系电话】</span>
+        <span class="content">15281597878</span>
+      </div>
+      <div class="item">
+        <span class="tag">【礼遇使用规则】</span>
+        <span class="content">未使用套餐礼遇不可折现，本套餐不可与其他优惠同时享用，套餐内容仅限在当次入住期间用；</span>
+      </div>
+      <div class="item">
+        <span class="tag">【退改规则】</span>
+        <span class="content">本套餐支持有效期内未预约使用随时退，过期自动退；一经预约或部分预约即视为核销，将不退不改，敬请合理安排您的出行时间(其他具体套餐预约规则详见底部购买须知)</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>

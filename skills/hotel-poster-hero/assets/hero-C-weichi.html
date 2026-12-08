@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>未迟·山下四时·hero demo (Layout C 居中蓝标题 + cyan sweep)</title>
+<style>
+  /* ============================================================
+     Hero Layout C (未迟·山下四时式) — 巨字蓝标题 + cyan 笔触贯穿背景 + 价格描边块
+     来源：figma 1R10JyyxblWkRoTnX95oN9 / node 227:2851
+
+     真实 token (cite get_design_context)：
+     - 标题: FliggyFont Bold 100px #4a60b2 (蓝) 居中（背景已含 cyan 笔触）
+     - 价格 lab "1-2晚/元起": ChillDINGothic Medium 30px #fffde8 cream
+     - 价格 num "888": ChillDINGothic Bold 44px #6bfff9 cyan
+     - 价格背景: 半透白 pill rect (mix-blend-multiply)
+     - 顶右地点: 30px ChillDINGothic SemiBold #fffde8 + pin 图标
+     - 3 tags:
+       - * 装饰: Inter Regular 80px #01dbd4 cyan
+       - （CN）: ChillDINGothic SemiBold 30px #fffde8
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    overflow:hidden;
+  }
+
+  /* ============== HERO ============== */
+  .hero{
+    position:relative;
+    width:790px;height:960px;
+    background:#1d2945;overflow:hidden;
+  }
+  .hero__bg{
+    position:absolute;left:0;top:0;
+    width:790px;height:960px;
+    background-image:url('img/weichi-bg.png');
+    background-size:cover;
+    background-position:center;
+  }
+
+  /* 顶右地点：📍 广东·惠州 */
+  /* 顶右地点统一模板 (cite hero SKILL § 2.8, 2026-05-25 用户规定)
+     替代旧 .hero__topbar/.hero__location/.hero__location__pin (pin 装饰已去除, ChillDINGothic → PingFang) */
+  .hero__loc{
+    position:absolute;
+    top:36px;right:56px;
+    color:#fff;
+    font:500 28px/1 "PingFang SC",sans-serif;
+    white-space:nowrap;
+    text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    z-index:2;
+  }
+
+  /* 标题 — 居中巨字（纯蓝，无描边）*/
+  .hero__title{
+    position:absolute;
+    top:130px;left:50%;
+    transform:translateX(-50%);
+    color:#4a60b2;
+    font:900 100px/1.4 "FliggyFont","Songti SC","STSong",serif;
+    letter-spacing:0.02em;
+    z-index:2;
+    white-space:nowrap;
+  }
+
+  /* 价格条：figma 真实渐变（中央深 #09190B / 两端透明，opacity 0.9, mix-blend multiply）*/
+  .hero__price{
+    position:absolute;
+    top:289px;left:50%;
+    transform:translateX(-50%);
+    width:394px;
+    height:52px;
+    display:flex;
+    align-items:center;                  /* ⭐ 数字 + 文字垂直居中 */
+    justify-content:center;
+    gap:12px;
+    background:linear-gradient(to right,
+      rgba(9,25,11,0)   0%,
+      rgba(9,25,11,0.9) 29.18%,
+      rgba(9,25,11,0.9) 69.30%,
+      rgba(9,25,11,0)   100%);
+    mix-blend-mode:multiply;
+    color:#fffde8;
+    z-index:2;
+    white-space:nowrap;
+  }
+  /* 文字独立 layer，避免 mix-blend-mode 影响 */
+  .hero__price-text{
+    position:absolute;
+    top:289px;left:50%;
+    transform:translateX(-50%);
+    width:394px;
+    height:52px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    z-index:3;
+    color:#fffde8;
+    white-space:nowrap;
+  }
+  .hero__price-text .lab{
+    font:500 30px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+  }
+  .hero__price-text .num{
+    font:700 44px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    color:#6bfff9;
+  }
+
+  /* 底部 3 tags：仅（CN）*/
+  .hero__tags{
+    position:absolute;
+    top:830px;left:0;right:0;
+    display:flex;
+    justify-content:space-between;
+    padding:0 88px;
+    z-index:2;
+  }
+  .hero__tag{
+    text-align:center;
+  }
+  .hero__tag .cn{
+    font:600 30px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    color:#fffde8;
+    letter-spacing:0.02em;
+    white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- HERO Layout C：未迟·山下四时式 -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+
+    <!-- 顶右地点 (统一 hero__loc 模板, cite SKILL § 2.8) -->
+    <div class="hero__loc">「广东·惠州」</div>
+
+    <!-- 巨字蓝标题 -->
+    <h1 class="hero__title">未迟·山下四时</h1>
+
+    <!-- 价格条：背景渐变 + 文字独立 layer（避免 mix-blend 影响文字）-->
+    <div class="hero__price"></div>
+    <div class="hero__price-text">
+      <span class="lab">1-2晚</span>
+      <span class="num">888</span>
+      <span class="lab">元起</span>
+    </div>
+
+    <!-- 底部 3 tags -->
+    <div class="hero__tags">
+      <div class="hero__tag">
+        <div class="cn">（未迟品牌）</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（房型任选）</div>
+      </div>
+      <div class="hero__tag">
+        <div class="cn">（岭南文化）</div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>

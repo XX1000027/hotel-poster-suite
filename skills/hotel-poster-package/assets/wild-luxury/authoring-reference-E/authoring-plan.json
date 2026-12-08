@@ -1,0 +1,42 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "E",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790649701598019000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-E-shanxuepan.html",
+  "sha256": "9a2c57f84ab824d5720865feedb2a6c917dfc8a3aa5967ba9eacbaf022f382cf",
+  "request": "下一个",
+  "content": "Original E sample copy; not verified sales policy",
+  "preserve": [
+    "710px tiers gap24;78px two-price header",
+    "tier body padding24px16px andgap16",
+    "tier name decorative fading lines",
+    "vertical benefits list; category anditem gaps retained",
+    "gradient benefit carrier andtransparent rules; complete E family"
+  ],
+  "overrides": {
+    "theme": "shared wild title/background; dark header; green price; cream body andgradient benefits; green brackets anddark26px categories; rule key27/35 andbody25/35"
+  },
+  "registration": "registered-user-confirmed",
+  "user_amendments": {
+    "price_number_offset": {
+      "quote": "所有的价格数字上移1px",
+      "selector": ".tier__price .num",
+      "from": "translateY(1px)",
+      "to": "translateY(0px)"
+    },
+    "benefit_body_alignment": {
+      "quote": "和「 对齐",
+      "selector": ".benefit__items",
+      "padding-left": "15.86px",
+      "anchor": "opening corner bracket visible left edge measured with actualBoundingBoxLeft"
+    }
+  },
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-E-wild-luxury.html",
+  "confirmation": "现在进行登记",
+  "latest_confirmation": {
+    "quote": "现在可以进行登入了",
+    "scope": "E benefit body aligned with opening corner bracket visible left edge; padding-left15.86px"
+  }
+}

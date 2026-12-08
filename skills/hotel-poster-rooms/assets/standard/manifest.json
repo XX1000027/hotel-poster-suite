@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "rooms-standard-v1",
+  "kind": "canonical-asset-family",
+  "reference": "rooms-standard.html",
+  "content_root": ".rooms",
+  "module_title_owner": "hotel-poster-full-poster",
+  "supported_photo_counts": [1, 2, 3],
+  "layout_routes": {
+    "1": "single",
+    "2": "stack",
+    "3": "main-plus-pair"
+  },
+  "layout_dom_contracts": {
+    "stack": {
+      "main_count": 0,
+      "pair_count": 0,
+      "stack_count": 1,
+      "image_roles": ["stack", "stack"],
+      "pair_image_indices": []
+    },
+    "single": {
+      "main_count": 1,
+      "pair_count": 0,
+      "image_roles": ["main"],
+      "pair_image_indices": []
+    },
+    "pair": {
+      "main_count": 0,
+      "pair_count": 1,
+      "image_roles": ["pair", "pair"],
+      "pair_image_indices": [0, 1]
+    },
+    "main-plus-pair": {
+      "main_count": 1,
+      "pair_count": 1,
+      "image_roles": ["main", "pair", "pair"],
+      "pair_image_indices": [1, 2]
+    }
+  },
+  "optional_components": [
+    {
+      "id": "long-parenthetical-meta",
+      "path": "../room-meta-long-parenthetical.html",
+      "use_when": "rendered single-line room meta collides with the room name or exceeds the header boundary"
+    }
+  ],
+  "conditional_layout_routes": {
+    "pair": {"photo_count": 2, "requires": "explicit-user-pair", "image_width_px": 349, "image_height_px": 223, "gap_px": 12}
+  },
+  "pair_policy": {
+    "layout": "side-by-side",
+    "allowed_orientation": "landscape",
+    "gap_px": 12,
+    "landscape_height_px": 223
+  },
+  "unsupported_photo_counts": "reject",
+  "module_tail_padding_px": 0
+}

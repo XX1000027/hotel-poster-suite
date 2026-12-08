@@ -1,0 +1,23 @@
+{
+  "kind": "new-family-authoring-preview",
+  "layout": "F",
+  "style": "wild-luxury",
+  "status": "frozen-before-html",
+  "frozen_at_ns": 1790650207000390000,
+  "source": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/package-F-wangshanxue.html",
+  "sha256": "0f398dc78f950365cbb83566a926bf00883a2ff7174f9f66e44d7365be9865f9",
+  "request": "登记E，然后下一个",
+  "content": "Original F sample copy; not a verified sales poster",
+  "preserve": [
+    "710px tiers gap30;78px header",
+    "body padding28;category-room hanging alignment",
+    "benefits48px top gap; padding0 24; tag gap18; items gap6",
+    "transparent outside rules anddivider"
+  ],
+  "overrides": {
+    "theme": "shared wild title/background; dark header; green numbers; cream cards; natural26px green brackets anddarkJun; rule key27/35 body25/35"
+  },
+  "registration": "registered-user-confirmed",
+  "registered_asset": "/__HOTEL_POSTER_SUITE__/agent/skills/hotel-poster-package/assets/wild-luxury/package-F-wild-luxury.html",
+  "confirmation": "F没什么问题，可以登入了"
+}

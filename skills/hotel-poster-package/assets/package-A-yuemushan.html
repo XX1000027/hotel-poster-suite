@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>悦慕山 · 套餐详情 (Layout A 单行卡)</title>
+<style>
+  /* ============================================================
+     悦慕山 套餐详情 demo
+     线框：海螺沟悦慕山.xlsx 行 21-25
+     图源 figma: 13:48 中段 (frame 46:202)
+
+     字号严格用 figma React 代码已 cite 的真实值：
+     - 套餐详情 title 44px Songti Bold #3a3a3a
+     - 表头 价格/房型 32px ChillDINGothic Bold 白
+     - 价格数字 40px DIN Alternate Bold #c8965a
+     - 价格"晚/元起" 28px PingFang Regular #3a3a3a
+     - 房型 28→26→24px/1.5 PingFang Regular #3a3a3a
+     - 权益 [住] 24px PingFang Semibold + content Regular #3a3a3a
+     - 规则 24px PingFang Regular
+     - 边框 1px solid rgba(168,146,121,.5)
+   ============================================================ */
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#e8e8e6;}
+  body{
+    display:flex;
+    justify-content:center;
+    padding:24px 0;
+    font-family:"PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  .poster{
+    width:790px;
+    background:#fafaf8;
+    box-shadow:0 12px 48px rgba(0,0,0,.18);
+    padding:48px 0;       /* demo 顶部 padding */
+  }
+
+  /* ============ 章节标题 (44 Songti Bold 居中) ============ */
+  .section-title{
+    text-align:center;
+    margin-bottom:32px;
+  }
+  .section-title h2{
+    font:700 44px/1 "Songti SC","STSongti-SC-Black","STSong",serif;
+    color:#3a3a3a;
+    letter-spacing:0.02em;
+  }
+
+  /* ============ Card (white bg + 边框，无圆角) ============ */
+  .card{
+    margin:0 40px;
+    width:710px;
+    background:#fff;
+    border:1px solid rgba(168,146,121,0.5);
+    border-radius:0;          /* ⭐ 直角，不圆角 */
+    overflow:hidden;
+  }
+
+  /* ---- Card 表头 ---- */
+  .card__head{
+    display:flex;
+  }
+  .card__head > div{
+    flex:1 1 0;
+    background:#3a3a3a;
+    color:#fff;
+    text-align:center;
+    padding:16px 64px;
+    font:700 32px/1 "ChillDINGothic","Helvetica Neue",Arial,sans-serif;
+    letter-spacing:0.02em;
+  }
+  .card__head > div + div{
+    border-left:1px solid rgba(168,146,121,0.5);
+  }
+  .card__head > div:first-child{flex:0 0 42%;}
+  .card__head > div:last-child{flex:0 0 58%;}
+
+  /* ---- Card 内容行 ---- */
+  .card__row{
+    display:flex;
+    border-top:1px solid rgba(168,146,121,0.5);
+    align-items:stretch;     /* 两列高度同步 */
+  }
+  .card__col{
+    min-width:0; /* Allow font fitting against the fixed 58% track, not min-content width. */
+    flex:1 1 0;
+    background:#fff;
+    padding:32px 0;          /* 上下 padding 缩到 32（之前 53 太多）*/
+    display:flex;
+    flex-direction:column;
+    justify-content:center;  /* ⭐ 内容垂直居中（解决"价格 2 行 / 房型 1 文本"视觉不平衡）*/
+    align-items:center;      /* 水平居中 */
+    gap:11px;
+  }
+  .card__col + .card__col{
+    border-left:1px solid rgba(168,146,121,0.5);
+  }
+  .card__col:first-child{flex:0 0 42%;}
+  .card__col:last-child{flex:0 0 58%;}
+
+  .price-row{
+    display:flex;
+    gap:4px;
+    align-items:flex-end;
+    color:#3a3a3a;
+  }
+  .price-row .lab{
+    display:block;
+    font:400 28px/1 "PingFang SC",sans-serif;
+  }
+  .price-row .num{
+    display:block;
+    font:700 40px/.86 "DIN Alternate","Helvetica Neue",Arial,sans-serif;
+    color:#c8965a;
+    transform:translateY(1px);
+  }
+
+  /* room-text: inline-block 整块居中 + 内部 text-align:left, 防止每行 trailing 顿号/斜杠致跨行中心点偏移 (用户 2026-05-25 规定) */
+  .room-text{
+    font:400 28px/1.5 "PingFang SC",sans-serif;
+    color:#3a3a3a;
+    display:inline-block;
+    text-align:left;
+    padding-left:18px;
+    padding-right:18px;
+  }
+  .room-text > span{display:inline-block;white-space:nowrap;}
+
+  /* ============ 权益+规则 联合模块（带渐变背景）============
+     与价格卡之间有 60px 间距（两个模块）
+     底部 gradient 从 #fff 35.99% 到 rgba(255,255,255,0.1) 101.72%
+  */
+  .combined-block{
+    margin:24px 40px 0;       /* ⭐ 价格房型 → 权益规则 模块间距 = 24px */
+    padding:32px 40px 0;      /* ⭐ padding-bottom 0 让最后一个 rules 卡贴末缘, 不在 pkg→公区 100 间距上累加 32 (用户 2026-05-22 规定) */
+    background:linear-gradient(180deg,
+      #fff           35.99%,
+      rgba(255,255,255,0.1) 101.72%);
+  }
+  /* Optional full-poster state: preserve a real bottom breathing area and
+     anchor the visible gradient tail to a fixed 240px, never to .rules.
+     The white support layer is limited to the area above that tail so the
+     translucent gradient can reveal the full-poster ground underneath. */
+  .combined-block--breathing{
+    padding-bottom:34px;
+    background:
+      linear-gradient(180deg,#fff 0%,rgba(255,255,255,0.1) 100%) bottom/100% 240px no-repeat,
+      linear-gradient(#fff,#fff) top/100% calc(100% - 240px) no-repeat;
+  }
+
+  /* 权益区 [住][食][享] */
+  .benefits{
+    display:flex;
+    flex-direction:column;
+    gap:32px;
+  }
+  .benefit{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    color:#3a3a3a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .benefit__tag{
+    font-weight:600;
+    flex-shrink:0;
+  }
+  /* hanging indent：content 用 flex:1 拿余下空间，多行 wrap 与首字对齐 */
+  .benefit__content{
+    flex:1;
+    min-width:0;
+  }
+  .benefit__content > div + div{
+    margin-top:12px;          /* 多 sub-item 之间间距 */
+  }
+
+  /* ============ 规则区 ============
+     ⭐ 隔断线在 benefits → rules 之间（不在 combined-block 顶部）
+     ⭐ 不加 · 起头
+     ⭐ hanging indent：续行与说明对齐，不与 key 对齐
+  */
+  .rules{
+    margin-top:32px;
+    padding-top:32px;
+    border-top:1px solid rgba(168,146,121,0.5);   /* ⭐ 隔断线 */
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    color:#3a3a3a;
+    font:400 24px/1.5 "PingFang SC",sans-serif;
+  }
+  .rule{
+    display:flex;
+    align-items:baseline;
+    gap:0;
+  }
+  .rule__key{
+    font-weight:600;
+    flex-shrink:0;
+  }
+  .rule__value{
+    flex:1;
+    min-width:0;
+  }
+</style>
+</head>
+<body>
+
+<div class="poster">
+
+  <!-- 章节标题 -->
+  <header class="section-title">
+    <h2>套餐详情</h2>
+  </header>
+
+  <!-- Card -->
+  <div class="card" data-package-role="price-room">
+    <!-- 表头 -->
+    <div class="card__head">
+      <div>价格</div>
+      <div>房型</div>
+    </div>
+    <!-- 内容行 -->
+    <div class="card__row">
+      <!-- 价格列：2 个价格堆叠 -->
+      <div class="card__col">
+        <div class="price-row">
+          <span class="lab">1晚</span>
+          <span class="num">798</span>
+          <span class="lab">元起</span>
+        </div>
+        <div class="price-row">
+          <span class="lab">2晚</span>
+          <span class="num">1498</span>
+          <span class="lab">元起</span>
+        </div>
+      </div>
+      <!-- 房型列：用 / 分隔的多房型 -->
+      <div class="card__col">
+        <p class="room-text"><span>苔痕绿私汤双床房/</span><span>水天色私汤大床房</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 权益 + 规则 联合模块 -->
+  <section class="combined-block">
+
+    <!-- 权益区 -->
+    <div class="benefits" data-package-role="benefits">
+      <div class="benefit">
+        <span class="benefit__tag">[住]</span>
+        <div class="benefit__content">温泉私汤双床/大床1间</div>
+      </div>
+      <div class="benefit">
+        <span class="benefit__tag">[食]</span>
+        <div class="benefit__content">
+          <div>高营养定制双人早餐</div>
+          <div>无边泳池双人下午茶1份</div>
+          <div>无边泳池特调鸡尾酒1份</div>
+        </div>
+      </div>
+      <div class="benefit">
+        <span class="benefit__tag">[享]</span>
+        <div class="benefit__content">
+          <div>专车接送1份</div>
+          <div>搓麻+游戏室体验</div>
+          <div>免费洗衣服务</div>
+          <div>伴手礼1份</div>
+          <div>享受户外硫磺温泉双人票</div>
+          <div>免费停车位</div>
+          <div>温泉美肤礼包｜补水面膜+日本浴盐+蒸汽眼罩｜</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 规则区（无 ·，hanging indent，benefits → rules 有隔断线）-->
+    <div class="rules" data-package-role="rules">
+      <div class="rule">
+        <span class="rule__key">有效使用日期：</span>
+        <span class="rule__value">即日起 - 2026/9/30</span>
+      </div>
+      <div class="rule">
+        <span class="rule__key">加价政策：</span>
+        <span class="rule__value">周末不加价；暑期 2026/7/10 - 8/15 在线补差 500 元/间夜</span>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="package-a-room-fit.js" data-package-a-room-fit="canonical-v1"></script>
+</body>
+</html>
