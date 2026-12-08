@@ -1,12 +1,39 @@
-# 酒店海报 Skills 套件
+# 酒店完整海报 Skills
 
-单店与多店通兑的海报 skills。保留完整模板家族、参考规范、字体/图片、校验脚本及测试源码。
+用于根据套餐文案和酒店图包制作完整酒店／民宿海报，分为 **单店** 和 **通兑** 两种情况。
 
-民宿和公区介绍使用独立的 zone1/zone2 skills；品牌公区整套入口不可用。
+## 两种制作场景
 
-## 安装（macOS 推荐）
+| 场景 | 适用需求 | 执行入口 |
+|---|---|---|
+| 单店完整海报 | 介绍一家酒店或民宿，展示套餐、公区、房型和购买须知 | `hotel-poster-full-poster` |
+| 通兑完整海报 | 一张海报展示多家门店、共享套餐及各店介绍和房型 | `hotel-poster-tongdui`，复用完整海报的规范和模块 |
 
-需要 Python 3.10+、Node.js 20+、Git；PDF 解析需要 Poppler。字体规范使用部分 macOS 系统字体，其他系统需另行验证字体效果。
+通兑是完整海报的编排变体：按套餐与门店关系调整内容分组、顺序和归属。两种场景共用底层模板与交付工具，具体选版由助手根据资料完成。
+
+## 怎么使用
+
+安装后，把套餐资料和图片交给助手，说明要做单店还是通兑即可，不需要自己逐个选择模块。
+
+**单店示例**
+
+> 用完整海报 skills，为这家民宿制作单店完整海报。套餐文案见 PDF，照片见图包，使用现代风格，最终导出 PNG。
+
+**通兑示例**
+
+> 用完整海报 skills，为这三家酒店制作通兑完整海报。套餐、适用门店及规则见 PDF，各店照片已分文件夹，最终导出 PNG。
+
+请提供：
+- 套餐 PDF、Excel 线框或确认过的文案，包括价格、房型、权益、使用日期和加价规则。
+- 酒店图包；通兑按门店分文件夹，标明图片归属。
+- 想要的风格，例如现代、东方或度假风，以及输出格式。
+- 已有海报的修改任务，提供原 HTML、相关素材和具体修改要求。
+
+缺少信息时，助手应指出具体缺项，不自行补造套餐内容。
+
+## 安装
+
+建议使用 macOS。需要 Git、Python 3.10+、Node.js 20+；PDF 解析使用 Poppler，图片渲染使用 Playwright Chromium。
 
 ```bash
 git clone https://github.com/XX1000027/hotel-poster-suite.git
@@ -21,43 +48,43 @@ npm install --prefix "$HOME/.agents" playwright
 brew install poppler
 ```
 
-安装器默认写入 `~/.agents/skills` 和 `~/.agents/hooks`，先验证文件 SHA-256，遇到已有同名 skill/hook 会停止，避免覆盖本地修改。更新前先备份并移走旧版本，再安装。可以用 `--root /absolute/path` 安装到独立目录；此时 npm 的 prefix 也应改为该目录。
+默认安装到 `~/.agents/skills` 和 `~/.agents/hooks`，并替换分发文件中的路径占位符。请使用安装后的 skills，不要直接运行仓库内未转换路径的模板。
 
-源文件中的 `/__HOTEL_POSTER_SUITE__/agent` 和 `/__HOTEL_POSTER_SUITE__/home` 是安装占位符，会转换为安装目录和当前用户目录。不要直接运行仓库内未安装的模板/脚本。历史示例里的 Downloads 路径仍需换成当前任务输入，安装器不会提供原作者的项目文件。
+安装器不会覆盖已有同名 skill 或 hook。更新时先在仓库执行 `git pull`，备份并移走旧版本后重新安装。也可用 `python3 install.py --root /absolute/path` 安装到独立目录，此时 npm 的安装位置也须改为该目录。
 
-Codex 若未发现 `~/.agents/skills`，将所需 skill 文件夹链接到 `${CODEX_HOME:-$HOME/.codex}/skills/`；Claude Code 可链接到 `~/.claude/skills/`。已有同名目录时先处理冲突，勿覆盖。重启会话后使用 skill 名称调用。脚本使用的 Python 应为已激活的虚拟环境。
+如果助手没有发现已安装的 skills：
+- Codex：将 skill 文件夹链接到 `${CODEX_HOME:-$HOME/.codex}/skills/`。
+- Claude Code：将 skill 文件夹链接到 `~/.claude/skills/`。
 
-## 包含的 skills
+链接前处理已有同名目录，勿覆盖本地修改；然后重启会话。运行脚本时保持 Python 虚拟环境已激活。
 
-| Skill | 用途 |
-|---|---|
-| hotel-poster-full-poster | 单店完整海报编排、资产冻结、PNG 交付 |
-| hotel-poster-package | 套餐价房、权益、使用规则完整家族 |
-| hotel-poster-tongdui | 多店/多目的地通兑 |
-| hotel-poster-hero | 真实照片 HTML 首屏 |
-| hotel-poster-zone1-narrative | 酒店叙事 |
-| hotel-poster-zone2-facilities | 公共设施 |
-| hotel-poster-rooms | 房型介绍 |
-| hotel-poster-notice | 购买须知 |
+## 使用前提醒与交付
 
-## 使用示例
+助手首次加载本套件时，会按 SKILL.md 的要求说明当前验证范围，并检查本次任务所需环境和文件。缺少字体、素材或运行依赖时，应说明影响和处理方法，暂停受影响的步骤。
 
-每个 SKILL.md 入口均包含首次使用提醒，要求助手在执行前运行按任务选择的环境预检。缺少环境、字体或素材时，说明具体影响与处理方法；环境检查通过不代表海报成品已验收。该提醒由助手加载并遵循 skill 时执行，不是安装时弹窗。
+目前已完成安装和部分脚本验证，尚未完成真实业务资料的端到端出图验收。非 macOS 平台的字体与排版仍需验证。环境检查通过不等于成品验收通过；每次任务仍执行对应内容、视觉及交付检查。具体记录见 [VALIDATION.md](VALIDATION.md)。
 
-- “使用 hotel-poster-full-poster，根据我提供的 PDF 和图包制作完整酒店海报，导出 PNG。”
-- “使用 hotel-poster-package，按 PDF 原文制作套餐详情，价房、权益、规则使用同一个完整 family。”
-- “使用 hotel-poster-tongdui，制作这三家酒店的通兑海报；先冻结 manifest 与 asset plan，再生成。”
+单店与通兑分别执行各自的资产冻结和规范诊断，保留真实结果。PNG 共用 `deliver_poster.cjs`，以本次 `.delivery.json` 中的 `deliveryStatus=ready` 确认可交付。不可用或未执行的检查如实标注，不伪报通过。项目规则见 [AGENTS.md](AGENTS.md)。
 
-请同时提供真实套餐文案/PDF/线框、酒店图片、期望风格和输出格式。AI 生图服务及其账户不随本仓库提供；没有对应工具时，只能完成提示词与校验，不能声称已经生成图。
+## 内部模块（供维护者参考）
 
-## 交付规则
+本套件包含 2 个编排入口和 6 个共用模块。它们共同完成上述两种完整海报流程；仅修改某一段时，也可调用对应模块。
 
-项目代理应读取本仓库 `AGENTS.md`，或将其规则加入实际海报项目。必须读取选中的真实 HTML 资产，不能只写 ASSET-SOURCE 注释。单店与通兑分别保留真实规范诊断结果；PNG 使用 `hotel-poster-full-poster/scripts/deliver_poster.cjs`，仅在 `.delivery.json` 的 `deliveryStatus` 为 `ready` 时交付。不可用检查记为 needs-review，不能伪报通过。套餐价房、权益、规则禁止跨家族拼接。
+| 类型 | Skill | 职责 |
+|---|---|---|
+| 编排入口 | `hotel-poster-full-poster` | 单店完整海报及共用编排、资产与交付规范 |
+| 编排入口 | `hotel-poster-tongdui` | 通兑完整海报的套餐与门店组织 |
+| 共用模块 | `hotel-poster-hero` | 真实照片 HTML 首屏 |
+| 共用模块 | `hotel-poster-package` | 套餐价格、房型、权益与规则 |
+| 共用模块 | `hotel-poster-zone1-narrative` | 酒店介绍与环境叙事 |
+| 共用模块 | `hotel-poster-zone2-facilities` | 公共设施介绍 |
+| 共用模块 | `hotel-poster-rooms` | 房型介绍 |
+| 共用模块 | `hotel-poster-notice` | 购买须知 |
 
-hooks 作为手动调用脚本提供，不会修改 Codex/Claude 全局设置。个人 memory、账号凭证、原始业务 PDF 和 Downloads 项目不包含在仓库；引用这些内容的历史测试需要自行补充 fixture，不能据此声称完整业务回归已通过。
+套餐价房、权益和规则须来自同一完整模板家族，不跨家族拼接。模板、脚本和参考规范随套件提供；个人账号、原始业务资料及历史项目文件不包含在内。
 
-## 素材与许可
+## 维护与素材说明
 
-本仓库包含模板参考图片、品牌图形和字体；保留原资源中已有的许可文件。不新增覆盖所有第三方素材的开源授权。复用者应遵守各自字体、图片与品牌素材的使用条件。示例酒店内容是模板参考，正式项目以用户提供的资料为准。
+`manifest.json` 记录分发文件的 SHA-256，安装前验证源文件完整性；安装时替换路径会改变文本哈希。更新 skills 后须同步更新清单。hooks 为配套脚本，不会自动修改助手的全局配置。
 
-`manifest.json` 记录分发源文件哈希；它验证安装前的源文件，安装后的路径替换会改变文本哈希。每次更新模板后需重建 manifest。
+模板参考图片、品牌图形和字体保留各自已有许可文件，本仓库不为第三方素材另授开源许可。正式海报使用实际项目资料，并遵守相应素材的使用条件。
