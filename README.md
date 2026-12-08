@@ -42,6 +42,8 @@ Codex 若未发现 `~/.agents/skills`，将所需 skill 文件夹链接到 `${CO
 
 ## 使用示例
 
+每个 SKILL.md 入口均包含首次使用提醒，要求助手在执行前运行按任务选择的环境预检。缺少环境、字体或素材时，说明具体影响与处理方法；环境检查通过不代表海报成品已验收。该提醒由助手加载并遵循 skill 时执行，不是安装时弹窗。
+
 - “使用 hotel-poster-full-poster，根据我提供的 PDF 和图包制作完整酒店海报，导出 PNG。”
 - “使用 hotel-poster-package，按 PDF 原文制作套餐详情，价房、权益、规则使用同一个完整 family。”
 - “使用 hotel-poster-tongdui，制作这三家酒店的通兑海报；先冻结 manifest 与 asset plan，再生成。”
