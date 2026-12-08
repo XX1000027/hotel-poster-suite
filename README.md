@@ -2,7 +2,7 @@
 
 单店与多店通兑的海报 skills。保留完整模板家族、参考规范、字体/图片、校验脚本及测试源码。
 
-本分发不包含 `touring-hero` 和 `hotel-poster-public-area`。公区使用独立的 zone1/zone2 skills；品牌公区整套入口不可用。原规范中对 Touring 的引用与校验要求仍保留，涉及 Hero/AI 提示词或 Touring 证据的任务须另行安装 `touring-hero`，缺失时应报告依赖不可用，不能跳过检查或宣称该能力已包含。
+民宿和公区介绍使用独立的 zone1/zone2 skills；品牌公区整套入口不可用。
 
 ## 安装（macOS 推荐）
 
